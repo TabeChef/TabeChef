@@ -1,0 +1,42 @@
+{
+  "source_commit": "1d9ccccc03e0db4f37831ee2c1dd34a4bc51dbd8",
+  "purpose": "Eight-piece welded cutting assets preserved independently of precut serving assets",
+  "files": [
+    {
+      "source": "assets/scenes/daily_tasks/task_3.usda",
+      "frozen": "assets/scenes/daily_tasks/task_3_cuttable_v1.usda",
+      "source_sha256": "e72ac3ced8d472fca60afa3a2285c7cff4537178d8ca58a7179615c286d68e5b",
+      "frozen_sha256": "5e9579bda4b9d251edd727fa500af6270c7998056fd546fae466d969df8e28aa"
+    },
+    {
+      "source": "assets/objects/daily_tasks/TacMindBanana/object.usda",
+      "frozen": "assets/objects/daily_tasks/TacMindBanana/object_cuttable_v1.usda",
+      "source_sha256": "0087adb5d9c4612c85ac3aaaed3930445c8ddfe70817f5cf84837c8f4c66030c",
+      "frozen_sha256": "3f4fb4c027f3330e01fcc3385c5fbc5c37b8d5bf7e76094b41e5701401ad1142"
+    },
+    {
+      "source": "assets/objects/daily_tasks/TacMindKnife/object.usda",
+      "frozen": "assets/objects/daily_tasks/TacMindKnife/object_cuttable_v1.usda",
+      "source_sha256": "113959e7af8dccd461eb3c2914a9f01d0103d994a1ca46e87080bac266203bde",
+      "frozen_sha256": "a99672a5349f02cf6670b1dbd81e6c2fbde5029ff8530b6a4ce3d2b9c77fcbeb"
+    },
+    {
+      "source": "assets/objects/daily_tasks/TacMindKnifeRack/object.usda",
+      "frozen": "assets/objects/daily_tasks/TacMindKnifeRack/object_cuttable_v1.usda",
+      "source_sha256": "bc2ea52fcd602b4b31130790890cfb9e0d8474b88022a2fc33e3eb789e76223e",
+      "frozen_sha256": "87c740746c1325677c987ce0d64a590e19c73b35eb4372465f9299d548c2906e"
+    },
+    {
+      "source": "assets/objects/daily_tasks/TacMindCuttingBoard/object.usda",
+      "frozen": "assets/objects/daily_tasks/TacMindCuttingBoard/object_cuttable_v1.usda",
+      "source_sha256": "88b28d27b83613a87c199e57bdc7fd5eb1492033185a57d2d427dd831f9d76f1",
+      "frozen_sha256": "f52b291f0e15fc71aa054654f9e81082234a6199d20f514f4e080d1b26793847"
+    },
+    {
+      "source": "assets/objects/daily_tasks/TacMindBanana/asset_spec.json",
+      "frozen": "assets/objects/daily_tasks/TacMindBanana/asset_spec_cuttable_v1.json",
+      "source_sha256": "ea329f6cb43072072e7ccc24fb4d7320179d6edd00f78b37b40646332af180bf",
+      "frozen_sha256": "ea329f6cb43072072e7ccc24fb4d7320179d6edd00f78b37b40646332af180bf"
+    }
+  ]
+}

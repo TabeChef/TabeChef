@@ -1,0 +1,31 @@
+{
+  "format_version": "1.0",
+  "package_id": "simready.hf.PalatialSim.palatial-nv-asset-library.D00855.2026.10.13_00",
+  "license": "cc-by-4.0",
+  "metadata": [
+    {
+      "name": "com.nvidia.simready.conformance.Package-Candidate@1.0.0.json",
+      "hash": {
+        "sha256": "297eec1d8f0e55d9c5d4f51d632d90fe37148cedc6362c270041201fb6acda82"
+      }
+    },
+    {
+      "name": "com.nvidia.simready.packaging.bom.json",
+      "hash": {
+        "sha256": "731cae36106729d4325721439330eeeebcffcf9fc62a82c129301e255a64711c"
+      }
+    },
+    {
+      "name": "com.nvidia.simready.root_usds.json",
+      "hash": {
+        "sha256": "39cb8ab39ce37e405d8a1858ca053c11c5b7468879fe78dae9adb20a7dfdab92"
+      }
+    }
+  ],
+  "content_hash": {
+    "sha256": "433042bb2ff942fc9ab91683784e14d3889b1bc067f29d777d1f0ab8d9c80231"
+  },
+  "package_hash": {
+    "sha256": "25fc66eeb110b6400c6049fff9c862f11ae83b85762ab9223745adccd7c29f7a"
+  }
+}

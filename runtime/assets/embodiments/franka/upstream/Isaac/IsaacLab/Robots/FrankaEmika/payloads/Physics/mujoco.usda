@@ -1,0 +1,641 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "panda"
+    doc = """Generated from Composed Stage of root layer panda.usdc
+
+
+Generated from Composed Stage of root layer panda.usdc
+
+
+Generated from Composed Stage of root layer mjx_panda_renamed.usd
+
+
+Generated from Composed Stage of root layer base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "panda"
+{
+    over "Geometry"
+    {
+        over "panda_link0"
+        {
+            over "panda_link1"
+            {
+                over "panda_link2"
+                {
+                    over "panda_link3"
+                    {
+                        over "panda_link4"
+                        {
+                            over "panda_link5"
+                            {
+                                over "panda_link6"
+                                {
+                                    over "panda_link7"
+                                    {
+                                        over "panda_hand"
+                                        {
+                                            over "hand_capsule" (
+                                                prepend apiSchemas = ["MjcCollisionAPI"]
+                                            )
+                                            {
+                                                uniform int mjc:group = 3
+                                            }
+
+                                            over "gripper" (
+                                                prepend apiSchemas = ["MjcSiteAPI"]
+                                            )
+                                            {
+                                            }
+
+                                            over "panda_leftfinger"
+                                            {
+                                                over "Box" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "Box_1" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "Box_2" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "left_finger_pad" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "panda_finger_joint1" (
+                                                    delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+                                                    prepend apiSchemas = ["MjcJointAPI", "MjcEqualityJointAPI"]
+                                                )
+                                                {
+                                                    uniform double mjc:armature = 0.1
+                                                    uniform double mjc:damping = 10
+                                                    uniform double[] mjc:solimp = [0.95, 0.99, 0.001, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.005, 1]
+                                                    rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_rightfinger/panda_finger_joint2>
+                                                }
+
+                                                over "finger_0"
+                                                {
+                                                }
+
+                                                over "finger_1"
+                                                {
+                                                }
+
+                                                over "finger_0_1"
+                                                {
+                                                }
+                                            }
+
+                                            over "panda_rightfinger"
+                                            {
+                                                over "Box" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "Box_1" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "Box_2" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "right_finger_pad" (
+                                                    prepend apiSchemas = ["MjcCollisionAPI"]
+                                                )
+                                                {
+                                                    uniform int mjc:group = 3
+                                                    uniform double[] mjc:solimp = [0.99, 0.995, 0.01, 0.5, 2]
+                                                    uniform double[] mjc:solref = [0.01, 1]
+                                                }
+
+                                                over "panda_finger_joint2" (
+                                                    delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+                                                    prepend apiSchemas = ["MjcJointAPI"]
+                                                )
+                                                {
+                                                    uniform double mjc:armature = 0.1
+                                                    uniform double mjc:damping = 10
+                                                }
+
+                                                over "finger_0"
+                                                {
+                                                }
+
+                                                over "finger_1"
+                                                {
+                                                }
+
+                                                over "finger_0_1"
+                                                {
+                                                }
+                                            }
+
+                                            over "PhysicsFixedJoint"
+                                            {
+                                            }
+
+                                            over "hand_0"
+                                            {
+                                            }
+
+                                            over "hand_1"
+                                            {
+                                            }
+
+                                            over "hand_2"
+                                            {
+                                            }
+
+                                            over "hand_3"
+                                            {
+                                            }
+
+                                            over "hand_4"
+                                            {
+                                            }
+
+                                            over "hand_c"
+                                            {
+                                            }
+                                        }
+
+                                        over "panda_joint7" (
+                                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                            prepend apiSchemas = ["MjcJointAPI"]
+                                        )
+                                        {
+                                            uniform double mjc:armature = 0.1
+                                            uniform double mjc:damping = 2
+                                        }
+
+                                        over "link7_0"
+                                        {
+                                        }
+
+                                        over "link7_1"
+                                        {
+                                        }
+
+                                        over "link7_2"
+                                        {
+                                        }
+
+                                        over "link7_3"
+                                        {
+                                        }
+
+                                        over "link7_4"
+                                        {
+                                        }
+
+                                        over "link7_5"
+                                        {
+                                        }
+
+                                        over "link7_6"
+                                        {
+                                        }
+
+                                        over "link7_7"
+                                        {
+                                        }
+
+                                        over "link7_c"
+                                        {
+                                        }
+                                    }
+
+                                    over "panda_joint6" (
+                                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                        prepend apiSchemas = ["MjcJointAPI"]
+                                    )
+                                    {
+                                        uniform double mjc:armature = 0.1
+                                        uniform double mjc:damping = 2
+                                    }
+
+                                    over "link6_0"
+                                    {
+                                    }
+
+                                    over "link6_1"
+                                    {
+                                    }
+
+                                    over "link6_2"
+                                    {
+                                    }
+
+                                    over "link6_3"
+                                    {
+                                    }
+
+                                    over "link6_4"
+                                    {
+                                    }
+
+                                    over "link6_5"
+                                    {
+                                    }
+
+                                    over "link6_6"
+                                    {
+                                    }
+
+                                    over "link6_7"
+                                    {
+                                    }
+
+                                    over "link6_8"
+                                    {
+                                    }
+
+                                    over "link6_9"
+                                    {
+                                    }
+
+                                    over "link6_10"
+                                    {
+                                    }
+
+                                    over "link6_11"
+                                    {
+                                    }
+
+                                    over "link6_12"
+                                    {
+                                    }
+
+                                    over "link6_13"
+                                    {
+                                    }
+
+                                    over "link6_14"
+                                    {
+                                    }
+
+                                    over "link6_15"
+                                    {
+                                    }
+
+                                    over "link6_16"
+                                    {
+                                    }
+
+                                    over "link6_c"
+                                    {
+                                    }
+                                }
+
+                                over "panda_joint5" (
+                                    delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                    prepend apiSchemas = ["MjcJointAPI"]
+                                )
+                                {
+                                    uniform double mjc:armature = 0.1
+                                    uniform double mjc:damping = 2
+                                }
+
+                                over "link5_0"
+                                {
+                                }
+
+                                over "link5_1"
+                                {
+                                }
+
+                                over "link5_2"
+                                {
+                                }
+
+                                over "link5_c0"
+                                {
+                                }
+
+                                over "link5_c1"
+                                {
+                                }
+
+                                over "link5_c2"
+                                {
+                                }
+                            }
+
+                            over "panda_joint4" (
+                                delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                                prepend apiSchemas = ["MjcJointAPI"]
+                            )
+                            {
+                                uniform double mjc:armature = 0.1
+                                uniform double mjc:damping = 40
+                            }
+
+                            over "link4_0"
+                            {
+                            }
+
+                            over "link4_1"
+                            {
+                            }
+
+                            over "link4_2"
+                            {
+                            }
+
+                            over "link4_3"
+                            {
+                            }
+
+                            over "link4_c"
+                            {
+                            }
+                        }
+
+                        over "panda_joint3" (
+                            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                            prepend apiSchemas = ["MjcJointAPI"]
+                        )
+                        {
+                            uniform double mjc:armature = 0.1
+                            uniform double mjc:damping = 40
+                        }
+
+                        over "link3_0"
+                        {
+                        }
+
+                        over "link3_1"
+                        {
+                        }
+
+                        over "link3_2"
+                        {
+                        }
+
+                        over "link3_3"
+                        {
+                        }
+
+                        over "link3_c"
+                        {
+                        }
+                    }
+
+                    over "panda_joint2" (
+                        delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                        prepend apiSchemas = ["MjcJointAPI"]
+                    )
+                    {
+                        uniform double mjc:armature = 0.1
+                        uniform double mjc:damping = 40
+                    }
+
+                    over "link2"
+                    {
+                    }
+
+                    over "link2_c"
+                    {
+                    }
+                }
+
+                over "panda_joint1" (
+                    delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+                    prepend apiSchemas = ["MjcJointAPI"]
+                )
+                {
+                    uniform double mjc:armature = 0.1
+                    uniform double mjc:damping = 40
+                }
+
+                over "link1"
+                {
+                }
+
+                over "link1_c"
+                {
+                }
+            }
+
+            over "link0_0"
+            {
+            }
+
+            over "link0_1"
+            {
+            }
+
+            over "link0_2"
+            {
+            }
+
+            over "link0_3"
+            {
+            }
+
+            over "link0_4"
+            {
+            }
+
+            over "link0_5"
+            {
+            }
+
+            over "link0_7"
+            {
+            }
+
+            over "link0_8"
+            {
+            }
+
+            over "link0_9"
+            {
+            }
+
+            over "link0_10"
+            {
+            }
+
+            over "link0_11"
+            {
+            }
+
+            over "link0_c"
+            {
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "PhysicsMaterial" (
+            prepend apiSchemas = ["MjcMaterialAPI"]
+        )
+        {
+        }
+
+        def MjcActuator "actuator1"
+        {
+            uniform double[] mjc:biasPrm = [0, -1000, -20, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            uniform double[] mjc:gainPrm = [1000, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_joint1>
+        }
+
+        def MjcActuator "actuator2"
+        {
+            uniform double[] mjc:biasPrm = [0, -1000, -20, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = 1.7628
+            uniform double mjc:ctrlRange:min = -1.7628
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            uniform double[] mjc:gainPrm = [1000, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_joint2>
+        }
+
+        def MjcActuator "actuator3"
+        {
+            uniform double[] mjc:biasPrm = [0, -750, -4, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            uniform double[] mjc:gainPrm = [750, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_joint3>
+        }
+
+        def MjcActuator "actuator4"
+        {
+            uniform double[] mjc:biasPrm = [0, -750, -4, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = -0.0698
+            uniform double mjc:ctrlRange:min = -3.0718
+            uniform double mjc:forceRange:max = 100
+            uniform double mjc:forceRange:min = -100
+            uniform double[] mjc:gainPrm = [750, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_joint4>
+        }
+
+        def MjcActuator "actuator5"
+        {
+            uniform double[] mjc:biasPrm = [0, -300, -2, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform double mjc:forceRange:max = 12
+            uniform double mjc:forceRange:min = -12
+            uniform double[] mjc:gainPrm = [300, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_joint5>
+        }
+
+        def MjcActuator "actuator6"
+        {
+            uniform double[] mjc:biasPrm = [0, -300, -2, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = 3.7525
+            uniform double mjc:ctrlRange:min = -0.0175
+            uniform double mjc:forceRange:max = 12
+            uniform double mjc:forceRange:min = -12
+            uniform double[] mjc:gainPrm = [300, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_joint6>
+        }
+
+        def MjcActuator "actuator7"
+        {
+            uniform double[] mjc:biasPrm = [0, -300, -2, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = 2.8973
+            uniform double mjc:ctrlRange:min = -2.8973
+            uniform double mjc:forceRange:max = 12
+            uniform double mjc:forceRange:min = -12
+            uniform double[] mjc:gainPrm = [300, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_joint7>
+        }
+
+        def MjcActuator "actuator8"
+        {
+            uniform double[] mjc:biasPrm = [0, -350, -10, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:ctrlRange:max = 0.04
+            uniform double mjc:forceRange:max = 200
+            uniform double mjc:forceRange:min = -200
+            uniform double[] mjc:gainPrm = [350, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            custom rel mjc:target
+            prepend rel mjc:target = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_leftfinger/panda_finger_joint1>
+        }
+    }
+
+    over "Materials"
+    {
+    }
+
+    over "VisualMaterials"
+    {
+    }
+}
+

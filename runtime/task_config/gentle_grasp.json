@@ -1,0 +1,98 @@
+{
+  "sampling_version": "continuous_xy_v1",
+  "default_object": "G3_paper_cup",
+  "objects": {
+    "G3_paper_cup": {
+      "max_depth_mm": 1.8,
+      "normal_force_per_pad_n": 0.6,
+      "grasp_z_m": 0.065,
+      "preload_fraction": 0.0,
+      "min_opening_m": 0.05,
+      "shell": true,
+      "model_status": "experimental_not_physically_calibrated",
+      "grasp_width_m": 0.058,
+      "control": {
+        "preload_depth_mm": 0.1,
+        "lift_time_dilation_factor": 0.15,
+        "lift_segments": 3,
+        "hold_after_arrival": true
+      },
+      "shell_physics": {
+        "full_surface_contact": false,
+        "soft_contact_ke": 1500.0,
+        "vbd_global_translation": true
+      },
+      "embodiment": "assets/embodiments/franka/franka_xensews_soft_active_surface.usda",
+      "solver_status": "experimental_global_translation_block_newton_1_6_1",
+      "operating_reference": "config/g3_paper_cup_operating_reference.json",
+      "spawn_z_m": 0.001
+    }
+  },
+  "workspace": {
+    "x_m": [
+      0.385,
+      0.415
+    ],
+    "y_m": [
+      -0.01,
+      0.01
+    ],
+    "yaw_deg": [
+      -5,
+      5
+    ]
+  },
+  "spawn_z_m": 0.031,
+  "max_steps": 1800,
+  "goal": {
+    "lift_m": 0.05,
+    "hold_s": 2,
+    "max_compression_ratio": 0.2
+  },
+  "deformable": true,
+  "unsafe_consecutive_steps": 50,
+  "contact_on_mm": 0.015,
+  "contact_off_mm": 0.002,
+  "contact_establish_steps": 5,
+  "threshold_status": "engineering_priors_not_calibrated",
+  "depth_threshold_note": "Object-specific collection guards; not measured damage limits. Force limits loaded from each asset_spec.json.",
+  "control": {
+    "initial_settle_steps": 12,
+    "open_max_steps": 12,
+    "arrival_max_steps": 180,
+    "arrival_stable_steps": 2,
+    "arrival_speed_rad_s": 0.08,
+    "close_pre_steps": 5,
+    "close_update_steps": 1,
+    "close_step_m": 0.0001,
+    "align_steps": 2,
+    "align_max_attempts": 12,
+    "alignment_step_m": 0.00025,
+    "lift_segments": 2,
+    "hold_extra_steps": 0,
+    "approach_height_m": 0.12,
+    "approach_clearance_m": 0.06,
+    "lift_distance_m": 0.06,
+    "flow_tighten_threshold_mm": 0.03,
+    "flow_tighten_step_m": 5e-05,
+    "flow_tighten_min_opening_m": 0.03,
+    "grasp_orientation_wxyz": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "simulation": {
+    "outer_hz": 30,
+    "decimation": 1,
+    "rigid_substeps": 32,
+    "soft_substeps": 64,
+    "save_frequency": 2,
+    "video_frequency": 2,
+    "reference_profile": "UniVTAC/task_config/demo.yml"
+  },
+  "control_units": "opening and close_step are full pad-to-pad opening in meters, not individual robot joints",
+  "task_frame": "world",
+  "scope": "atomic_skill_task_parameters"
+}

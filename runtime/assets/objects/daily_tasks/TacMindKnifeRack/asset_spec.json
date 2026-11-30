@@ -1,0 +1,115 @@
+{
+  "id": "TacMindKnifeRack",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "static": false,
+  "fixed_frame": true,
+  "supports": [
+    {
+      "center_local_m": [
+        -0.025,
+        0.0,
+        0.031280159662154326
+      ],
+      "open_top": true
+    },
+    {
+      "center_local_m": [
+        0.09,
+        0.0,
+        0.02502000701954784
+      ],
+      "open_top": true
+    },
+    {
+      "center_local_m": [
+        0.14,
+        0.0,
+        0.027000434994418808
+      ],
+      "open_top": true
+    }
+  ],
+  "jaws": [
+    {
+      "body_path": "/Asset/Support_1/FrontJaw",
+      "joint_path": "/Asset/Support_1/FrontSpring",
+      "position_m": [
+        0.09,
+        -0.0053357313428074125,
+        0.04402000701954784
+      ],
+      "axis": "Y",
+      "preload_target_m": 0.0015
+    },
+    {
+      "body_path": "/Asset/Support_1/BackJaw",
+      "joint_path": "/Asset/Support_1/BackSpring",
+      "position_m": [
+        0.09,
+        0.0053357313428074125,
+        0.04402000701954784
+      ],
+      "axis": "Y",
+      "preload_target_m": -0.0015
+    },
+    {
+      "body_path": "/Asset/Support_2/FrontJaw",
+      "joint_path": "/Asset/Support_2/FrontSpring",
+      "position_m": [
+        0.14,
+        -0.004278624990651698,
+        0.04600043499441881
+      ],
+      "axis": "Y",
+      "preload_target_m": 0.001
+    },
+    {
+      "body_path": "/Asset/Support_2/BackJaw",
+      "joint_path": "/Asset/Support_2/BackSpring",
+      "position_m": [
+        0.14,
+        0.004402334490485032,
+        0.04600043499441881
+      ],
+      "axis": "Y",
+      "preload_target_m": -0.001
+    }
+  ],
+  "spring_clip": {
+    "station_x_m": [
+      0.09,
+      0.14
+    ],
+    "handle_rest_x_m": -0.025,
+    "pad_length_m": 0.018,
+    "pad_height_m": 0.018,
+    "pad_thickness_m": 0.006,
+    "initial_side_clearance_m": 0.0001,
+    "preload_displacement_m": 0.0015,
+    "spring_stiffness_n_m": 1500.0,
+    "spring_damping_n_s_m": 3.0,
+    "jaw_mass_kg": 0.025,
+    "friction_coefficient": 0.8,
+    "jaw_travel_m": 0.004,
+    "calibrated": false,
+    "fit_station_indices": [
+      2
+    ],
+    "station_preload_displacement_m": [
+      0.0015,
+      0.001
+    ]
+  },
+  "extraction_axis": [
+    0,
+    0,
+    1
+  ],
+  "retention": "four passive lateral spring shoes and Coulomb contact friction; no attachment",
+  "geometry_note": "Three open rests and four lateral spring shoes; no overhead stop or knife attachment"
+}

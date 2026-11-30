@@ -1,0 +1,29 @@
+{
+  "lighting": {
+    "name": "Studio Small 03",
+    "author": "Greg Zaal",
+    "publisher": "Poly Haven",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "asset": "https://polyhaven.com/a/studio_small_03",
+    "download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_03_1k.hdr",
+    "sha256": "30933d55e45f0795daf49f3cbefbe0e5ebcb821ee04fb0a2818c02ffc3938817",
+    "modifications": "Unmodified 1K HDR, used for task-local image-based lighting."
+  },
+  "knife_brushed.usda": {
+    "source": "assets/assemblies/BananaPreparation/runtime/real_handle18_v2/knife_real_handle18_aa16234e5bb0b937.usda",
+    "source_sha256": "95144580a7a8cec658516b3ed4c0b91a318a11fdd0c9ed986b8eb4d11ace3b33",
+    "source_manifest": "assets/assemblies/BananaPreparation/runtime/real_handle18_v2/preparation.json",
+    "modifications": "USD reference layer assigning a metallic material to blade faces beyond the 45 mm handle shoulder. Original handle UVs, geometry, mass and collision properties are inherited."
+  },
+  "fruit_surface": {
+    "source_manifest": "assets/third_assets_usd/TacMindCutting/source_manifest.json",
+    "mesh_and_normals": "assets/assemblies/BananaPreparation/runtime/banana_visual_seams_v1/preparation.json",
+    "exterior_texture": "assets/third_assets_usd/TacMindCutting/banana/basecolor.jpg",
+    "adaptation": "Join original skin triangles, preserve face-corner UVs and normals, orient the banana on the board, uniformly scale to 0.198 m along its length axis, and sample the interior for MPM. Cut surfaces use the source Flesh material. The task references the original asset files."
+  },
+  "legacy_fruit_surface": {
+    "source": "Procedural NewtonBench peeled-fruit volume",
+    "appearance": "Newton particle isosurfaces per cut domain, pigmented in material coordinates. Uncalibrated tissue appearance."
+  }
+}

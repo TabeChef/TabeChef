@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "scope": "Pose-assisted banana grasp recipes with the shared contact model; chunk_0 and chunk_2 use smooth cruise carry within the same joint speed cap.",
+  "control": {
+    "force_per_pad_n": 4.5,
+    "lift_m": 0.11,
+    "require_commanded_release": true,
+    "fixed_opening": false
+  },
+  "pieces": {
+    "0": {
+      "point_fruit_m": [
+        0.013610363831070624,
+        0.023846619094952653,
+        0.004221513286664002
+      ],
+      "hand_rotation_in_fruit_xyzw": [
+        0.9003288192010779,
+        0.41551836921539126,
+        -0.11951315812877362,
+        -0.049690111638648164
+      ],
+      "opening_m": 0.039,
+      "motion_profile": "cruise",
+      "release_on_entry": true,
+      "release_radius_m": 0.05
+    },
+    "1": {
+      "point_fruit_m": [
+        -0.010726695304828199,
+        0.001849867482292457,
+        0.005005424885216682
+      ],
+      "hand_rotation_in_fruit_xyzw": [
+        0.9913600035869904,
+        0.06496317502498437,
+        -0.03882487643111817,
+        0.10713429959067265
+      ],
+      "opening_m": 0.039,
+      "release_on_entry": false
+    },
+    "2": {
+      "point_fruit_m": [
+        0.0022749784079650844,
+        0.005361922593480723,
+        0.008161654244057083
+      ],
+      "hand_rotation_in_fruit_xyzw": [
+        0.14013831202639238,
+        0.9895712959845948,
+        -0.03314579747740371,
+        0.0033555588729811763
+      ],
+      "opening_m": 0.039,
+      "motion_profile": "cruise",
+      "release_on_entry": false
+    },
+    "3": {
+      "point_fruit_m": [
+        -0.012616151151780514,
+        0.009502506920143225,
+        0.0019133405046726404
+      ],
+      "hand_rotation_in_fruit_xyzw": [
+        0.30290788134130586,
+        0.9405341806470874,
+        0.12361232048799237,
+        0.09144541912751743
+      ],
+      "opening_m": 0.039,
+      "motion_profile": "quintic",
+      "release_on_entry": true
+    }
+  }
+}

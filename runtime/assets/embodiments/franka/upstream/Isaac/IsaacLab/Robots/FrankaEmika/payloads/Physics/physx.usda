@@ -1,0 +1,126 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "panda"
+    doc = """Generated from Composed Stage of root layer panda.usdc
+
+
+Generated from Composed Stage of root layer panda.usdc
+
+
+Generated from Composed Stage of root layer mjx_panda_renamed.usd
+
+
+Generated from Composed Stage of root layer base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "panda"
+{
+    over "Geometry"
+    {
+        over "panda_link0"
+        {
+            over "panda_link1"
+            {
+                over "panda_link2"
+                {
+                    over "panda_link3"
+                    {
+                        over "panda_link4"
+                        {
+                            over "panda_link5"
+                            {
+                                over "panda_link6"
+                                {
+                                    over "panda_link7"
+                                    {
+                                        over "panda_hand"
+                                        {
+                                            over "panda_leftfinger"
+                                            {
+                                                over "panda_finger_joint1" (
+                                                    prepend apiSchemas = ["PhysxJointAPI"]
+                                                )
+                                                {
+                                                    float physxJoint:armature = 0.1
+                                                }
+                                            }
+
+                                            over "panda_rightfinger"
+                                            {
+                                                over "panda_finger_joint2" (
+                                                    prepend apiSchemas = ["PhysxJointAPI"]
+                                                )
+                                                {
+                                                    float physxJoint:armature = 0.1
+                                                }
+                                            }
+                                        }
+
+                                        over "panda_joint7" (
+                                            prepend apiSchemas = ["PhysxJointAPI"]
+                                        )
+                                        {
+                                            float physxJoint:armature = 0.1
+                                        }
+                                    }
+
+                                    over "panda_joint6" (
+                                        prepend apiSchemas = ["PhysxJointAPI"]
+                                    )
+                                    {
+                                        float physxJoint:armature = 0.1
+                                    }
+                                }
+
+                                over "panda_joint5" (
+                                    prepend apiSchemas = ["PhysxJointAPI"]
+                                )
+                                {
+                                    float physxJoint:armature = 0.1
+                                }
+                            }
+
+                            over "panda_joint4" (
+                                prepend apiSchemas = ["PhysxJointAPI"]
+                            )
+                            {
+                                float physxJoint:armature = 0.1
+                            }
+                        }
+
+                        over "panda_joint3" (
+                            prepend apiSchemas = ["PhysxJointAPI"]
+                        )
+                        {
+                            float physxJoint:armature = 0.1
+                        }
+                    }
+
+                    over "panda_joint2" (
+                        prepend apiSchemas = ["PhysxJointAPI"]
+                    )
+                    {
+                        float physxJoint:armature = 0.1
+                    }
+                }
+
+                over "panda_joint1" (
+                    prepend apiSchemas = ["PhysxJointAPI"]
+                )
+                {
+                    float physxJoint:armature = 0.1
+                }
+            }
+        }
+    }
+}

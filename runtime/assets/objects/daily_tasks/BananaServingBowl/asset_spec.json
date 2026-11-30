@@ -1,0 +1,15 @@
+{
+  "id": "BananaServingBowl",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "outer_diameter_m": 0.17,
+  "inner_radius_m": 0.08,
+  "height_m": 0.085,
+  "wall_thickness_m": 0.0050000000000000044,
+  "mass_kg": 0.18,
+  "collision_recipe": "256 convex spherical shell patches and flat base; open cavity preserved"
+}

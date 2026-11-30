@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+DESCRIPTION = "Collect one full attempt per selected demo, preserving raw logs and failures."
+import argparse
+import datetime
+import json
+import os
+from pathlib import Path
+import shlex
+import socket
+import subprocess
+import sys
+import tempfile
+import time
+
+ROOT = Path(__file__).resolve().parent
+RUNTIME = ROOT / "runtime"
+PYTHON = Path(os.environ.get("UV_PROJECT_ENVIRONMENT", ROOT / ".venv")).resolve() / "bin/python"
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(RUNTIME))
+from envs import TASKS
+
+
+def collect(task, seed, output, device, soup_mode):
+    output.mkdir(parents=True, exist_ok=False)
+    archive = output / "episode.npz"
+    interpreter = PYTHON
+    cmd = [str(interpreter), str(RUNTIME/"scripts/record.py"), "--task", task, "--seed", str(seed),
+           "--output", str(archive), "--device", device]
+    if task not in ("scoop_soup", "pour_tea"):
+        cmd += ["--visualizer", "none"]
+    if task in ("open_box", "clean_bowl", "gentle_grasp"):
+        with socket.socket() as handle:
+            handle.bind(("127.0.0.1", 0))
+            port = handle.getsockname()[1]
+        cmd += ["--server-url", f"ws://127.0.0.1:{port}"]
+    if task == "gentle_grasp":
+        cmd += ["--object", "G3_paper_cup", "--gentle-pose", "yaw"]
+    commands = []
+    mode = TASKS[task].mode
+    if task == "scoop_soup":
+        source = RUNTIME / "assets/scenes/scoop_soup_replay"
+        if soup_mode == "stages":
+            mode = "fresh_stages_assembled_replay_fresh_xense"
+            for module, options in (("open_lid", ["--xense"]), ("stir", ["--device", device]), ("serve", [])):
+                commands.append([str(interpreter), "-m", "skills.scoop_soup." + module,
+                                 "--output", str(output/module), *options])
+            source = output/"timeline"
+            commands.append([str(interpreter), "-m", "envs.scoop_soup.full_demo",
+                             "--opening-folder", str(output/"open_lid"), "--stirring-folder", str(output/"stir"),
+                             "--serving-folder", str(output/"serve"), "--output", str(source)])
+        cmd += ["--replay-dir", str(source)]
+    commands.append(cmd)
+    env = os.environ.copy()
+    for key in ("PYTHONHOME", "LD_LIBRARY_PATH", "CUROBO_SRC", "NEWTONBENCH_POUR_TEA_ASSETS",
+                "DISPLAY", "CONDA_PREFIX", "VIRTUAL_ENV"):
+        env.pop(key, None)
+    state = Path(env.get("NEWTONBENCH_STATE", ROOT / ".runtime")).resolve()
+    for key, folder in {"TMPDIR":"tmp", "XDG_CACHE_HOME":"cache", "XDG_DATA_HOME":"share", "XDG_CONFIG_HOME":"config",
+                        "__GL_SHADER_DISK_CACHE_PATH":"gl-shaders", "CUDA_CACHE_PATH":"cuda",
+                        "WARP_CACHE_PATH":"warp", "MPLCONFIGDIR":"mpl", "TORCH_HOME":"torch",
+                        "TORCH_EXTENSIONS_DIR":"torch-extensions", "NUMBA_CACHE_DIR":"numba"}.items():
+        path = state / folder
+        path.mkdir(parents=True, exist_ok=True)
+        env[key] = str(path)
+    env.pop("OLDPWD", None)
+    env.update(PWD=str(RUNTIME), ISAACSIM_ASSET_ROOT=str(RUNTIME/"assets/embodiments/franka/upstream"), PYTHONPATH=str(RUNTIME), PYTHONNOUSERSITE="1", HEADLESS="1",
+               PYTHONUNBUFFERED="1", PYTHONDONTWRITEBYTECODE="1", EGL_PLATFORM="surfaceless",
+               NEWTONBENCH_EPISODE_DIR=str(output), NEWTONBENCH_CUROBO_DEVICE=device,
+               CUROBO_PYTHON=str(ROOT/"planner/.venv/bin/python"))
+    for key in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+        env[key] = "1"
+    record = dict(task=task, seed=seed, mode=mode, device=device,
+                  reproduce=shlex.join(["./collect", task, "--seed", str(seed), "--device", device] + (["--soup-mode", soup_mode] if task == "scoop_soup" else [])),
+                  started_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
+    start = time.monotonic()
+    print(task, seed, output, flush=True)
+    with (output/"collector.log").open("x") as log:
+        for command in commands:
+            print(shlex.join(command), file=log, flush=True)
+            rc = subprocess.run(command, cwd=RUNTIME, env=env, stdout=log, stderr=subprocess.STDOUT).returncode
+            if rc:
+                break
+    report_path = archive.with_suffix(".json")
+    report = json.loads(report_path.read_text()) if report_path.exists() else {}
+    passed = rc == 0 and report.get("success") is True and archive.is_file()
+    if passed:
+        with (output/"physics.json").open("x") as verification, (output/"collector.log").open("a") as log:
+            status = subprocess.run([str(interpreter), str(RUNTIME/"scripts/verify_episode.py"), str(archive)],
+                                    cwd=RUNTIME, env=env, stdout=verification, stderr=log)
+        passed = status.returncode == 0
+    record.update(exit_code=rc, passed=passed, seconds=round(time.monotonic()-start, 2))
+    (output/"attempt.json").write_text(json.dumps(record, indent=2)+"\n")
+    print(task, seed, "PASS" if passed else "FAIL", flush=True)
+    return passed
+
+
+def main():
+    parser = argparse.ArgumentParser(description=DESCRIPTION)
+    parser.add_argument("demos", nargs="*", metavar="DEMO")
+    parser.add_argument("--list", action="store_true")
+    parser.add_argument("--seed", type=int, help="Gentle grasp defaults to two yaw samples. Soup has one timeline (seed 0).")
+    parser.add_argument("--device", default="cuda:0")
+    parser.add_argument("--soup-mode", choices=("stages", "replay"), default="stages",
+                        help="Recompute opening, stirring and serving before assembly, or sample the bundled timeline.")
+    parser.add_argument("--output", type=Path, help="New run directory. Default creates a unique directory in runs/.")
+    parser.add_argument("--video", action="store_true", help="Render each accepted recording with the licensed Kit environment.")
+    args = parser.parse_args()
+    if args.list:
+        for task, spec in TASKS.items():
+            print(task, "fresh opening / PBF stir / geometric serving, timeline + Xense (or --soup-mode replay)" if task == "scoop_soup" else spec.mode)
+        return 0
+    tasks = list(TASKS) if args.demos == ["all"] else args.demos
+    if not tasks or len(set(tasks)) != len(tasks) or any(t not in TASKS for t in tasks):
+        parser.error("Choose distinct demo names from --list, or all")
+    if args.seed is not None and (args.seed < 0 or (set(tasks) & {"scoop_soup", "pour_tea"} and args.seed != 0)):
+        parser.error("Use a nonnegative seed and seed 0 for the calibrated soup and pouring scenes")
+    if not PYTHON.is_file():
+        parser.error("Run ./install.sh first")
+    if args.output:
+        base = args.output.resolve()
+        base.mkdir(parents=True, exist_ok=False)
+    else:
+        (ROOT/"runs").mkdir(exist_ok=True)
+        base = Path(tempfile.mkdtemp(prefix="run-", dir=ROOT/"runs"))
+    ok = True
+    for task in tasks:
+        seeds = [args.seed] if args.seed is not None else ([0, 4] if task == "gentle_grasp" else [0])
+        for seed in seeds:
+            folder = base/task/f"seed-{seed}"
+            passed = collect(task, seed, folder, args.device, args.soup_mode)
+            if args.video:
+                attempt_path = folder / "attempt.json"
+                attempt = json.loads(attempt_path.read_text())
+                attempt["reproduce"] += " --video"
+                attempt["physics_passed"] = passed
+                if passed:
+                    result = subprocess.run([str(RUNTIME / "render"), str(folder / "episode.npz"),
+                                             str(folder / "episode.mp4"), "--device", args.device])
+                    passed = result.returncode == 0
+                    attempt["video"] = {"passed": passed, "exit_code": result.returncode,
+                                        "file": "episode.mp4", "verification": "episode.video.json"}
+                else:
+                    attempt["video"] = {"passed": False, "skipped": "physics check failed"}
+                attempt["passed"] = passed
+                temporary = folder / ".attempt.json.tmp"
+                temporary.write_text(json.dumps(attempt, indent=2) + "\n")
+                temporary.replace(attempt_path)
+            ok = ok and passed
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

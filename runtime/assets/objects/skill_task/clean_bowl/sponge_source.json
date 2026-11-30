@@ -1,0 +1,117 @@
+{
+  "repository": "https://huggingface.co/datasets/nvidia/simready-assets",
+  "revision": "4763fbfaa4f8e97658e68b57d01b4c86659e08b5",
+  "license": "CC-BY-4.0",
+  "files": [
+    {
+      "path": "cleaning_sponge_e01/.metadata/LICENSE.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/MuJoCo/disabled.usda",
+      "bytes": 4267,
+      "sha256": "e61cb29f8fd53c2448a9153e381e1dda3c54f28e54c408fedbcc0350d7096592"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/MuJoCo/enabled.usda",
+      "bytes": 5322,
+      "sha256": "b159f08709de9bd0ec3772bead3a1fcd693a5f4ca125bdc4f4c3cc8d76ed144c"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/Newton/disabled.usda",
+      "bytes": 4267,
+      "sha256": "e61cb29f8fd53c2448a9153e381e1dda3c54f28e54c408fedbcc0350d7096592"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/Newton/enabled.usda",
+      "bytes": 5184,
+      "sha256": "5957f0d2dd825cebcff0de25cfaa0fa3630253ce3e39d082e277a5a2a808442e"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/PhysX/disabled.usda",
+      "bytes": 4267,
+      "sha256": "e61cb29f8fd53c2448a9153e381e1dda3c54f28e54c408fedbcc0350d7096592"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/PhysX/enabled.usda",
+      "bytes": 4655,
+      "sha256": "00c33e1cfb1b998fdec247fa5aa113a518d52b93c7dddea9831a59d75a0432e1"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/Physics/physics.usda",
+      "bytes": 5118,
+      "sha256": "ec90589784d1a6b5cfb4510172297fce9ab7976b040c603a7d55e532492e779b"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/base.usda",
+      "bytes": 9034,
+      "sha256": "e3b8b809ddaf0a83c014bc6870a7d64fba6d7040a591876dd0397cec9b3318fc"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/geometries.usd",
+      "bytes": 440435,
+      "sha256": "2dec271deccdd85253ea8f5ef357d7003b8b801abe0a6d07e49732a970e580b6"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/instances.usda",
+      "bytes": 6258,
+      "sha256": "60e6fc30eb4db435ded76fe4a522f74e52f70ee0c5373438002f244e7980120f"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/instances_mujoco.usda",
+      "bytes": 6530,
+      "sha256": "2dafe689b1614b9b96ee5be367b69822f4ea94fe86e0417c28ff4fea11fc304d"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/instances_newton.usda",
+      "bytes": 6381,
+      "sha256": "595704134971d0fc1eff116d75641380cdd0c2e47856e985e252147bdc78bb17"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/instances_physx.usda",
+      "bytes": 6398,
+      "sha256": "12e045d852b0a7be1c5632cb4a255b780cea706a4d8561c27a9317a1cd41920f"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/payloads/materials.usda",
+      "bytes": 14650,
+      "sha256": "35b4a3c94c81273950a2ac17217b62074309cbc204ce51b41dc73d25bc7f9926"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/sm_cleaning_sponge_e01_01.usd",
+      "bytes": 21596,
+      "sha256": "b06960cd92f55567ca4576f5346dbc7e15a231b4290dadca0bd3473511755a97"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/source_assets/OmniPBR.mdl",
+      "bytes": 16010,
+      "sha256": "6e6b3acbccd236e21a6c29964a431d2a53e77251cc6b8b1bc975eb1c62da1781"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/source_assets/OmniPBRBase.mdl",
+      "bytes": 19369,
+      "sha256": "a8fd9fe174e91892e94d06da90ba453a124024c2ce2c033be9d82c9e2f76a3b7"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/source_assets/OmniPBR_ClearCoat.mdl",
+      "bytes": 29789,
+      "sha256": "d84c5ba482561c0eaea2e0c5b607358af549e36cd921773462f92dbc4f32cbc3"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/source_assets/t_sponge_yellow_e01_alb.png",
+      "bytes": 287329,
+      "sha256": "00a5703e7373480af166be45de9b35285ffa2eb94182e7410703cd6ec69d8818"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/source_assets/t_sponge_yellow_e01_nor.png",
+      "bytes": 367902,
+      "sha256": "f46b09ae38bd5e844e8c249ed417b3f16214eb8c466442627bf0f07e2782129b"
+    },
+    {
+      "path": "cleaning_sponge_e01/simready_usd/source_assets/t_sponge_yellow_e01_orm.png",
+      "bytes": 119555,
+      "sha256": "36f85c260ff142b71ec89b61b7a57e6e0aa6464d9436b153ca47f12cfd8625a7"
+    }
+  ]
+}

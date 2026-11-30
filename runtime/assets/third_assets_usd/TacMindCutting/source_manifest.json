@@ -1,0 +1,111 @@
+{
+  "repo_id": "EmbodiedSWE/robobench-assets",
+  "asset_revision": "62fab5b70ccb0103c60c4ca39236abae2cc8e900",
+  "tacmind_repository": "https://github.com/Tacmind-Bench/TacMind",
+  "tacmind_source_commit": "046f7bf48865f3d3b48e64614350777fb5d5d163",
+  "provenance": "TacMind/assets/SOURCES.cutting.json and third_party/robobench/robobench/assets_manifest.json",
+  "files": [
+    {
+      "path": "banana/basecolor.jpg",
+      "remote_path": "robobench/suites/cutting/assets/banana/basecolor.jpg",
+      "sha256": "6a1cd9267c2182d2c9a54ee2724487a2ae9bfee3279077e638715dff900c086f",
+      "bytes": 1798459
+    },
+    {
+      "path": "banana/piece_0.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_0.usd",
+      "sha256": "dc56b9648a85046c3c2ed262a37672d994ba7efc8b71294559457c42970a4f5f",
+      "bytes": 53341
+    },
+    {
+      "path": "banana/piece_1.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_1.usd",
+      "sha256": "fddc853f36f5ca16ea35743a71aa84db0eef39ba5d37e1c826152f9aa98ffc81",
+      "bytes": 26343
+    },
+    {
+      "path": "banana/piece_2.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_2.usd",
+      "sha256": "9ecf209d99046dbee8438d51a80bba460daf755e1f9fc17caf513b59b43c084b",
+      "bytes": 20593
+    },
+    {
+      "path": "banana/piece_3.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_3.usd",
+      "sha256": "530af5cff22b45a42de67d7d6a690013638e43bfeee4bd4baa6803497965ee8b",
+      "bytes": 19367
+    },
+    {
+      "path": "banana/piece_4.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_4.usd",
+      "sha256": "d2fa10417e4d1fefa6b40329adb02e8404c7a904f842da8eb370f871684cdf30",
+      "bytes": 18290
+    },
+    {
+      "path": "banana/piece_5.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_5.usd",
+      "sha256": "cc4427fc26bd5408da4067badfec7a5ca275d8289c2be1af019a386ab2984fdf",
+      "bytes": 18371
+    },
+    {
+      "path": "banana/piece_6.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_6.usd",
+      "sha256": "c28accff468148fb7aaf9d07a90c896c0e234aa31d2d9faa84d46ad9ddaa0c39",
+      "bytes": 19379
+    },
+    {
+      "path": "banana/piece_7.usd",
+      "remote_path": "robobench/suites/cutting/assets/banana/piece_7.usd",
+      "sha256": "453d250772a9dbb27e284cfe1d4c94ef599a1315ec978968397891db01f44797",
+      "bytes": 34354
+    },
+    {
+      "path": "chopping_board.usd",
+      "remote_path": "robobench/suites/cutting/assets/chopping_board.usd",
+      "sha256": "b6639d8f7f5a26a5c9444162e485e1c945f0d3558c2bbf34ac59dbc178fda081",
+      "bytes": 869183
+    },
+    {
+      "path": "chopping_board_textures/7443619-files-24.jpg",
+      "remote_path": "robobench/suites/cutting/assets/chopping_board_textures/7443619-files-24.jpg",
+      "sha256": "98781c58f12c493c7b6fb72d05e7c25cbd740ea2a118fda3c37d8ce5fbbf3666",
+      "bytes": 1992330
+    },
+    {
+      "path": "chopping_board_textures/7443619-files-42.jpg",
+      "remote_path": "robobench/suites/cutting/assets/chopping_board_textures/7443619-files-42.jpg",
+      "sha256": "ba75bb47f43750e30cca46348ad78640bcb5e810945ac010110f46b04f42def9",
+      "bytes": 481788
+    },
+    {
+      "path": "chopping_board_textures/7443619-files-43.jpg",
+      "remote_path": "robobench/suites/cutting/assets/chopping_board_textures/7443619-files-43.jpg",
+      "sha256": "8c9b522d5ff3f796a08624faca73520d4dabd640e2a7e48895dc2936994a61d1",
+      "bytes": 631660
+    },
+    {
+      "path": "chopping_board_textures/7443619-files-7.jpg",
+      "remote_path": "robobench/suites/cutting/assets/chopping_board_textures/7443619-files-7.jpg",
+      "sha256": "b810886b7363729e5a8e5ba4c50839086902f46b9566ba6fd2261c6a18bbe6e5",
+      "bytes": 753400
+    },
+    {
+      "path": "chopping_board_textures/7443619-files-8.jpg",
+      "remote_path": "robobench/suites/cutting/assets/chopping_board_textures/7443619-files-8.jpg",
+      "sha256": "cef86c6050c85c2df05b9bb53ea978ef0d425e14414c5482e24f4be0fe1ac611",
+      "bytes": 915812
+    },
+    {
+      "path": "knife22r/basecolor.png",
+      "remote_path": "robobench/suites/cutting/assets/knife22r/basecolor.png",
+      "sha256": "abf55da906cf4e50fe3df135fbdbfee06bda5d1bcf2991dfe02236ba0921610d",
+      "bytes": 63620
+    },
+    {
+      "path": "knife22r/piece_0.usd",
+      "remote_path": "robobench/suites/cutting/assets/knife22r/piece_0.usd",
+      "sha256": "846fab80e8455224ac6a889c8bda6189c6b0f1908a53edc24715c2aa8b20f743",
+      "bytes": 543793
+    }
+  ]
+}

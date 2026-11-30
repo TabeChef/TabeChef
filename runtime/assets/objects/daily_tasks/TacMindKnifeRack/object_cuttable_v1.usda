@@ -1,0 +1,120 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Asset"
+{
+    custom string newtonbench:designSource = "TacMind bundled RoboBench SliceFoodScene two-notch steel rest, reoriented for axial extraction"
+
+    def Material "Steel" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        token outputs:surface.connect = </Asset/Steel/Surface.outputs:surface>
+        float physics:dynamicFriction = 0.4
+        float physics:restitution = 0
+        float physics:staticFriction = 0.5
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.65, 0.69, 0.73)
+            float inputs:metallic = 0.85
+            float inputs:roughness = 0.42
+            token outputs:surface
+        }
+    }
+
+    def "Support_0"
+    {
+        def Cube "Floor" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            bool physics:collisionEnabled = 1
+            color3f[] primvars:displayColor = [(0.65, 0.69, 0.73)]
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.06, 0.044)
+            double3 xformOp:translate = (0.06364849066537723, -7.786823051724393e-18, 0.02200000000000002)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Front" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            bool physics:collisionEnabled = 1
+            color3f[] primvars:displayColor = [(0.65, 0.69, 0.73)]
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.012, 0.025)
+            double3 xformOp:translate = (0.06364849066537723, -0.010200000000000008, 0.056500000000000036)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Back" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            bool physics:collisionEnabled = 1
+            color3f[] primvars:displayColor = [(0.65, 0.69, 0.73)]
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.012, 0.025)
+            double3 xformOp:translate = (0.06364849066537723, 0.010199999999999994, 0.056500000000000036)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def "Support_1"
+    {
+        def Cube "Floor" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            bool physics:collisionEnabled = 1
+            color3f[] primvars:displayColor = [(0.65, 0.69, 0.73)]
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.06, 0.049664706)
+            double3 xformOp:translate = (0.19677305665894648, -1.0770401747355018e-17, 0.024832352240457545)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Front" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            bool physics:collisionEnabled = 1
+            color3f[] primvars:displayColor = [(0.65, 0.69, 0.73)]
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.012, 0.025)
+            double3 xformOp:translate = (0.19677305665894648, -0.010200000000000011, 0.06216470448091509)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Back" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            bool physics:collisionEnabled = 1
+            color3f[] primvars:displayColor = [(0.65, 0.69, 0.73)]
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.012, 0.025)
+            double3 xformOp:translate = (0.19677305665894648, 0.01019999999999999, 0.06216470448091509)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+}

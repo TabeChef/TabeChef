@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+DESCRIPTION = "Render calibrated state and tactile observations from an existing attempt with Isaac Sim Kit."
+import argparse
+import json
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+import sys
+
+root = Path(__file__).resolve().parent
+project_root = root.parent
+parser = argparse.ArgumentParser(description=DESCRIPTION)
+parser.add_argument("episode", type=Path)
+parser.add_argument("output", type=Path)
+parser.add_argument("--stride", type=int)
+parser.add_argument("--device", default="cuda:0")
+args = parser.parse_args()
+episode, output = args.episode.resolve(), args.output.resolve()
+if output.suffix.lower() != ".mp4":
+    parser.error("Choose an .mp4 output file")
+task = json.loads(episode.with_suffix(".json").read_text())["task"]
+profile = json.loads((root/"config/collection_render.json").read_text())
+if task == "banana_mpm_franka":
+    for k, v in json.loads((root/"config/banana_mpm_render.json").read_text()).items():
+        profile[k].update(v)
+profile["device"] = args.device
+if args.stride is None:
+    args.stride = {"banana_mpm_franka": 16, "scoop_soup": 4, "open_box": 16, "pour_tea": 2, "gentle_grasp": 4, "clean_bowl": 10}[task]
+if args.stride is not None:
+    if args.stride < 1:
+        parser.error("stride must be positive")
+    profile["video"]["stride"] = args.stride
+if any(path.exists() for path in (output, output.with_suffix(".render.json"), output.with_suffix(".video.json"), output.with_suffix(".kit.log"))):
+    parser.error("Choose a new .mp4 output")
+output.parent.mkdir(parents=True, exist_ok=True)
+state = Path(os.environ.get("NEWTONBENCH_STATE", project_root/".runtime")).resolve()
+kit = Path(os.environ.get("UV_PROJECT_ENVIRONMENT", project_root / ".venv")).resolve() / "bin/python"
+if not kit.is_file():
+    parser.error("Run ./install.sh first")
+liquid = task in ("scoop_soup", "pour_tea")
+renderer = "render_liquid_collection.py" if liquid else "render_task.py"
+cmd = [str(kit), "scripts/run_newtonbench_kit.py", "scripts/"+renderer, "--data", str(episode),
+       "--output", str(output), "--render-profile-json", json.dumps(profile)]
+if not liquid:
+    cmd.extend(["--visualizer", "kit"])
+env = os.environ.copy()
+for key in ("DISPLAY","LD_LIBRARY_PATH","PYTHONPATH","PYTHONHOME"):
+    env.pop(key,None)
+for key, name in {"TMPDIR":"tmp","XDG_CACHE_HOME":"cache","XDG_DATA_HOME":"share","XDG_CONFIG_HOME":"config",
+                  "__GL_SHADER_DISK_CACHE_PATH":"gl-shaders","CUDA_CACHE_PATH":"cuda","WARP_CACHE_PATH":"warp","MPLCONFIGDIR":"mpl"}.items():
+    folder = state/"render"/name
+    folder.mkdir(parents=True, exist_ok=True)
+    env[key] = str(folder)
+env.pop("OLDPWD", None)
+env.update(NEWTONBENCH_KIT_STATE=str(state/"render"), PWD=str(root), NEWTONBENCH_RTX=str(project_root/".rtx"), HEADLESS="1", PYTHONUNBUFFERED="1", PYTHONDONTWRITEBYTECODE="1",
+           ISAACSIM_ASSET_ROOT=str(root/"assets/embodiments/franka/upstream"))
+with tempfile.TemporaryDirectory(dir=env["TMPDIR"], prefix="replay-") as scratch:
+    env["NEWTONBENCH_RENDER_SCRATCH"] = scratch
+    with output.with_suffix(".kit.log").open("x") as log:
+        rc = subprocess.run(cmd, env=env, cwd=root, stdout=log, stderr=subprocess.STDOUT, start_new_session=True).returncode
+sidecar = output.with_suffix(".render.json")
+ok = rc == 0 and sidecar.is_file() and json.loads(sidecar.read_text()).get("success") and output.is_file()
+if ok:
+    with output.with_suffix(".video.json").open("x") as check, output.with_suffix(".kit.log").open("a") as log:
+        result = subprocess.run([str(kit), str(root / "scripts/verify_video.py"), str(episode), str(output)],
+                                env=env, cwd=root, stdout=check, stderr=log)
+    ok = result.returncode == 0
+print(f"{task} {output} {'PASS' if ok else 'FAIL'}")
+sys.exit(0 if ok else 1)

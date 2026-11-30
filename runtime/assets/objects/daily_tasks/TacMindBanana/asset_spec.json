@@ -1,0 +1,96 @@
+{
+  "id": "TacMindBanana",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "source_manifest": "assets/third_assets_usd/TacMindCutting/source_manifest.json",
+  "static": false,
+  "piece_count": 4,
+  "seam_count": 0,
+  "chunks": [
+    {
+      "id": "chunk_0",
+      "body_path": "/Asset/Chunk_0",
+      "source_piece_indices": [
+        0,
+        1
+      ],
+      "position_m": [
+        -0.10944876835612126,
+        -0.003806039241572131,
+        0.022827738904654196
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "chunk_1",
+      "body_path": "/Asset/Chunk_1",
+      "source_piece_indices": [
+        2,
+        3
+      ],
+      "position_m": [
+        -0.03614582346957901,
+        0.032742456062877144,
+        0.026532071560597923
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "chunk_2",
+      "body_path": "/Asset/Chunk_2",
+      "source_piece_indices": [
+        4,
+        5
+      ],
+      "position_m": [
+        0.036517940622727146,
+        0.0172342144888038,
+        0.02536235197207212
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "chunk_3",
+      "body_path": "/Asset/Chunk_3",
+      "source_piece_indices": [
+        6,
+        7
+      ],
+      "position_m": [
+        0.10965510657226286,
+        -0.020344018235790608,
+        0.026281261693708195
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "initial_state": "four_separated_free_chunks",
+  "chunk_gap_m": 0.008,
+  "cutting_model": "precut_compound_rigid_chunks",
+  "deformation": false,
+  "damage_model": false
+}

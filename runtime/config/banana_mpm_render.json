@@ -1,0 +1,9 @@
+{
+  "camera": {
+    "resolution": [1920, 1080]
+  },
+  "video": {
+    "stride": 1,
+    "speed": 1.0
+  }
+}

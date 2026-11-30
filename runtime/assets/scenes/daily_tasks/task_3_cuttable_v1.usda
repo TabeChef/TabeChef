@@ -1,0 +1,351 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    custom bool newtonbench:runtimeValidated = 0
+    custom string newtonbench:scope = "assets_and_workflow_contract_only"
+    custom string newtonbench:taskId = "Franka-Banana-Preparation-v1"
+    custom string newtonbench:workflowConfig = "../../../config/banana_preparation_scene.json"
+
+    def PhysicsScene "PhysicsScene"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+
+    def Xform "Ground" (
+        prepend references = @../../objects/common/Ground/object.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "Table" (
+        prepend references = @../../objects/daily_tasks/BananaWorkTable/object.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (0, 0, 0.85)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "CuttingBoard" (
+        prepend references = @../../objects/daily_tasks/TacMindCuttingBoard/object_cuttable_v1.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (-0.23, 0.1, 0.85)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "Banana" (
+        prepend references = @../../objects/daily_tasks/TacMindBanana/object_cuttable_v1.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (-0.23, 0.1, 0.8751382086277008)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "Knife" (
+        prepend references = @../../objects/daily_tasks/TacMindKnife/object_cuttable_v1.usda@</Asset>
+    )
+    {
+        quatd xformOp:orient = (0.6858030788909074, 0.6858030788909073, -0.17226182683273722, 0.17226182683273725)
+        double3 xformOp:translate = (-0.42, -0.19, 0.9290569431658481)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+    }
+
+    def Xform "KnifeRack" (
+        prepend references = @../../objects/daily_tasks/TacMindKnifeRack/object_cuttable_v1.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (-0.42, -0.19, 0.85)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "BowlContainer" (
+        prepend references = @../../objects/daily_tasks/BananaBowlContainer/object.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (0.38, -0.03, 0.85)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "Bowl" (
+        prepend references = @../../objects/daily_tasks/Bowl/object.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (0.32, -0.065, 0.8596)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "Eraser" (
+        prepend references = @../../objects/daily_tasks/Eraser/object.usda@</Asset>
+    )
+    {
+        double3 xformOp:translate = (0.02, -0.2, 0.85)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "Debris"
+    {
+        custom string newtonbench:origin = "preplaced cleaning targets, not banana fracture fragments"
+
+        def Xform "crumb_00" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.33, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_01" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.30777777777777776, 0.19299999999999998, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_02" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.2855555555555556, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_03" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.26333333333333336, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_04" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.2411111111111111, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_05" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.2188888888888889, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_06" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.19666666666666668, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_07" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.17444444444444446, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_08" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.15222222222222223, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+
+        def Xform "crumb_09" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (0, 0, 0)
+            float3 physics:diagonalInertia = (3.6643535e-10, 3.6643535e-10, 3.6643535e-10)
+            float physics:mass = 0.0001017876
+            double3 xformOp:translate = (-0.13, 0.193, 0.8781382086277008)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Sphere "Sphere" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/DebrisMaterial>
+                rel material:binding:physics = </World/DebrisMaterial>
+                double radius = 0.003
+            }
+        }
+    }
+
+    def Material "DebrisMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        token outputs:surface.connect = </World/DebrisMaterial/Surface.outputs:surface>
+        float physics:dynamicFriction = 0.4
+        float physics:restitution = 0
+        float physics:staticFriction = 0.5
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.78, 0.64, 0.28)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.7
+            token outputs:surface
+        }
+    }
+
+    def "Targets"
+    {
+        def Xform "BowlPlacement"
+        {
+            custom string newtonbench:usage = "asset-local target metadata; not a robot end-effector pose"
+            double3 xformOp:translate = (0.38, -0.245, 0.85)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "KnifeGrasp"
+        {
+            custom string newtonbench:usage = "asset-local target metadata; not a robot end-effector pose"
+            quatd xformOp:orient = (0.6858030788909074, 0.6858030788909073, -0.17226182683273722, 0.17226182683273725)
+            double3 xformOp:translate = (-0.447939470862488, -0.19, 0.9282594671949341)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Xform "KnifeDock"
+        {
+            custom string newtonbench:usage = "asset-local target metadata; not a robot end-effector pose"
+            quatd xformOp:orient = (0.6858030788909074, 0.6858030788909073, -0.17226182683273722, 0.17226182683273725)
+            double3 xformOp:translate = (-0.42, -0.19, 0.9290569431658481)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Xform "KnifeExtractionEnd"
+        {
+            custom string newtonbench:usage = "asset-local target metadata; not a robot end-effector pose"
+            quatd xformOp:orient = (0.6858030788909074, 0.6858030788909073, -0.17226182683273722, 0.17226182683273725)
+            double3 xformOp:translate = (-0.7, -0.19, 0.9290569431658481)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+}

@@ -1,0 +1,93 @@
+#usda 1.0
+(
+    defaultPrim = "panda"
+    doc = "Match H1/H2 contact faces to the loaded g1ws SDK active area. Legacy H3 discriminator geometry remains separate."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "panda" (
+    prepend references = @franka_xensews_skill.usda@
+)
+{
+    over "Geometry"
+    {
+        over "panda_link0"
+        {
+            over "panda_link1"
+            {
+                over "panda_link2"
+                {
+                    over "panda_link3"
+                    {
+                        over "panda_link4"
+                        {
+                            over "panda_link5"
+                            {
+                                over "panda_link6"
+                                {
+                                    over "panda_link7"
+                                    {
+                                        over "panda_hand"
+                                        {
+                                            over "panda_leftfinger"
+                                            {
+                                                over "GelSurface"
+                                                {
+                                                    over "SkillGelCollider"
+                                                    {
+                                                        custom int mjc:condim = 4
+                                                        custom float[] mjc:solimp = [0.9999, 0.9999, 0.001, 0.5, 2]
+                                                        double3 xformOp:scale = (0.0173, 0.02914, 0.002)
+                                                    }
+
+                                                    over "SkillCaseCollider" (
+                                                        active = false
+                                                    )
+                                                    {
+                                                    }
+
+                                                    def Xform "SkillCaseColliderContour" (
+                                                        references = @xensews_case_contour.usda@</CaseContour>
+                                                    )
+                                                    {
+                                                    }
+                                                }
+                                            }
+
+                                            over "panda_rightfinger"
+                                            {
+                                                over "GelSurface"
+                                                {
+                                                    over "SkillGelCollider"
+                                                    {
+                                                        custom int mjc:condim = 4
+                                                        custom float[] mjc:solimp = [0.9999, 0.9999, 0.001, 0.5, 2]
+                                                        double3 xformOp:scale = (0.0173, 0.02914, 0.002)
+                                                    }
+
+                                                    over "SkillCaseCollider" (
+                                                        active = false
+                                                    )
+                                                    {
+                                                    }
+
+                                                    def Xform "SkillCaseColliderContour" (
+                                                        references = @xensews_case_contour.usda@</CaseContour>
+                                                    )
+                                                    {
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

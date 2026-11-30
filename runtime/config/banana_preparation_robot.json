@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "scene": "assets/scenes/daily_tasks/task_3.usda",
+  "robot_scene": "assets/scenes/daily_tasks/task_3_robot.usda",
+  "robot_asset": "assets/embodiments/franka/banana/franka_xensews_skill_active_surface.usda",
+  "mount_position_world_m": [
+    -0.1,
+    -0.49,
+    0.85
+  ],
+  "mount_yaw_deg": 90.0,
+  "pedestal_size_m": [
+    0.25,
+    0.25,
+    0.85
+  ],
+  "home_arm_rad": [
+    0.0,
+    -0.569,
+    0.0,
+    -2.81,
+    0.0,
+    3.037,
+    0.741
+  ],
+  "finger_joint_m": 0.039,
+  "grasp_orientation_world_wxyz": [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "knife_pregrasp_clearance_m": 0.1,
+  "bringup_motion_joint": "panda_joint7",
+  "bringup_motion_rad": 0.04,
+  "bringup_motion_duration_s": 1.5,
+  "physics_hz": 120,
+  "substeps": 8,
+  "settle_steps": 480,
+  "contact_gap_m": 0.0001,
+  "max_knife_settle_drift_m": 0.02,
+  "max_knife_settle_angle_rad": 0.25,
+  "knife_stationary_window_s": 0.5,
+  "max_knife_stationary_drift_m": 0.001,
+  "max_knife_stationary_angle_rad": 0.01,
+  "scope": "robot_mount_reset_and_motor_control; manipulation_skills_are_not_yet_executed",
+  "gel_contact_dimension": 4,
+  "gel_contact_impedance": [
+    0.9999,
+    0.9999,
+    0.001,
+    0.5,
+    2.0
+  ],
+  "cpu_noslip_iterations": 20,
+  "friction_cone": "elliptic",
+  "friction_impratio": 1.0,
+  "enable_multiccd": true,
+  "solver_tolerance": 1e-08
+}

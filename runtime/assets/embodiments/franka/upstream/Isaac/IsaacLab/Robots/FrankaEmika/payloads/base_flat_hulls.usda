@@ -1,0 +1,141 @@
+#usda 1.0
+(
+    defaultPrim = "panda"
+    doc = "Flat-instance convex-hull collider overlay for the MuJoCo Menagerie Franka Panda."
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "panda"
+{
+    over "Geometry"
+    {
+        over "panda_link0"
+        {
+            def Xform "link0_c" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                instanceable = true
+                references = @./instances_physx_hulls_clean.usda@</Instances/link0_c>
+            )
+            {
+                custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+            }
+
+            over "panda_link1"
+            {
+                def Xform "link1_c" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                    instanceable = true
+                    references = @./instances_physx_hulls_clean.usda@</Instances/link1_c>
+                )
+                {
+                    custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                }
+
+                over "panda_link2"
+                {
+                    def Xform "link2_c" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                        instanceable = true
+                        references = @./instances_physx_hulls_clean.usda@</Instances/link2_c>
+                    )
+                    {
+                        custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                    }
+
+                    over "panda_link3"
+                    {
+                        def Xform "link3_c" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                            instanceable = true
+                            references = @./instances_physx_hulls_clean.usda@</Instances/link3_c>
+                        )
+                        {
+                            custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                        }
+
+                        over "panda_link4"
+                        {
+                            def Xform "link4_c" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                instanceable = true
+                                references = @./instances_physx_hulls_clean.usda@</Instances/link4_c>
+                            )
+                            {
+                                custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                            }
+
+                            over "panda_link5"
+                            {
+                                def Xform "link5_c0" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                    instanceable = true
+                                    references = @./instances_physx_hulls_clean.usda@</Instances/link5_c0>
+                                )
+                                {
+                                    custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                }
+
+                                def Xform "link5_c1" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                    instanceable = true
+                                    references = @./instances_physx_hulls_clean.usda@</Instances/link5_c1>
+                                )
+                                {
+                                    custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                }
+
+                                def Xform "link5_c2" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                    instanceable = true
+                                    references = @./instances_physx_hulls_clean.usda@</Instances/link5_c2>
+                                )
+                                {
+                                    custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                }
+
+                                over "panda_link6"
+                                {
+                                    def Xform "link6_c" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                        instanceable = true
+                                        references = @./instances_physx_hulls_clean.usda@</Instances/link6_c>
+                                    )
+                                    {
+                                        custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                    }
+
+                                    over "panda_link7"
+                                    {
+                                        def Xform "link7_c" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                            instanceable = true
+                                            references = @./instances_physx_hulls_clean.usda@</Instances/link7_c>
+                                        )
+                                        {
+                                            custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                        }
+
+                                        over "panda_hand"
+                                        {
+                                            def Xform "hand_c" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                instanceable = true
+                                                references = @./instances_physx_hulls_clean.usda@</Instances/hand_c>
+                                            )
+                                            {
+                                                custom rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

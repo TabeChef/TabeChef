@@ -1,0 +1,75 @@
+#usda 1.0
+(
+    defaultPrim = "panda"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "panda" (
+    prepend references = @franka_xensews_skill_soft.usda@
+)
+{
+    def "Geometry"
+    {
+        def "panda_link0"
+        {
+            def "panda_link1"
+            {
+                def "panda_link2"
+                {
+                    def "panda_link3"
+                    {
+                        def "panda_link4"
+                        {
+                            def "panda_link5"
+                            {
+                                def "panda_link6"
+                                {
+                                    def "panda_link7"
+                                    {
+                                        def "panda_hand"
+                                        {
+                                            def "panda_leftfinger"
+                                            {
+                                                def "XenseWS"
+                                                {
+                                                    def Xform "AdapterSensor"
+                                                    {
+                                                        def Xform "Assembly" (
+                                                            prepend references = @xensews/franka_adapter_sensor.usdc@
+                                                        )
+                                                        {
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            def "panda_rightfinger"
+                                            {
+                                                def "XenseWS"
+                                                {
+                                                    def Xform "AdapterSensor"
+                                                    {
+                                                        float xformOp:rotateZ = 180
+                                                        uniform token[] xformOpOrder = ["xformOp:rotateZ"]
+
+                                                        def Xform "Assembly" (
+                                                            prepend references = @xensews/franka_adapter_sensor.usdc@
+                                                        )
+                                                        {
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

@@ -1,0 +1,78 @@
+{
+  "fps": 15,
+  "frame_count": 1713,
+  "sections": [
+    {
+      "phase": "open",
+      "label": "打开锅盖",
+      "start_frame": 0,
+      "end_frame": 184
+    },
+    {
+      "phase": "pickup",
+      "label": "拿起汤勺",
+      "start_frame": 185,
+      "end_frame": 371
+    },
+    {
+      "phase": "stir",
+      "label": "搅拌米汤",
+      "start_frame": 372,
+      "end_frame": 468
+    },
+    {
+      "phase": "serve",
+      "label": "舀汤入碗",
+      "start_frame": 469,
+      "end_frame": 1612
+    },
+    {
+      "phase": "place",
+      "label": "放下汤勺",
+      "start_frame": 1613,
+      "end_frame": 1712
+    }
+  ],
+  "joins": [
+    {
+      "phase": "pickup",
+      "ladle_jump_mm": 0.0,
+      "hand_jump_mm": 1.20205557346344
+    },
+    {
+      "phase": "stir",
+      "ladle_jump_mm": 1.8196269273757935,
+      "hand_jump_mm": 1.820330023765564
+    },
+    {
+      "phase": "serve",
+      "ladle_jump_mm": 0.053068775683641434,
+      "hand_jump_mm": 0.1960475742816925
+    },
+    {
+      "phase": "place",
+      "ladle_jump_mm": 1.536455512046814,
+      "hand_jump_mm": 1.5439971685409546
+    }
+  ],
+  "collision_candidate_frames": {},
+  "first_contact_candidates": {},
+  "grasp": "Kinematic acquisition, rigid held ladle, kinematic release",
+  "liquid": "GPU PBF stir replay followed by geometric-volume serving replay",
+  "front_camera_position_m": [
+    1.71,
+    0.0,
+    1.19
+  ],
+  "front_camera_target_m": [
+    0.44,
+    0.0,
+    0.31
+  ],
+  "front_fov_deg": 50.0,
+  "tactile_opening_validation": {
+    "equivalent_to": "pull_lid_tactile",
+    "verified_lid_hand_finger_transforms": true,
+    "max_matrix_element_delta": 0
+  }
+}

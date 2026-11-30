@@ -1,0 +1,57 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Asset"
+{
+    def Xform "body" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/knife22r/piece_0.usd@</Piece>
+    )
+    {
+        float physics:mass = 0.22
+
+        def Cube "GripSleeve" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Asset/GripMaterial>
+            rel material:binding:physics = </Asset/GripMaterial>
+            bool physics:collisionEnabled = 1
+            color3f[] primvars:displayColor = [(0.06, 0.22, 0.32)]
+            double size = 1
+            float3 xformOp:scale = (0.012, 0.016, 0.028)
+            double3 xformOp:translate = (-0.025, 0.0125, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Xform "GraspFrame"
+        {
+            custom string newtonbench:coordinateFrame = "knife rigid body local; clamp along local Z; not an end-effector pose"
+            double3 xformOp:translate = (-0.025, 0.0125, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Material "GripMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        token outputs:surface.connect = </Asset/GripMaterial/Surface.outputs:surface>
+        float physics:dynamicFriction = 0.64
+        float physics:restitution = 0
+        float physics:staticFriction = 0.8
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.06, 0.22, 0.32)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.7
+            token outputs:surface
+        }
+    }
+}

@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "units": "m",
+  "quaternion_convention": "wxyz",
+  "point_convention": "gripper_center_not_gel_or_ee",
+  "grasp_pose_knife": [
+    [
+      0.8813034520649923,
+      3.0531133177191805e-16,
+      -0.4725507648690541,
+      -0.01739643942434571
+    ],
+    [
+      -0.4725507648690541,
+      6.661338147750939e-16,
+      -0.8813034520649923,
+      0.006083072239674969
+    ],
+    [
+      8.326672684688674e-17,
+      1.0000000000000002,
+      7.771561172376096e-16,
+      -5.551115123125783e-16
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "blade_pose_knife": [
+    [
+      0.9005964189688994,
+      0.43465628965930614,
+      -5.651721577950217e-31,
+      0.09999999999999948
+    ],
+    [
+      -0.43465628965930614,
+      0.9005964189688994,
+      6.480764418783999e-31,
+      -0.08894447982311232
+    ],
+    [
+      7.906825230535926e-31,
+      -3.3799968964786503e-31,
+      1.0,
+      -6.661338147750939e-16
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "cut_pose_banana": [
+    [
+      0.0,
+      0.0,
+      -1.0,
+      0.0029999999999997806
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.028369297547172212
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.02565678804260376
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "seam_index": 3,
+  "approach_axis_banana": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "cut_axis_banana": [
+    0.0,
+    0.0,
+    -1.0
+  ],
+  "pregrasp_distance_m": 0.08,
+  "knife_extract_distance_m": 0.28,
+  "knife_lift_height_m": 0.12,
+  "cut_approach_distance_m": 0.08,
+  "cut_end_height_banana_m": 0.001,
+  "gripper_opening_m": 0.078,
+  "gripper_close_opening_m": 0.026,
+  "source": "Centered forehand quarters; align then continuous cut; release only after true contact and near full depth",
+  "usd_marker_paths": {
+    "grasp_pose_knife": "Knife/body/TaskMarkers/GripFrame",
+    "blade_pose_knife": "Knife/body/TaskMarkers/BladeFrame",
+    "cut_pose_banana": "Banana/TaskMarkers/CutFrame"
+  },
+  "grip_sleeve_follows_marker": false,
+  "knife_geometry": "contoured_handle18",
+  "banana_visual": "continuous_skin_v1",
+  "enter_kerf_after_release": false,
+  "tool_feedback_refinement": true,
+  "cut_seam_indices": [
+    1,
+    3,
+    5
+  ],
+  "cut_speed_multiplier": 3.0,
+  "upright_cut": true,
+  "continuous_cut": true,
+  "release_after_full_depth": true,
+  "stroke_speed_m_s": 0.022,
+  "transport_time_scale": 0.75,
+  "pickup_lift_speed_m_s": 0.025
+}

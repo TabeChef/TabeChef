@@ -1,0 +1,265 @@
+{
+  "id": "TacMindBanana",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "source_manifest": "assets/third_assets_usd/TacMindCutting/source_manifest.json",
+  "static": false,
+  "piece_count": 8,
+  "seam_count": 7,
+  "pieces": [
+    {
+      "id": "piece_0",
+      "body_path": "/Asset/Piece_0",
+      "position_m": [
+        -0.11313036945364677,
+        -0.026161556626171006,
+        0.028675381994522173
+      ],
+      "source_centroid_m": [
+        -0.08440984042665702,
+        0.0005479848322616213,
+        0.01137815239499597
+      ]
+    },
+    {
+      "id": "piece_1",
+      "body_path": "/Asset/Piece_1",
+      "position_m": [
+        -0.08176716725859579,
+        0.018549478143026744,
+        0.029415116597094285
+      ],
+      "source_centroid_m": [
+        -0.05304663823160604,
+        0.0012877194348337431,
+        -0.03333288237420178
+      ]
+    },
+    {
+      "id": "piece_2",
+      "body_path": "/Asset/Piece_2",
+      "position_m": [
+        -0.047986434664616245,
+        0.03264995775605748,
+        0.02796714559198533
+      ],
+      "source_centroid_m": [
+        -0.019265905637626497,
+        -0.00016025157027521044,
+        -0.04743336198723252
+      ]
+    },
+    {
+      "id": "piece_3",
+      "body_path": "/Asset/Piece_3",
+      "position_m": [
+        -0.016305212274541774,
+        0.03283495436969681,
+        0.025998640894947578
+      ],
+      "source_centroid_m": [
+        0.012415316752447971,
+        -0.002128756267312961,
+        -0.047618358600871845
+      ]
+    },
+    {
+      "id": "piece_4",
+      "body_path": "/Asset/Piece_4",
+      "position_m": [
+        0.01625866583081121,
+        0.02390364072464763,
+        0.025314935190259943
+      ],
+      "source_centroid_m": [
+        0.044979194857800955,
+        -0.002812461972000597,
+        -0.03868704495582267
+      ]
+    },
+    {
+      "id": "piece_5",
+      "body_path": "/Asset/Piece_5",
+      "position_m": [
+        0.04877721541464309,
+        0.010564788252959971,
+        0.025409770030972483
+      ],
+      "source_centroid_m": [
+        0.07749774444163283,
+        -0.002717627131288063,
+        -0.02534819248413501
+      ]
+    },
+    {
+      "id": "piece_6",
+      "body_path": "/Asset/Piece_6",
+      "position_m": [
+        0.08023531675035125,
+        -0.007306345055294487,
+        0.02691687111897053
+      ],
+      "source_centroid_m": [
+        0.108955845777341,
+        -0.0012105260432900202,
+        -0.00747705917588055
+      ]
+    },
+    {
+      "id": "piece_7",
+      "body_path": "/Asset/Piece_7",
+      "position_m": [
+        0.11507489639417448,
+        -0.03338169141628673,
+        0.028806338112525143
+      ],
+      "source_centroid_m": [
+        0.14379542542116422,
+        0.0006789409502645867,
+        0.01859828718511169
+      ]
+    }
+  ],
+  "seams": [
+    {
+      "id": "seam_0",
+      "joint_path": "/Asset/Seams/seam_0",
+      "bodies": [
+        "/Asset/Piece_0",
+        "/Asset/Piece_1"
+      ],
+      "anchor_local_m": [
+        -0.09591113277147331,
+        -0.003806039241572131,
+        0.02904524929580823
+      ],
+      "plane_normal_asset": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source_plane_x_m": -0.06719060374448357
+    },
+    {
+      "id": "seam_1",
+      "joint_path": "/Asset/Seams/seam_1",
+      "bodies": [
+        "/Asset/Piece_1",
+        "/Asset/Piece_2"
+      ],
+      "anchor_local_m": [
+        -0.06394075518098222,
+        0.025599717949542113,
+        0.028691131094539808
+      ],
+      "plane_normal_asset": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source_plane_x_m": -0.035220226153992465
+    },
+    {
+      "id": "seam_2",
+      "joint_path": "/Asset/Seams/seam_2",
+      "bodies": [
+        "/Asset/Piece_2",
+        "/Asset/Piece_3"
+      ],
+      "anchor_local_m": [
+        -0.0319703775904911,
+        0.032742456062877144,
+        0.026982893243466453
+      ],
+      "plane_normal_asset": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source_plane_x_m": -0.0032498485635013563
+    },
+    {
+      "id": "seam_3",
+      "joint_path": "/Asset/Seams/seam_3",
+      "bodies": [
+        "/Asset/Piece_3",
+        "/Asset/Piece_4"
+      ],
+      "anchor_local_m": [
+        6.938893903907228e-18,
+        0.02836929754717222,
+        0.02565678804260376
+      ],
+      "plane_normal_asset": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source_plane_x_m": 0.028720529026989752
+    },
+    {
+      "id": "seam_4",
+      "joint_path": "/Asset/Seams/seam_4",
+      "bodies": [
+        "/Asset/Piece_4",
+        "/Asset/Piece_5"
+      ],
+      "anchor_local_m": [
+        0.0319703775904911,
+        0.0172342144888038,
+        0.025362352610616215
+      ],
+      "plane_normal_asset": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source_plane_x_m": 0.06069090661748085
+    },
+    {
+      "id": "seam_5",
+      "joint_path": "/Asset/Seams/seam_5",
+      "bodies": [
+        "/Asset/Piece_5",
+        "/Asset/Piece_6"
+      ],
+      "anchor_local_m": [
+        0.06394075518098222,
+        0.0016292215988327405,
+        0.026163320574971505
+      ],
+      "plane_normal_asset": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source_plane_x_m": 0.09266128420797197
+    },
+    {
+      "id": "seam_6",
+      "joint_path": "/Asset/Seams/seam_6",
+      "bodies": [
+        "/Asset/Piece_6",
+        "/Asset/Piece_7"
+      ],
+      "anchor_local_m": [
+        0.09591113277147334,
+        -0.020344018235790608,
+        0.027861604615747836
+      ],
+      "plane_normal_asset": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "source_plane_x_m": 0.12463166179846309
+    }
+  ],
+  "cutting_model": "presegmented_rigid_bodies",
+  "deformation": false,
+  "damage_model": false
+}

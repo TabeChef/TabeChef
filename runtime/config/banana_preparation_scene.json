@@ -1,0 +1,361 @@
+{
+  "schema_version": 3,
+  "task_id": "Franka-Banana-Preparation-v1",
+  "scene": "assets/scenes/daily_tasks/task_3.usda",
+  "delivery_scope": "assets_and_workflow_contract_only",
+  "initial_state_tokens": [
+    "knife_in_dock",
+    "empty_gripper",
+    "banana_four_chunks_ready",
+    "container_already_open",
+    "bowl_in_container"
+  ],
+  "layout": {
+    "tabletop_z_m": 0.85,
+    "board_xy_m": [
+      -0.23,
+      0.1
+    ],
+    "banana_xy_m": [
+      -0.3414062736668886,
+      0.1
+    ],
+    "knife_root_xy_m": [
+      -0.42,
+      -0.19
+    ],
+    "knife_edge_height_above_table_m": 0.025,
+    "container_xy_m": [
+      0.24,
+      -0.08
+    ],
+    "container_yaw_deg": -90.0,
+    "container_opening_deg": 130.0,
+    "bowl_in_container_xy_m": [
+      -0.06,
+      -0.035
+    ],
+    "bowl_floor_z_in_container_m": 0.0096,
+    "bowl_place_offset_from_container_m": [
+      0.0,
+      -0.275,
+      0.0
+    ],
+    "eraser_xy_m": [
+      0.02,
+      -0.2
+    ]
+  },
+  "knife": {
+    "grip_center_local_m": [
+      0.023,
+      -0.014,
+      0
+    ],
+    "grip_center_x_bounds_m": [
+      -0.06,
+      0.06
+    ],
+    "grip_sleeve_size_m": [
+      0.012,
+      0.016,
+      0.028
+    ],
+    "mass_kg": 0.22,
+    "pull_axis_world": [
+      0,
+      0,
+      1
+    ],
+    "withdraw_distance_m": 0.12,
+    "extraction_mode": "vertical_withdrawal_with_spring_friction",
+    "lift_allowed_before_blade_clear": true,
+    "retention": "four passive lateral spring shoes and Coulomb contact friction; no attachment",
+    "return_strategy": "align_above_open_clip_then_lower_along_negative_world_Z_and_release_after_support",
+    "spring_clip": {
+      "station_x_m": [
+        0.09,
+        0.14
+      ],
+      "handle_rest_x_m": -0.025,
+      "pad_length_m": 0.018,
+      "pad_height_m": 0.018,
+      "pad_thickness_m": 0.006,
+      "initial_side_clearance_m": 0.0001,
+      "preload_displacement_m": 0.0015,
+      "spring_stiffness_n_m": 1500.0,
+      "spring_damping_n_s_m": 3.0,
+      "jaw_mass_kg": 0.025,
+      "friction_coefficient": 0.8,
+      "jaw_travel_m": 0.004,
+      "calibrated": false,
+      "fit_station_indices": [
+        2
+      ],
+      "station_preload_displacement_m": [
+        0.0015,
+        0.001
+      ]
+    }
+  },
+  "cleanup": {
+    "tool_asset_id": "Eraser",
+    "cycle_count": 2,
+    "cycle_definition": "one_outbound_and_one_return_stroke",
+    "debris_count": 0,
+    "debris_model": "preplaced_dynamic_rigid_spheres; not simulated fracture products",
+    "debris_radius_m": 0.003,
+    "local_board_strip_xy_m": [
+      [
+        -0.1,
+        0.093
+      ],
+      [
+        0.1,
+        0.093
+      ]
+    ],
+    "stroke_endpoints_board_xy_m": [
+      [
+        -0.14,
+        0.093
+      ],
+      [
+        0.38,
+        0.093
+      ]
+    ],
+    "debris_collection_zone_world_xy_m": [
+      [
+        0.11,
+        0.11
+      ],
+      [
+        0.2,
+        0.23
+      ]
+    ],
+    "banana_region_must_be_preserved": true,
+    "enabled": false
+  },
+  "blind_bowl": {
+    "container_source": "assets/objects/container/object.usd",
+    "container_role": "same_asset_as_open_box_demo; fixed_already_open_fixture",
+    "bowl_source": "assets/objects/daily_tasks/BananaServingBowl/object.usda",
+    "bowl_asset_id": "BananaServingBowl",
+    "outer_diameter_m": 0.17,
+    "inner_radius_m": 0.08,
+    "mass_kg": 0.18,
+    "grasp_mode": "pinch_one_rim_wall; not_the_full_bowl_diameter",
+    "rim_contact_center_bowl_local_m": [
+      0.0,
+      -0.0825,
+      0.074
+    ],
+    "rim_closing_axis_bowl_local": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rim_wall_thickness_m": 0.005,
+    "rim_nominal_contact_q_m": 0.004,
+    "search_x_offset_bounds_m": [
+      -0.015,
+      0.015
+    ],
+    "policy_observations": [
+      "robot_proprioception",
+      "left_tactile",
+      "right_tactile"
+    ],
+    "excluded_policy_observations": [
+      "bowl_ground_truth_pose",
+      "container_interior_camera",
+      "scene_preview"
+    ],
+    "place_after_extraction": true,
+    "accepted_carry_rotation_deg": 10.0
+  },
+  "banana_transfer": {
+    "grip_normal_target_per_pad_n": 4.0,
+    "diagnostic_force_ceiling_per_pad_n": 8.0,
+    "skill": "gentle_grasp",
+    "targets": "all_four_presegmented_chunks",
+    "destination_frame": "live_bowl_body",
+    "grasp_model": "source_rigid_segments_with_tactile_gel_contact",
+    "fruit_deformation_or_damage_model": false,
+    "force_limit_n": null,
+    "force_limit_status": "requires_banana_specific_calibration_before_runtime",
+    "release_height_above_bowl_rim_m": 0.015,
+    "placement_interior_radius_m": 0.07,
+    "chunk_ids": [
+      "chunk_0",
+      "chunk_1",
+      "chunk_2",
+      "chunk_3"
+    ],
+    "lift_distance_m": 0.08,
+    "transport_clearance_m": 0.015
+  },
+  "steps": [
+    {
+      "id": "01_extract_knife",
+      "label": "拿刀：从顶部竖直拔出，克服弹簧夹片摩擦阻力",
+      "owner": "user",
+      "skill_reference": "resistive_unplug",
+      "runtime_adapter_status": "pending",
+      "inputs": [
+        "knife_in_dock",
+        "empty_gripper"
+      ],
+      "invalidates": [
+        "knife_in_dock",
+        "empty_gripper"
+      ],
+      "outputs": [
+        "knife_held",
+        "blade_clear_of_rack"
+      ],
+      "diagnostic_entrypoint": "scripts/probe_banana_gripper.py"
+    },
+    {
+      "id": "02_return_knife",
+      "label": "放刀",
+      "owner": "user",
+      "skill_reference": "guided_return_to_dock",
+      "runtime_adapter_status": "pending",
+      "inputs": [
+        "knife_held",
+        "blade_clear_of_rack"
+      ],
+      "invalidates": [
+        "knife_held",
+        "blade_clear_of_rack"
+      ],
+      "outputs": [
+        "knife_in_dock",
+        "knife_released",
+        "empty_gripper"
+      ],
+      "diagnostic_entrypoint": "scripts/probe_banana_gripper.py"
+    },
+    {
+      "id": "03_blind_bowl",
+      "label": "拿碗：盲探索取出后放到装盘位",
+      "owner": "user",
+      "skill_reference": "blind_explore_grasp",
+      "runtime_adapter_status": "pending",
+      "inputs": [
+        "knife_in_dock",
+        "knife_released",
+        "empty_gripper",
+        "bowl_in_container",
+        "container_already_open",
+        "banana_four_chunks_ready"
+      ],
+      "invalidates": [
+        "bowl_in_container"
+      ],
+      "outputs": [
+        "bowl_clear_of_container",
+        "bowl_stable_at_placement_zone",
+        "bowl_released",
+        "empty_gripper"
+      ],
+      "diagnostic_entrypoint": "scripts/probe_banana_bowl.py"
+    },
+    {
+      "id": "04_transfer_banana",
+      "label": "放香蕉：4块逐一轻柔抓取入碗",
+      "owner": "user",
+      "skill_reference": "gentle_grasp",
+      "runtime_adapter_status": "pending",
+      "repeat_for": [
+        "chunk_0",
+        "chunk_1",
+        "chunk_2",
+        "chunk_3"
+      ],
+      "inputs": [
+        "bowl_stable_at_placement_zone",
+        "bowl_released",
+        "empty_gripper",
+        "banana_four_chunks_ready"
+      ],
+      "invalidates": [
+        "banana_four_chunks_ready"
+      ],
+      "outputs": [
+        "all_four_chunks_inside_bowl",
+        "chunks_released",
+        "bowl_stable",
+        "empty_gripper"
+      ],
+      "diagnostic_entrypoint": "scripts/probe_banana_bowl.py"
+    }
+  ],
+  "workflow_scope": "user_four_actions_with_four_presegmented_chunks",
+  "banana": {
+    "piece_count": 4,
+    "initial_state": "precut_four_independent_rigid_chunks",
+    "source_pieces_per_chunk": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "chunk_gap_m": 0.008,
+    "rolling_friction_m": 0.002,
+    "rest_rotations_xyzw": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "contact_impedance": [
+      0.9999,
+      0.9999,
+      0.001,
+      0.5,
+      2.0
+    ],
+    "rest_pose_strategy": "fresh_cut_side_lying"
+  },
+  "out_of_scope_actions": [
+    "cut_banana",
+    "wipe_board"
+  ],
+  "diagnostic_workflow_status": "bowl_placed; banana_transfer_failed_0_of_4; not_a_validated_collection_expert"
+}

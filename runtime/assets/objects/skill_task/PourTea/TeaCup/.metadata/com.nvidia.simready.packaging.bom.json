@@ -1,0 +1,56 @@
+{
+  "format_version": "1.0",
+  "items": [
+    {
+      "relative_path": "simready_usd/.thumbs/256x256/D00855.usd.png",
+      "size": 13442,
+      "hash": {
+        "sha256-flat-1mb": "4df3488c6bcd4ed9213c6497b0a79a4d63785a5d6db0367a80252b65382310d2",
+        "sha256": "1575d3246e1e41a6bd9eb052762c226da99a8e8381ca2e2feb895addd1049c8f"
+      }
+    },
+    {
+      "relative_path": "simready_usd/D00855.usd",
+      "size": 1750086,
+      "hash": {
+        "sha256-flat-1mb": "cbdf7ac19634757fee0c60d82ee8c3f57d50c17ce91e83b3c69537d4f7ffe14e",
+        "sha256": "04895166cdc881a1c0f4b479c55a0e04c964807b60da0c3feb6afda08d36fcd6",
+        "sha256-first1m": "2950c622e1b6b913a2c792dd73d615640982d74587e19efede2643e1e452b6da"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_base_color.png",
+      "size": 22099426,
+      "hash": {
+        "sha256-flat-1mb": "636d057ab2eea8b875d83c300f628900408534a06bcbd952a452cf9ff788f99b",
+        "sha256": "0e6d022b630432fd8b47938143306b84f9bba12ff6e37919a40249c72ab874ac",
+        "sha256-first1m": "6854e1c2298891b25b9f493e130c339969b12c12d3af42eeec10d634ad0fb45d"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_metallic.png",
+      "size": 21059,
+      "hash": {
+        "sha256-flat-1mb": "fae1091a4fce899cb85186b95785a44dee93261dbd5d66a1136ac797416a97bf",
+        "sha256": "f032c93f24fa382d223e2c57de6888f2596df8641ad2dc5829a6489837e9edc3"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_normal.png",
+      "size": 28327352,
+      "hash": {
+        "sha256-flat-1mb": "4a1c562f4bbf3689524f2ca328d7d4a57bf697042ec5d3bea742ded998e81072",
+        "sha256": "a35c9826ad2a2bdb916a085a083684eff8322063766856231c975c11b241cb82",
+        "sha256-first1m": "c594b7ec09e199b2e94a1f7099e8d914b7320ba3a5b77719c5ebcb3ca3eb5d6e"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_roughness.png",
+      "size": 1024356,
+      "hash": {
+        "sha256-flat-1mb": "52bdf2a91ca4ab9a8af79cc7f839897dbcc39a173acad953ec901d62d8778541",
+        "sha256": "9ba00b5ebf0ec41bb13d2f9ebd2ba5b862e2521c398027492b69df57cc16b12c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+#usda 1.0
+(
+    defaultPrim = "panda"
+    doc = "Flat-instance primitive-collider overlay for the MuJoCo Menagerie Franka Panda."
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "panda"
+{
+    over "Geometry"
+    {
+        over "panda_link0"
+        {
+            def Capsule "link0_capsule" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "X"
+                float3[] extent = [(-0.075000000, -0.060000000, -0.060000000), (0.075000000, 0.060000000, 0.060000000)]
+                double height = 0.030000000
+                rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                double radius = 0.060000000
+                quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                double3 xformOp:translate = (-0.075000000, 0.000000000, 0.060000000)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            over "panda_link1"
+            {
+                def Cube "link1_box" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                )
+                {
+                    float3[] extent = [(-1, -1, -1), (1, 1, 1)]
+                    rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                    color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                        interpolation = "constant"
+                    )
+                    uniform token purpose = "guide"
+                    double size = 2
+                    quatf xformOp:orient = (0.988890418, 0.148643710, -0.000604275, 0.000650546)
+                    float3 xformOp:scale = (0.055047299, 0.071046846, 0.137755738)
+                    double3 xformOp:translate = (-0.000013522, -0.034684752, -0.075519015)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                over "panda_link2"
+                {
+                    def Capsule "link2_capsule" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        float3[] extent = [(-0.060000000, -0.060000000, -0.120000000), (0.060000000, 0.060000000, 0.120000000)]
+                        double height = 0.120000000
+                        rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                        color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                            interpolation = "constant"
+                        )
+                        uniform token purpose = "guide"
+                        double radius = 0.060000000
+                        quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                        double3 xformOp:translate = (0.000000000, 0.000000000, 0.000000000)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                    }
+
+                    over "panda_link3"
+                    {
+                        def Capsule "link3_capsule" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                        )
+                        {
+                            uniform token axis = "Z"
+                            float3[] extent = [(-0.060000000, -0.060000000, -0.135000000), (0.060000000, 0.060000000, 0.135000000)]
+                            double height = 0.150000000
+                            rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                            color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                                interpolation = "constant"
+                            )
+                            uniform token purpose = "guide"
+                            double radius = 0.060000000
+                            quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                            double3 xformOp:translate = (0.000000000, 0.000000000, -0.145000000)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                        }
+
+                        over "panda_link4"
+                        {
+                            def Capsule "link4_capsule" (
+                                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                            )
+                            {
+                                uniform token axis = "Z"
+                                float3[] extent = [(-0.060000000, -0.060000000, -0.120000000), (0.060000000, 0.060000000, 0.120000000)]
+                                double height = 0.120000000
+                                rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                                    interpolation = "constant"
+                                )
+                                uniform token purpose = "guide"
+                                double radius = 0.060000000
+                                quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                                double3 xformOp:translate = (0.000000000, 0.000000000, 0.000000000)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                            }
+
+                            over "panda_link5"
+                            {
+                                def Capsule "link5_capsule_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    uniform token axis = "Z"
+                                    float3[] extent = [(-0.060000000, -0.060000000, -0.110000000), (0.060000000, 0.060000000, 0.110000000)]
+                                    double height = 0.100000000
+                                    rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                    color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                                        interpolation = "constant"
+                                    )
+                                    uniform token purpose = "guide"
+                                    double radius = 0.060000000
+                                    quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                                    double3 xformOp:translate = (0.000000000, 0.000000000, -0.260000000)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                }
+
+                                def Capsule "link5_capsule_1" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    uniform token axis = "Z"
+                                    float3[] extent = [(-0.025000000, -0.025000000, -0.095000000), (0.025000000, 0.025000000, 0.095000000)]
+                                    double height = 0.140000000
+                                    rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                    color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                                        interpolation = "constant"
+                                    )
+                                    uniform token purpose = "guide"
+                                    double radius = 0.025000000
+                                    quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                                    double3 xformOp:translate = (0.000000000, 0.080000000, -0.130000000)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                }
+
+                                over "panda_link6"
+                                {
+                                    def Capsule "link6_capsule" (
+                                        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                                    )
+                                    {
+                                        uniform token axis = "Z"
+                                        float3[] extent = [(-0.050000000, -0.050000000, -0.090000000), (0.050000000, 0.050000000, 0.090000000)]
+                                        double height = 0.080000000
+                                        rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                        color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                                            interpolation = "constant"
+                                        )
+                                        uniform token purpose = "guide"
+                                        double radius = 0.050000000
+                                        quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                                        double3 xformOp:translate = (0.000000000, 0.000000000, -0.030000000)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                    }
+
+                                    over "panda_link7"
+                                    {
+                                        def Capsule "link7_capsule_0" (
+                                            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                                        )
+                                        {
+                                            uniform token axis = "Z"
+                                            float3[] extent = [(-0.040000000, -0.040000000, -0.110000000), (0.040000000, 0.040000000, 0.110000000)]
+                                            double height = 0.140000000
+                                            rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                            color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                                                interpolation = "constant"
+                                            )
+                                            uniform token purpose = "guide"
+                                            double radius = 0.040000000
+                                            quatf xformOp:orient = (1.000000000, 0.000000000, 0.000000000, 0.000000000)
+                                            double3 xformOp:translate = (0.000000000, 0.000000000, 0.010000000)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                        }
+
+                                        def Capsule "link7_capsule_1" (
+                                            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+                                        )
+                                        {
+                                            uniform token axis = "X"
+                                            float3[] extent = [(-0.035000000, -0.030000000, -0.030000000), (0.035000000, 0.030000000, 0.030000000)]
+                                            double height = 0.010000000
+                                            rel material:binding:physics = </panda/Physics/PhysicsMaterial>
+                                            color3f[] primvars:displayColor = [(0.5, 0.5, 0.5)] (
+                                                interpolation = "constant"
+                                            )
+                                            uniform token purpose = "guide"
+                                            double radius = 0.030000000
+                                            quatf xformOp:orient = (0.923879533, 0.000000000, 0.000000000, 0.382683432)
+                                            double3 xformOp:translate = (0.042426407, 0.042426407, 0.082000000)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

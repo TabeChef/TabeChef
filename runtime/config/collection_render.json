@@ -1,0 +1,31 @@
+{
+  "device": "cuda:0",
+  "environment": "kitchen_refined",
+  "lighting": {
+    "dome_intensity": 500.0,
+    "dome_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "key_intensity": 1200.0,
+    "key_rotation_deg": [
+      28.0,
+      -34.0,
+      -22.0
+    ]
+  },
+  "camera": {
+    "resolution": [
+      960,
+      720
+    ],
+    "focal_length_mm": 20.0,
+    "eye": null,
+    "look_at": null
+  },
+  "video": {
+    "stride": 2,
+    "speed": 1.0
+  }
+}

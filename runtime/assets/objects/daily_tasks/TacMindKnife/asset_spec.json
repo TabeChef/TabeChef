@@ -1,0 +1,34 @@
+{
+  "id": "TacMindKnife",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "source": "knife22r/piece_0.usd",
+  "static": false,
+  "body_path": "/Asset/body",
+  "mass_kg": 0.22,
+  "grip_center_local_m": [
+    0.023,
+    -0.014,
+    0.0
+  ],
+  "grip_sleeve_size_m": [
+    0.012,
+    0.016,
+    0.028
+  ],
+  "jaw_closing_axis_local": [
+    0,
+    0,
+    1
+  ],
+  "grip_axis_world": [
+    0.0,
+    -1.0000000000000002,
+    1.6653345369377348e-16
+  ],
+  "grip_contact_frame_note": "Point and closing axis only; choose robot wrist transform in the runtime adapter"
+}

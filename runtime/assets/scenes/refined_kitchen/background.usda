@@ -1,0 +1,906 @@
+#usda 1.0
+(
+    defaultPrim = "kitchen"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "kitchen" (
+    prepend references = @source/kitchen_background.usd@
+)
+{
+    over "kitchen_oven"
+    {
+        over "Geometry"
+        {
+            over "TRS_Kitchen_Oven"
+            {
+                over "TRS_Oven_Door" (
+                    apiSchemas = None
+                )
+                {
+                    over "oven_door_M_Glass" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+
+                    over "oven_door_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+
+                    over "oven_door_M_Metal_Black" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+
+                over "TRS_Oven_Frame" (
+                    apiSchemas = None
+                )
+                {
+                    over "oven_drawer_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+
+                    over "oven_frame_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+
+                    over "oven_frame_M_Metal_Black" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+
+                    over "oven_frame_M_Range_Top" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+
+                    over "oven_frame_M_Rubber" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+
+                over "TRS_Oven_Rack" (
+                    apiSchemas = None
+                )
+                {
+                    over "oven_rack_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+
+                over "TRS_Oven_Knob_A_Lft" (
+                    apiSchemas = None
+                )
+                {
+                    over "burnderKnob_a_rt_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+
+                over "TRS_Oven_Knob_A_Rt" (
+                    apiSchemas = None
+                )
+                {
+                    over "burnderKnob_b_rt_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+
+                over "TRS_Oven_Knob_B_Lft" (
+                    apiSchemas = None
+                )
+                {
+                    over "burnderKnob_a_lft_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+
+                over "TRS_Oven_Knob_B_Rt" (
+                    apiSchemas = None
+                )
+                {
+                    over "burnderKnob_b_lft_M_Metal_A" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+            }
+        }
+
+        over "Materials"
+        {
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_Black"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Range_Top"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast1"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Rubber"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "physics_metal" (
+                apiSchemas = None
+            )
+            {
+            }
+
+            over "physics_glass" (
+                apiSchemas = None
+            )
+            {
+            }
+
+            over "physics_rubber" (
+                apiSchemas = None
+            )
+            {
+            }
+        }
+    }
+
+    over "Fridge"
+    {
+        over "Materials"
+        {
+            over "M_Emissive"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_Black"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Rubber"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Painted_Wood"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+
+        over "TRS_Base"
+        {
+            over "TRS_Door_A" (
+                apiSchemas = None
+            )
+            {
+                over "Fridge_Door_A" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+            }
+
+            over "TRS_Door_B" (
+                apiSchemas = None
+            )
+            {
+                over "Fridge_Door_B" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+            }
+
+            over "TRS_Static" (
+                apiSchemas = None
+            )
+            {
+                over "Fridge_Body" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+            }
+        }
+    }
+
+    over "Extractor"
+    {
+        over "Materials"
+        {
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+    }
+
+    over "CabinetsK"
+    {
+        over "Materials"
+        {
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Painted_Wood"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+    }
+
+    over "Island" (
+        active = false
+    )
+    {
+        over "Materials"
+        {
+            over "M_FingerJoint_Wood"
+            {
+                over "MDL_NormalMap"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_001"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast1"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast2"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Painted_Wood"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+    }
+
+    over "Kitchen_Set"
+    {
+        over "Materials"
+        {
+            over "M_Ceiling"
+            {
+                over "MDL_NormalMap"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_001"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_003"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_RGBCurves"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast1"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast2"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Emissive"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Floor"
+            {
+                over "MDL_NormalMap"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_001"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_003"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast1"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast2"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_B"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_Black"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Plaster"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+
+        over "Geometry"
+        {
+            over "Ceiling" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+
+            over "Floor_A" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+
+            over "Floor_B" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+
+            over "Wall_Back" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+
+            over "Wall_Side" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+        }
+    }
+
+    over "Kitchen_Counter"
+    {
+        over "Materials"
+        {
+            over "M_FingerJoint_Wood"
+            {
+                over "MDL_NormalMap"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_001"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast1"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast2"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_White"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Rubber"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Towel"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Painted_Wood"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+
+        over "TRS_Base"
+        {
+            over "TRS_Drawer_E" (
+                apiSchemas = None
+            )
+            {
+                over "Drawer_E" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Handle_E" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+            }
+
+            over "TRS_Cabinet_D" (
+                apiSchemas = None
+            )
+            {
+            }
+
+            over "TRS_Drawer_J" (
+                apiSchemas = None
+            )
+            {
+                over "Drawer_J" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Handle_J" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+            }
+
+            over "TRS_Drawer_I" (
+                apiSchemas = None
+            )
+            {
+                over "Drawer_I" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Handle_I" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+            }
+
+            over "TRS_Static" (
+                apiSchemas = None
+            )
+            {
+                over "Counter_C" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Counter_D" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Counter_Top_A" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Dishwasher" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Sink" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Sink_Door" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Tap" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+
+                over "Towel" (
+                    apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                }
+            }
+
+            over "TRS_Drawer_C" (
+                apiSchemas = None
+            )
+            {
+            }
+        }
+    }
+
+    over "Robot_Set" (
+        active = false
+        apiSchemas = None
+    )
+    {
+    }
+
+    over "Cabinet_B_01" (
+        apiSchemas = ["SemanticsLabelsAPI:wikidata_qcode", "CollectionAPI:collision_group"]
+    )
+    {
+        over "Materials"
+        {
+            over "M_FingerJoint_Wood"
+            {
+                over "MDL_NormalMap"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_001"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast1"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast2"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Painted_Wood"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+
+        over "Geometry"
+        {
+            over "Handle_M_01" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+
+            over "Drawer_M_01" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+        }
+    }
+
+    over "Cabinet_B_02" (
+        apiSchemas = ["SemanticsLabelsAPI:wikidata_qcode", "CollectionAPI:collision_group"]
+    )
+    {
+        over "Materials"
+        {
+            over "M_FingerJoint_Wood"
+            {
+                over "MDL_NormalMap"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture_001"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_ImageTexture"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast1"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+
+                over "MDL_TypeCast2"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Painted_Wood"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+
+        over "Geometry"
+        {
+            over "Drawer_M" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+
+            over "Handle_M" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+
+            over "Counter_Top_E" (
+                apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+            }
+        }
+    }
+
+    over "CabinetsD"
+    {
+        over "Materials"
+        {
+            over "M_Metal_A"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+
+            over "M_White_Painted_Wood"
+            {
+                over "MDL_PrincipledBSDF"
+                {
+                    uniform asset ui:nodegraph:node:icon = None
+                }
+            }
+        }
+
+        over "Geometry"
+        {
+            over "TRS_Base"
+            {
+                over "TRS_BaseCabinet" (
+                    apiSchemas = None
+                )
+                {
+                    over "Shelf_B" (
+                        apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                    }
+                }
+            }
+        }
+    }
+
+    over "food_packages" (
+        active = false
+    )
+    {
+    }
+}
+

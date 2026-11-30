@@ -1,0 +1,15 @@
+{
+  "note": "Existing local daily-task textures relocated without image changes",
+  "files": [
+    {
+      "path": "assets/materials/banana_preparation/plastic_roughness.png",
+      "source": "third_assets/skill_asssets/franka_five_tasks/textures/plastic_roughness.png",
+      "sha256": "9f9b2a7a41e34f89c7270dde9beecb53d9031eeddcc9a5472426ade168048a88"
+    },
+    {
+      "path": "assets/materials/banana_preparation/oak_base.png",
+      "source": "third_assets/skill_asssets/franka_five_tasks/textures/oak_base.png",
+      "sha256": "9523014a57dc0254c710e55a07ddb99baad38f1d3c438b3bf602e1d5365f4b7e"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+#usda 1.0
+(
+    defaultPrim = "panda"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "panda" (
+    prepend references = @franka_xensews_sdk.usda@
+)
+{
+    def Material "XenseGelContact" (
+        prepend apiSchemas = ["PhysicsMaterialAPI", "NewtonMaterialAPI"]
+        doc = "Finite contact compliance for the rigid gel collider; experiment values, not authored material constants in Rizon4_xgripper.usd. SDK FEM remains separate."
+    )
+    {
+        custom float newton:contactDamping = 0.5
+        custom float newton:contactStiffness = 1000
+        float physics:dynamicFriction = 0.8
+        float physics:staticFriction = 0.8
+    }
+
+    over "Geometry"
+    {
+        over "panda_link0"
+        {
+            over "panda_link1"
+            {
+                over "panda_link2"
+                {
+                    over "panda_link3"
+                    {
+                        over "panda_link4"
+                        {
+                            over "panda_link5"
+                            {
+                                over "panda_link6"
+                                {
+                                    over "panda_link7"
+                                    {
+                                        over "panda_hand"
+                                        {
+                                            over "panda_leftfinger"
+                                            {
+                                                over "XenseWS"
+                                                {
+                                                    over "Collision"
+                                                    {
+                                                        over "finger"
+                                                        {
+                                                            over "mesh" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding:physics = </panda/XenseGelContact>
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+
+                                            over "panda_rightfinger"
+                                            {
+                                                over "XenseWS"
+                                                {
+                                                    over "Collision"
+                                                    {
+                                                        over "finger"
+                                                        {
+                                                            over "mesh" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding:physics = </panda/XenseGelContact>
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

@@ -1,0 +1,162 @@
+#usda 1.0
+(
+    defaultPrim = "Rizon4"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Rizon4" (
+    prepend references = @Rizon4_xgripper.usd@
+)
+{
+    over "root_joint"
+    {
+        int physxArticulation:solverPositionIterationCount = 192
+        int physxArticulation:solverVelocityIterationCount = 4
+    }
+
+    over "joints"
+    {
+        over "joint1"
+        {
+            float physxJoint:maxJointVelocity = 2.864789
+        }
+
+        over "joint2"
+        {
+            float physxJoint:maxJointVelocity = 2.864789
+        }
+
+        over "joint3"
+        {
+            float physxJoint:maxJointVelocity = 2.864789
+        }
+
+        over "joint4"
+        {
+            float physxJoint:maxJointVelocity = 2.864789
+        }
+
+        over "joint5"
+        {
+            float physxJoint:maxJointVelocity = 2.864789
+        }
+
+        over "joint6"
+        {
+            float physxJoint:maxJointVelocity = 2.864789
+        }
+
+        over "joint7"
+        {
+            float physxJoint:maxJointVelocity = 2.864789
+        }
+
+        over "left_finger_joint"
+        {
+            float drive:linear:physics:damping = 173
+            float drive:linear:physics:maxForce = 40
+            float drive:linear:physics:stiffness = 7500
+            float physxJoint:maxJointVelocity = 0.04
+        }
+
+        over "right_finger_joint"
+        {
+            float physxJoint:maxJointVelocity = 0.04
+        }
+    }
+
+    over "base_link"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "link1"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "link2"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "link3"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "link4"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "link5"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "link6"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "link7"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+    }
+
+    over "left_finger"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+        custom double xense:gelDistanceMm = 2.930294
+
+        def Xform "GelSurface"
+        {
+            float xformOp:rotateX = -90
+            uniform token[] xformOpOrder = ["xformOp:rotateX"]
+        }
+
+        def Camera "TactileCamera"
+        {
+            float2 clippingRange = (1e-9, 0.002930294)
+            token projection = "orthographic"
+            float xformOp:rotateX = -90
+            double3 xformOp:translate = (0, 0.002930294, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX"]
+        }
+    }
+
+    over "right_finger"
+    {
+        custom bool physxRigidBody:disableGravity = 1
+        custom double xense:gelDistanceMm = 2.930294
+
+        def Xform "GelSurface"
+        {
+            float xformOp:rotateX = 90
+            float xformOp:rotateZ = 180
+            uniform token[] xformOpOrder = ["xformOp:rotateX", "xformOp:rotateZ"]
+        }
+
+        def Camera "TactileCamera"
+        {
+            float2 clippingRange = (1e-9, 0.002930294)
+            token projection = "orthographic"
+            float xformOp:rotateX = 90
+            float xformOp:rotateZ = 180
+            double3 xformOp:translate = (0, -0.002930294, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:rotateZ"]
+        }
+    }
+
+    over "fingertip_centered" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+    )
+    {
+        float3 physics:diagonalInertia = (1e-9, 1e-9, 1e-9)
+        float physics:mass = 0.000001
+        custom bool physxRigidBody:disableGravity = 1
+    }
+}
+

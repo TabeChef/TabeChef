@@ -1,0 +1,44 @@
+{
+  "knife_usd": "knife_real_handle18_aa16234e5bb0b937.usda",
+  "rack_usd": "stable_handle18.usda",
+  "options": {
+    "version": 1,
+    "thickness_m": 0.018,
+    "slab_width_m": 0.008,
+    "handle_static_friction": 0.8,
+    "handle_dynamic_friction": 0.6,
+    "blade_static_friction": 0.05,
+    "blade_dynamic_friction": 0.05,
+    "source_sha256": "846fab80e8455224ac6a889c8bda6189c6b0f1908a53edc24715c2aa8b20f743"
+  },
+  "scope": "Prepared model; physical pickup/cutting not validated by this script",
+  "source_visual_volume_m3": 1.7006355418412525e-05,
+  "source_global_hull_volume_m3": 3.373339519339161e-05,
+  "thickened_visual_volume_m3": 6.438809184483662e-05,
+  "decomposed_collision_volume_m3": 6.598435675446649e-05,
+  "collision_hulls": 45,
+  "handle_hulls": 17,
+  "visual_xy_preserved": true,
+  "original_visual_topology_and_uv_preserved": true,
+  "artificial_grip_colliders": false,
+  "rack_slots": [
+    {
+      "support": "HandleSupport",
+      "old_gap_m": 0.004799999895691871,
+      "new_gap_m": 0.019999999999999997,
+      "local_knife_thickness_m": 0.018
+    },
+    {
+      "support": "Support_0",
+      "old_gap_m": 0.008399999895691873,
+      "new_gap_m": 0.008399999895691873,
+      "local_knife_thickness_m": 0.00085489375484805
+    },
+    {
+      "support": "Support_1",
+      "old_gap_m": 0.008399999895691873,
+      "new_gap_m": 0.008399999895691873,
+      "local_knife_thickness_m": 0.0003485112792986911
+    }
+  ]
+}

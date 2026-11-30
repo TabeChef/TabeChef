@@ -1,0 +1,71 @@
+{
+  "format_version": "1.0",
+  "items": [
+    {
+      "relative_path": "simready_usd/.thumbs/256x256/D00485.usd.png",
+      "size": 7731,
+      "hash": {
+        "sha256-flat-1mb": "06fb8cb67e7ed62907269aa61a7c8949829de4c74913bb1bab437f5331b4aa9f",
+        "sha256": "3658556fc0fab687136075e8caba142b16c0630af1421c76e9b57b39ab8215ab"
+      }
+    },
+    {
+      "relative_path": "simready_usd/D00485.usd",
+      "size": 443705,
+      "hash": {
+        "sha256-flat-1mb": "4509a3ded2b0435b345676fcd0c98d4082df1fd031b94663b816036677284a60",
+        "sha256": "d2a607877edd1c0a7d15a21296311aaed95af8bd09ff9075629d4fefd27a14ef"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_base_color.png",
+      "size": 7479365,
+      "hash": {
+        "sha256-flat-1mb": "bfd741dedd9d5ee79eb837028141bda0c5eea05a47a6e3e9dfade0549fac7e05",
+        "sha256": "7d0d6e677aed6c9e26dc39c96d01f0e576f311b6aba73ee3a1002024c5b17872",
+        "sha256-first1m": "56bdfee8d63ac7a784e68c2b5d85984439895b102247cb393346a7bb4cdccb0c"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_metallic.png",
+      "size": 322492,
+      "hash": {
+        "sha256-flat-1mb": "e041502e2af5a274d2187162bb1bf7ee4d04a3e66fa93144ed7624a39c606b9a",
+        "sha256": "915507f2a153d1918ad50564c46bfb420587bf2eb0e2bb49013f56777722a733"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_roughness.png",
+      "size": 429906,
+      "hash": {
+        "sha256-flat-1mb": "b4c15339a1e72ccef69d37701a2191c0421b7c4423eed36ba354dacfe7f0ca6a",
+        "sha256": "caa9ef2143a0b12b232a921b7e968154c14d1f80e9d02b2781f28b6a7de3d213"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/textured_mesh_69f5df1a431507ff7cf9db4b_mat0_metallic.png",
+      "size": 317394,
+      "hash": {
+        "sha256-flat-1mb": "c73212758a8d557f90a7632fdb28c405f3a7766794e1e08daa7320d79a720ffe",
+        "sha256": "ac0527ead09898bfd32ed3480968773766a682585d4a562556af92602323ac85"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/textured_mesh_69f5df1a431507ff7cf9db4b_mat0_roughness.png",
+      "size": 421158,
+      "hash": {
+        "sha256-flat-1mb": "48237aca6cd3a6b6bb626f7a3a183b4f3514fccdad84d748b4a579555904fae7",
+        "sha256": "49e54c5e9848478460dc534c02d8eaaed833de8c740bb81bba6013ed870f209e"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/textured_mesh_69f5df1a431507ff7cf9db4b_tex1.png",
+      "size": 9197312,
+      "hash": {
+        "sha256-flat-1mb": "d68eb4e0e9bd8630b23819c395fe15d2e9d1866db1b9447081770df4ad707646",
+        "sha256": "f147eea3f603499dfc13c877fc203673d592a0097e1422fecdc4b8d5059e94a6",
+        "sha256-first1m": "30c9b11aec10a9f06fa3dd51aee45ca595034f518aedde3a59b63e12594cf7f8"
+      }
+    }
+  ]
+}

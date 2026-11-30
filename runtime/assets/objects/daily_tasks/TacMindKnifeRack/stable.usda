@@ -1,0 +1,55 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Asset" (
+    prepend references = @object_cuttable_v1.usda@
+)
+{
+    custom string newtonbench:pickupClearance = "Open-top handle cradle; lift knife vertically clear of the supports before translating"
+
+    def Xform "HandleSupport"
+    {
+        def Cube "Floor" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            double size = 1
+            bool physics:collisionEnabled = 1
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            double3 xformOp:translate = (-0.065, 0, 0.02915)
+            float3 xformOp:scale = (0.020, 0.040, 0.0583)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Front" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            double size = 1
+            bool physics:collisionEnabled = 1
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            double3 xformOp:translate = (-0.065, -0.0084, 0.0783)
+            float3 xformOp:scale = (0.020, 0.012, 0.040)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "Back" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            double size = 1
+            bool physics:collisionEnabled = 1
+            rel material:binding = </Asset/Steel>
+            rel material:binding:physics = </Asset/Steel>
+            double3 xformOp:translate = (-0.065, 0.0084, 0.0783)
+            float3 xformOp:scale = (0.020, 0.012, 0.040)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+}

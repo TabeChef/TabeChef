@@ -1,0 +1,24 @@
+#usda 1.0
+(
+    defaultPrim = "Body"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Body" (
+    prepend references = @knife.usda@
+)
+{
+    over "GripSleeve" (
+        active = false
+    )
+    {
+    }
+
+    over "HandleGrip" (
+        active = false
+    )
+    {
+    }
+}
+

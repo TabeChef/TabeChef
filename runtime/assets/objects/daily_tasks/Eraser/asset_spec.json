@@ -1,0 +1,39 @@
+{
+  "id": "Eraser",
+  "label": "擦拭块",
+  "visual_entry": "object.usda",
+  "blender_entry": "asset.blend",
+  "preview": "preview.png",
+  "links": [
+    {
+      "name": "body",
+      "usd_path": "/Asset/body",
+      "mass_kg": 0.018,
+      "colliders": 2
+    }
+  ],
+  "joints": [],
+  "units": "m_kg_s",
+  "static": false,
+  "deformable_candidate": false,
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "physics_status": "generic USD physics authored; target Newton import pending",
+  "parameters": {
+    "label": "擦拭块",
+    "kind": "eraser",
+    "size": [
+      0.08,
+      0.04,
+      0.02
+    ],
+    "mass": 0.018,
+    "friction": 0.75
+  },
+  "usd_initial_pose": "as authored",
+  "preview_pose": "posed for inspection; not a simulated action",
+  "mass_calibration": "engineering prior except official complete laptop/adapter mass",
+  "density_note": "Explicit mass takes priority; density is a nominal material prior when supplied",
+  "collision_note": "Explicit compound geometry preserves cavities; visual meshes carry no enabled collision API"
+}

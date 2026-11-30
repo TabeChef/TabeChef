@@ -1,0 +1,15 @@
+# Flexiv Robot Assets
+
+Vendored on 2026-09-15 from the Xense Isaac Sim extension 1.0.0 asset directory:
+`exts/xense.sim/xense/isaac/xense_assets/`.
+
+- `flexiv_tactile.usda`: calibrated tactile frames and robot drive overrides.
+- `Rizon4_xgripper.usd`: referenced robot, gripper, geometry and materials.
+
+Both files are copied unchanged. The reference between them is relative.
+All mesh geometry is embedded in these USD layers; no external textures or
+mesh files are required. `OmniPBR.mdl` is supplied by the Isaac Sim runtime.
+
+These shared assets are separate from task-specific peg and hole assets so
+additional RL tasks can reuse the same robot without depending on another
+local checkout.

@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: xensim-rs
+Version: 0.1.0
+Requires-Dist: numpy>=1.23
+Summary: Rust tactile sensor simulation core with Python bindings
+Requires-Python: >=3.9

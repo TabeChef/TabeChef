@@ -1,0 +1,15 @@
+{
+  "id": "BananaBowlContainer",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "static": true,
+  "source": "assets/objects/container/object.usd",
+  "source_sha256": "f620b41cb66191f7fef7e6ca4d46ef63558a010fa4bfc00eb4fbb79deca88cc5",
+  "opening_deg": 130.0,
+  "original_articulation_preserved_in_source": true,
+  "staging_note": "Source joints inactive only in this wrapper; lid and base are static from reset"
+}

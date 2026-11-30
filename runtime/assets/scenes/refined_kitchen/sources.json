@@ -1,0 +1,106 @@
+{
+  "asset": "NVIDIA Isaac Lab Arena kitchen background",
+  "source_url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/kitchen_background.usd",
+  "catalog_source": "https://github.com/isaac-sim/IsaacLab-Arena/blob/main/isaaclab_arena/assets/background_library.py",
+  "license": "NVIDIA Isaac Sim Additional Software and Materials License",
+  "license_url": "https://docs.isaacsim.omniverse.nvidia.com/6.2.0/common/license-isaac-sim-additional.html",
+  "license_faq": "https://docs.isaacsim.omniverse.nvidia.com/6.2.0/common/license-faq.html",
+  "download_bytes": 43083809,
+  "files": [
+    {
+      "path": "kitchen_background.usd",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/kitchen_background.usd",
+      "bytes": 11501895,
+      "sha256": "ed64168c3e9a18d84816e7ae892c56a2bb7554925479a545442865bb836f877e"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Cabinet_B/materials/textures/FingerJoint_BaseColor.jpg",
+      "bytes": 4665485,
+      "sha256": "4cccebd41ef71fca440f70650fbf349c71690f2d7396c582123e816cdee0a75d",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Cabinet_B/materials/textures/FingerJoint_BaseColor.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Cabinet_B/materials/textures/FingerJoint_Normal.jpg",
+      "bytes": 1321449,
+      "sha256": "cebd34b56f111eb0cb12cd5a624c7a66d7e341d7cc760f1dc03ffa227f990475",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Cabinet_B/materials/textures/FingerJoint_Normal.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Cabinet_B/materials/textures/FingerJoint_Roughness.jpg",
+      "bytes": 1156283,
+      "sha256": "ccaa5635e41cbfd4ae9208022600def24f7f712039e25cc16dd67d5fdede10df",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Cabinet_B/materials/textures/FingerJoint_Roughness.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Island/materials/textures/FingerJoint_BaseColor.jpg",
+      "bytes": 4665485,
+      "sha256": "4cccebd41ef71fca440f70650fbf349c71690f2d7396c582123e816cdee0a75d",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Island/materials/textures/FingerJoint_BaseColor.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Island/materials/textures/FingerJoint_Normal.jpg",
+      "bytes": 1321449,
+      "sha256": "cebd34b56f111eb0cb12cd5a624c7a66d7e341d7cc760f1dc03ffa227f990475",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Island/materials/textures/FingerJoint_Normal.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Island/materials/textures/FingerJoint_Roughness.jpg",
+      "bytes": 1156283,
+      "sha256": "ccaa5635e41cbfd4ae9208022600def24f7f712039e25cc16dd67d5fdede10df",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Island/materials/textures/FingerJoint_Roughness.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Counter/materials/textures/FingerJoint_BaseColor.jpg",
+      "bytes": 4665485,
+      "sha256": "4cccebd41ef71fca440f70650fbf349c71690f2d7396c582123e816cdee0a75d",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Counter/materials/textures/FingerJoint_BaseColor.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Counter/materials/textures/FingerJoint_Normal.jpg",
+      "bytes": 1321449,
+      "sha256": "cebd34b56f111eb0cb12cd5a624c7a66d7e341d7cc760f1dc03ffa227f990475",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Counter/materials/textures/FingerJoint_Normal.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Counter/materials/textures/FingerJoint_Roughness.jpg",
+      "bytes": 1156283,
+      "sha256": "ccaa5635e41cbfd4ae9208022600def24f7f712039e25cc16dd67d5fdede10df",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Counter/materials/textures/FingerJoint_Roughness.jpg"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Set/materials/textures/FloorTileable_BaseColor.png",
+      "bytes": 2459150,
+      "sha256": "bec398012af565b839dfa8065abc0c510260f3830950f37345dfa79f5467c34c",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Set/materials/textures/FloorTileable_BaseColor.png"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Set/materials/textures/FloorTileable_Normal.png",
+      "bytes": 6001286,
+      "sha256": "08e4f5192e85ee60ef1cebfbb5469c00b95e8cf6ceef02c3285fed19682c2dd3",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Set/materials/textures/FloorTileable_Normal.png"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Set/materials/textures/FloorTileable_Roughness.png",
+      "bytes": 1194454,
+      "sha256": "a25be70c44515200d09f82e3110de2b8ffd3300abc49dcf3041cc9106164e31d",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/Kitchen_Set/materials/textures/FloorTileable_Roughness.png"
+    },
+    {
+      "path": "g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/kitchen_oven/RangeTop.jpg",
+      "bytes": 497373,
+      "sha256": "01f5709f26e37d10eab92846b7d4f0de2bd3ed550e28ace91ad4fc85b0e8f86b",
+      "url": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/IsaacLab/Arena/assets/background_library/kitchen_background/g1_locomanip_assets/asset_release/background_library/kitchen_scene_teleop_v3/Collected_kitchen_scene/simready.ov.nvidia.com/Dev/groot/groot_content/assets/robocasa_kitchen/kitchen_oven/RangeTop.jpg"
+    }
+  ],
+  "builtin_mdl": [
+    "OmniGlass.mdl",
+    "OmniSurface/OmniSurfaceBase.mdl",
+    "nvidia/aux_definitions.mdl",
+    "nvidia/core_definitions.mdl"
+  ],
+  "absent_nonrendering_editor_icon": {
+    "path": "core_definitions.file_texture.png",
+    "http_status": 404,
+    "handling": "Asset-valued UI icon attributes blocked in visual override; no shading inputs removed."
+  }
+}

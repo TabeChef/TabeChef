@@ -1,0 +1,238 @@
+#usda 1.0
+(
+    defaultPrim = "panda"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "panda" (
+    prepend references = @upstream/Isaac/IsaacLab/Robots/FrankaEmika/franka_panda.usda@
+)
+{
+    def "Geometry"
+    {
+        def "panda_link0"
+        {
+            def "panda_link1"
+            {
+                def "panda_link2"
+                {
+                    def "panda_link3"
+                    {
+                        def "panda_link4"
+                        {
+                            def "panda_link5"
+                            {
+                                def "panda_link6"
+                                {
+                                    def "panda_link7"
+                                    {
+                                        def "panda_hand"
+                                        {
+                                            def "panda_leftfinger"
+                                            {
+                                                over "finger_0" (
+                                                    active = false
+                                                )
+                                                {
+                                                }
+
+                                                over "finger_1" (
+                                                    active = false
+                                                )
+                                                {
+                                                }
+
+                                                over "left_finger_pad"
+                                                {
+                                                    custom bool physics:collisionEnabled = 0
+                                                    token visibility = "invisible"
+                                                }
+
+                                                def Xform "XenseWS" (
+                                                    doc = "Sensor geometry only from Rizon4_xgripper.usd. Native Franka body, mass, joints, TCP and planner are retained; no Rizon4 arm, connector or grasp joint."
+                                                )
+                                                {
+                                                    double3 xformOp:translate = (0, -0.000486, 0.0544)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate"]
+
+                                                    def Scope "Looks" (
+                                                        prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/Rizon4_xgripper.usd@</Rizon4/Looks>
+                                                    )
+                                                    {
+                                                    }
+
+                                                    def Xform "Visual" (
+                                                        instanceable = false
+                                                        prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/Rizon4_xgripper.usd@</Rizon4/left_finger/visuals>
+                                                    )
+                                                    {
+                                                        over "finger"
+                                                        {
+                                                            over "mesh"
+                                                            {
+                                                                over "mesh2"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_leftfinger/XenseWS/Looks/mat2_0>
+                                                                }
+
+                                                                over "mesh1"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_leftfinger/XenseWS/Looks/mat3>
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    def Xform "Collision" (
+                                                        delete apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxMeshMergeCollisionAPI"]
+                                                        instanceable = false
+                                                        prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/Rizon4_xgripper.usd@</Rizon4/left_finger/collisions>
+                                                    )
+                                                    {
+                                                        token visibility = "invisible"
+
+                                                        over "finger"
+                                                        {
+                                                            over "mesh" (
+                                                                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                                                            )
+                                                            {
+                                                                custom float newton:contactGap = 0.0001
+                                                                uniform token physics:approximation = "convexHull"
+                                                                bool physics:collisionEnabled = 1
+
+                                                                over "mesh2"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_leftfinger/XenseWS/Looks/mat2_0>
+                                                                }
+
+                                                                over "mesh1"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_leftfinger/XenseWS/Looks/mat3>
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+
+                                                def Xform "GelSurface" (
+                                                    doc = "Calibrated Xense SDK frame; mount places its origin at the existing Franka grasp center. +Z points into the gel. The right mount compensates the native Franka finger rotation."
+                                                    prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/flexiv_tactile.usda@</Rizon4/left_finger/GelSurface>
+                                                )
+                                                {
+                                                    double3 xformOp:translate:mount = (0, -0.000486, 0.0544)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate:mount", "xformOp:rotateX"]
+                                                }
+                                            }
+
+                                            def "panda_rightfinger"
+                                            {
+                                                over "finger_0" (
+                                                    active = false
+                                                )
+                                                {
+                                                }
+
+                                                over "finger_1" (
+                                                    active = false
+                                                )
+                                                {
+                                                }
+
+                                                over "right_finger_pad"
+                                                {
+                                                    custom bool physics:collisionEnabled = 0
+                                                    token visibility = "invisible"
+                                                }
+
+                                                def Xform "XenseWS" (
+                                                    doc = "Sensor geometry only from Rizon4_xgripper.usd. Native Franka body, mass, joints, TCP and planner are retained; no Rizon4 arm, connector or grasp joint."
+                                                )
+                                                {
+                                                    float xformOp:rotateZ:mount = 180
+                                                    double3 xformOp:translate = (0, -0.000486, 0.0544)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ:mount"]
+
+                                                    def Scope "Looks" (
+                                                        prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/Rizon4_xgripper.usd@</Rizon4/Looks>
+                                                    )
+                                                    {
+                                                    }
+
+                                                    def Xform "Visual" (
+                                                        instanceable = false
+                                                        prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/Rizon4_xgripper.usd@</Rizon4/right_finger/visuals>
+                                                    )
+                                                    {
+                                                        over "finger"
+                                                        {
+                                                            over "mesh"
+                                                            {
+                                                                over "mesh2"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_rightfinger/XenseWS/Looks/mat2_0>
+                                                                }
+
+                                                                over "mesh1"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_rightfinger/XenseWS/Looks/mat3>
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    def Xform "Collision" (
+                                                        delete apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxMeshMergeCollisionAPI"]
+                                                        instanceable = false
+                                                        prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/Rizon4_xgripper.usd@</Rizon4/right_finger/collisions>
+                                                    )
+                                                    {
+                                                        token visibility = "invisible"
+
+                                                        over "finger"
+                                                        {
+                                                            over "mesh" (
+                                                                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                                                            )
+                                                            {
+                                                                custom float newton:contactGap = 0.0001
+                                                                uniform token physics:approximation = "convexHull"
+                                                                bool physics:collisionEnabled = 1
+
+                                                                over "mesh2"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_rightfinger/XenseWS/Looks/mat2_0>
+                                                                }
+
+                                                                over "mesh1"
+                                                                {
+                                                                    rel material:binding = </panda/Geometry/panda_link0/panda_link1/panda_link2/panda_link3/panda_link4/panda_link5/panda_link6/panda_link7/panda_hand/panda_rightfinger/XenseWS/Looks/mat3>
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+
+                                                def Xform "GelSurface" (
+                                                    doc = "Calibrated Xense SDK frame; mount places its origin at the existing Franka grasp center. +Z points into the gel. The right mount compensates the native Franka finger rotation."
+                                                    prepend references = @../../../third_party/xensews_sensor/assets/robots/flexiv/flexiv_tactile.usda@</Rizon4/right_finger/GelSurface>
+                                                )
+                                                {
+                                                    float xformOp:rotateZ:mount = 180
+                                                    double3 xformOp:translate:mount = (0, -0.000486, 0.0544)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate:mount", "xformOp:rotateZ:mount", "xformOp:rotateX", "xformOp:rotateZ"]
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

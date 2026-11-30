@@ -1,0 +1,11 @@
+{
+  "scope": "Packing targets for physical motor rollout; controlled recipes release over the mouth without extra packing rotation",
+  "bowl_reference_yaw_deg": -90.0,
+  "order": [1, 2, 3, 0],
+  "pieces": {
+    "0": {"pitch_deg": 0.0, "azimuth_deg": 0.0, "offset_xy_m": [0.0, -0.01]},
+    "3": {"pitch_deg": 0.0, "azimuth_deg": 180.0, "offset_xy_m": [-0.025, -0.02]},
+    "2": {"pitch_deg": 0.0, "azimuth_deg": 180.0, "offset_xy_m": [0.025, 0.02]},
+    "1": {"pitch_deg": 0.0, "azimuth_deg": 180.0, "offset_xy_m": [-0.02, 0.02]}
+  }
+}

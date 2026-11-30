@@ -1,0 +1,2370 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    endTimeCode = 0
+    framesPerSecond = 30
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @layout.usdc@
+    ]
+    timeCodesPerSecond = 30
+    upAxis = "Z"
+)
+
+over "World"
+{
+    def Xform "KitchenBackground"
+    {
+        float3 xformOp:scale = (1, 1, 1)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-2.6, 2, -0.75, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+
+        def "Source" (
+            prepend references = @../refined_kitchen/scene.usda@</Room>
+        )
+        {
+        }
+    }
+
+    def Xform "Franka"
+    {
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, -0.12, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def "Source" (
+            prepend references = @../../embodiments/franka/banana/franka_xensews_skill_active_surface.usda@</panda>
+        )
+        {
+            over "Geometry"
+            {
+                over "panda_link0"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    over "panda_link1"
+                    {
+                        bool physics:rigidBodyEnabled = 0
+                        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0.3330000042915344, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                        over "panda_joint1"
+                        {
+                            bool physics:jointEnabled = 0
+                        }
+
+                        over "panda_link2"
+                        {
+                            bool physics:rigidBodyEnabled = 0
+                            matrix4d xformOp:transform = ( (0.8424401772904041, 0, 0.5387898919680216, 0), (0.5387898919680216, 0, -0.8424401772904041, 0), (0, 0.9999999999999999, 0, 0), (0, 0, 0, 1) )
+                            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                            over "panda_joint2"
+                            {
+                                bool physics:jointEnabled = 0
+                            }
+
+                            over "panda_link3"
+                            {
+                                bool physics:rigidBodyEnabled = 0
+                                matrix4d xformOp:transform = ( (1, 1.2014867822873754e-8, 0, 0), (0, 0, 0.9999999999999999, 0), (1.2014867822873754e-8, -1, 0, 0), (-9.722901928022054e-10, -0.3160000671582566, -3.3527612686157227e-8, 1) )
+                                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                over "panda_joint3"
+                                {
+                                    bool physics:jointEnabled = 0
+                                }
+
+                                over "panda_link4"
+                                {
+                                    bool physics:rigidBodyEnabled = 0
+                                    matrix4d xformOp:transform = ( (-0.9455250217261009, 0, -0.32554943294353295, 0), (0.325549432943533, -1.387778780781446e-17, -0.9455250217261009, 0), (-7.477211653259184e-18, -1, -1.169120611105153e-17, 0), (0.08250003304676573, -6.617444900424222e-24, -2.2810317579224915e-8, 1) )
+                                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                    over "panda_joint4"
+                                    {
+                                        bool physics:jointEnabled = 0
+                                    }
+
+                                    over "panda_link5"
+                                    {
+                                        bool physics:rigidBodyEnabled = 0
+                                        matrix4d xformOp:transform = ( (0.9999999999999997, -2.6495828975292568e-8, 3.677034923112522e-25, 0), (1.0875956230777344e-17, 8.620125898439023e-18, -1, 0), (2.6495828975292568e-8, 0.9999999999999997, -1.3877787807814457e-17, 0), (-0.08250002229613485, 0.38400011279305846, -1.1548399925764843e-7, 1) )
+                                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                        over "panda_joint5"
+                                        {
+                                            bool physics:jointEnabled = 0
+                                        }
+
+                                        over "panda_link6"
+                                        {
+                                            bool physics:rigidBodyEnabled = 0
+                                            matrix4d xformOp:transform = ( (-0.9945351584760926, -1.6085696128208534e-34, 0.10440219612121854, 0), (-0.10440219612121854, -5.551115123125784e-17, -0.9945351584760926, 0), (-4.3503824009519836e-17, -1, -3.4480504746425984e-17, 0), (0, 0, -3.8163916471489756e-17, 1) )
+                                            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                            over "panda_joint6"
+                                            {
+                                                bool physics:jointEnabled = 0
+                                            }
+
+                                            over "panda_link7"
+                                            {
+                                                bool physics:rigidBodyEnabled = 0
+                                                matrix4d xformOp:transform = ( (0.7377939171007322, -2.1391128424141925e-8, 0.6750260260828153, 0), (-0.6750260260828153, 1.3767183726365317e-8, 0.7377939171007324, 0), (-2.5075451659528625e-8, -0.9999999999999998, -4.282223908802508e-9, 0), (0.08800010494890759, -1.969303196902583e-8, 3.725290298461914e-9, 1) )
+                                                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                                over "panda_joint7"
+                                                {
+                                                    bool physics:jointEnabled = 0
+                                                }
+
+                                                over "panda_hand"
+                                                {
+                                                    bool physics:rigidBodyEnabled = 0
+                                                    matrix4d xformOp:transform = ( (0.7071069009700748, -0.707106661403, -2.974197882421592e-8, 0), (0.7071066614029996, 0.7071069009700754, -2.4180342211160832e-8, 0), (3.812883925258248e-8, -3.9326644163395486e-9, 0.9999999999999996, 0), (5.73194380848463e-8, -5.434655758751461e-8, 0.1070000247349227, 1) )
+                                                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                                    over "PhysicsFixedJoint"
+                                                    {
+                                                        bool physics:jointEnabled = 0
+                                                    }
+
+                                                    over "panda_leftfinger"
+                                                    {
+                                                        bool physics:rigidBodyEnabled = 0
+                                                        matrix4d xformOp:transform = ( (0.9999999999999999, 8.326672684688674e-17, 5.551115123125783e-17, 0), (1.0408340855860843e-16, 0.9999999999999998, 6.938893903907228e-18, 0), (-5.551115123125783e-17, 6.591949208711867e-17, 0.9999999999999999, 0), (4.024109612199567e-8, 0.020000002073014483, 0.058400029275608535, 1) )
+                                                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                                        over "panda_finger_joint1"
+                                                        {
+                                                            bool physics:jointEnabled = 0
+                                                        }
+
+                                                        over "left_finger_pad"
+                                                        {
+                                                            bool physics:collisionEnabled = 0
+                                                        }
+
+                                                        over "XenseWS"
+                                                        {
+                                                            over "Collision"
+                                                            {
+                                                                over "finger"
+                                                                {
+                                                                    over "mesh"
+                                                                    {
+                                                                        bool physics:collisionEnabled = 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+
+                                                        over "GelSurface"
+                                                        {
+                                                            over "SkillGelCollider"
+                                                            {
+                                                                bool physics:collisionEnabled = 0
+                                                            }
+
+                                                            over "SkillCaseColliderContour"
+                                                            {
+                                                                over "Part_000"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_001"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_002"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_003"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_004"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_005"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_006"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_007"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_008"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_009"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_010"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_011"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_012"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_013"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_014"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_015"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_016"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_017"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_018"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_019"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_020"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_021"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_022"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_023"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_024"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_025"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_026"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_027"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_028"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_029"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_030"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_031"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_032"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_033"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_034"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_035"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_036"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_037"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_038"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_039"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_040"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_041"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_042"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_043"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_044"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_045"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_046"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_047"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_048"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_049"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_050"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_051"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_052"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_053"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_054"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_055"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_056"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_057"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_058"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_059"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_060"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_061"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_062"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_063"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_064"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_065"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_066"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_067"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_068"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_069"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_070"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_071"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_072"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_073"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_074"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_075"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_076"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_077"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_078"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_079"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_080"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_081"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_082"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_083"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_084"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_085"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_086"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_087"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_088"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_089"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_090"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_091"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_092"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_093"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_094"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_095"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_096"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_097"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_098"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_099"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_100"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_101"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_102"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_103"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_104"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_105"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_106"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_107"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_108"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_109"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_110"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_111"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_112"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_113"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_114"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_115"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_116"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_117"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_118"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_119"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_120"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_121"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_122"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_123"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_124"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_125"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_126"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_127"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_128"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_129"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_130"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_131"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_132"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_133"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_134"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_135"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_136"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_137"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_138"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_139"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_140"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_141"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_142"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_143"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_144"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_145"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_146"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_147"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_148"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_149"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_150"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_151"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_152"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_153"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_154"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_155"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_156"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_157"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_158"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_159"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_160"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_161"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_162"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_163"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_164"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_165"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_166"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_167"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_168"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_169"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_170"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_171"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_172"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_173"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_174"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_175"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_176"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_177"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_178"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_179"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_180"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_181"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_182"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_183"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_184"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_185"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_186"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_187"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_188"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_189"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_190"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_191"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_192"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_193"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_194"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_195"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_196"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_197"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_198"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_199"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_200"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_201"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_202"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_203"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_204"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_205"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_206"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_207"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_208"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_209"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    over "panda_rightfinger"
+                                                    {
+                                                        bool physics:rigidBodyEnabled = 0
+                                                        matrix4d xformOp:transform = ( (-0.9999999999999999, -8.326672684688674e-17, -5.551115123125783e-17, 0), (-1.0408340855860843e-16, -0.9999999999999998, -6.938893903907228e-18, 0), (-5.551115123125783e-17, 6.591949208711867e-17, 0.9999999999999999, 0), (5.4429140305956025e-8, -0.02000003546152005, 0.05840000476884836, 1) )
+                                                        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                                                        over "panda_finger_joint2"
+                                                        {
+                                                            bool physics:jointEnabled = 0
+                                                        }
+
+                                                        over "right_finger_pad"
+                                                        {
+                                                            bool physics:collisionEnabled = 0
+                                                        }
+
+                                                        over "XenseWS"
+                                                        {
+                                                            over "Collision"
+                                                            {
+                                                                over "finger"
+                                                                {
+                                                                    over "mesh"
+                                                                    {
+                                                                        bool physics:collisionEnabled = 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+
+                                                        over "GelSurface"
+                                                        {
+                                                            over "SkillGelCollider"
+                                                            {
+                                                                bool physics:collisionEnabled = 0
+                                                            }
+
+                                                            over "SkillCaseColliderContour"
+                                                            {
+                                                                over "Part_000"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_001"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_002"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_003"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_004"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_005"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_006"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_007"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_008"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_009"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_010"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_011"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_012"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_013"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_014"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_015"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_016"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_017"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_018"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_019"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_020"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_021"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_022"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_023"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_024"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_025"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_026"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_027"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_028"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_029"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_030"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_031"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_032"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_033"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_034"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_035"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_036"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_037"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_038"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_039"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_040"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_041"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_042"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_043"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_044"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_045"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_046"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_047"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_048"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_049"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_050"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_051"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_052"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_053"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_054"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_055"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_056"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_057"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_058"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_059"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_060"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_061"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_062"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_063"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_064"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_065"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_066"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_067"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_068"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_069"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_070"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_071"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_072"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_073"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_074"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_075"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_076"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_077"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_078"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_079"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_080"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_081"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_082"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_083"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_084"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_085"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_086"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_087"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_088"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_089"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_090"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_091"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_092"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_093"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_094"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_095"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_096"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_097"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_098"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_099"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_100"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_101"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_102"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_103"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_104"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_105"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_106"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_107"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_108"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_109"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_110"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_111"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_112"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_113"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_114"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_115"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_116"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_117"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_118"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_119"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_120"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_121"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_122"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_123"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_124"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_125"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_126"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_127"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_128"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_129"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_130"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_131"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_132"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_133"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_134"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_135"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_136"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_137"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_138"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_139"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_140"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_141"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_142"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_143"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_144"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_145"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_146"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_147"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_148"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_149"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_150"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_151"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_152"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_153"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_154"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_155"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_156"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_157"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_158"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_159"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_160"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_161"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_162"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_163"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_164"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_165"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_166"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_167"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_168"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_169"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_170"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_171"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_172"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_173"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_174"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_175"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_176"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_177"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_178"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_179"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_180"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_181"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_182"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_183"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_184"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_185"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_186"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_187"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_188"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_189"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_190"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_191"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_192"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_193"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_194"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_195"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_196"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_197"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_198"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_199"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_200"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_201"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_202"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_203"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_204"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_205"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_206"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_207"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_208"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+
+                                                                over "Part_209"
+                                                                {
+                                                                    bool physics:collisionEnabled = 0
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+
+                                                    over "hand_capsule"
+                                                    {
+                                                        bool physics:collisionEnabled = 0
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "PhysicsFixedJoint"
+            {
+                bool physics:jointEnabled = 0
+            }
+        }
+    }
+
+    def Cube "RobotStand" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/RobotStandMaterial>
+        double size = 1
+        float3 xformOp:scale = (0.24, 0.28, 0.63)
+        double3 xformOp:translate = (0, 0, -0.435)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Material "RobotStandMaterial"
+    {
+        token outputs:surface.connect = </World/RobotStandMaterial/Surface.outputs:surface>
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.16, 0.18, 0.2)
+            token outputs:surface
+        }
+    }
+
+    def Camera "WorkspaceCamera"
+    {
+        float focalLength = 24
+        matrix4d xformOp:transform = ( (0.5639103912865311, -0.8258359828677069, 0, 0), (0.42051390147131207, 0.28714195510914214, 0.8606494967671074, 0), (-0.7107553230672614, -0.4853291944824956, 0.5091978433914709, 0), (-0.9100000000000001, -0.9400000000000001, 1.1, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+}

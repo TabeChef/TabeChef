@@ -1,0 +1,42 @@
+{
+  "id": "TacMindCuttingBoard",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "static": true,
+  "size_m": [
+    0.6027174583915621,
+    0.26000002861022947,
+    0.024138208627700806
+  ],
+  "source": "chopping_board.usd",
+  "source_scale_to_m": 0.01,
+  "support_top_z_m": 0.02,
+  "cutting_surface": {
+    "top_z_m": 0.02,
+    "body_bounds_xy_m": [
+      [
+        -0.29840627279517057,
+        -0.12700000665336766
+      ],
+      [
+        0.07559372546139342,
+        0.12700000292807864
+      ]
+    ],
+    "handle_bounds_xy_m": [
+      [
+        0.0757938444754751,
+        -0.04283320517465697
+      ],
+      [
+        0.20609371491509676,
+        0.04283321575448237
+      ]
+    ]
+  },
+  "collision_note": "Broad body and narrower handle boxes at the actual wood height; rounded edges and shoulder approximated; source collision disabled"
+}

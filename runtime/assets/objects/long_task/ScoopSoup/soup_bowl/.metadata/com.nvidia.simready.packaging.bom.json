@@ -1,0 +1,55 @@
+{
+  "format_version": "1.0",
+  "items": [
+    {
+      "relative_path": "simready_usd/.thumbs/256x256/D00296.usd.png",
+      "size": 12141,
+      "hash": {
+        "sha256-flat-1mb": "65afc7db83bd7fa1a403ecf9b6534d109d7ca6d8e4b48ea0940101e275db5a13",
+        "sha256": "38f4ee597b6356af8fcb963897e0f4fe5988fe540c31273a6aacc59be6c52c2e"
+      }
+    },
+    {
+      "relative_path": "simready_usd/D00296.usd",
+      "size": 12146798,
+      "hash": {
+        "sha256-flat-1mb": "f0ccc8006ebdb795a7d86b21b9c3e57eaa5e148e3d7a894c0733e5e71d953228",
+        "sha256": "82d44de08b83db44ad7de11ad8c26cf41ec978e0363ce806acb92fee1d870e8e",
+        "sha256-first1m": "e921bd0e7a9d6e7acbdf5d2fe3c4a63ccbe5d0c7b2e7093e5bc240acd28f9095"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_base_color.compressed.jpg",
+      "size": 438059,
+      "hash": {
+        "sha256-flat-1mb": "db82c0e1897d248d0b05acfcbb3ffdd222626eea822b7f3d5f0a14e8a253f0b0",
+        "sha256": "e96ae692c644026997be61447979ea8f569c12be85b09fed23069316ea97cb34"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_metallic.compressed.png",
+      "size": 38844,
+      "hash": {
+        "sha256-flat-1mb": "515b10f68bdc7c8f360c382ff4faead74236309407a42434186904dc7ae51513",
+        "sha256": "f9f8322fdd68b24d81102e78b8d421281132e83217e1e7365f65891689341b0b"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_normal.compressed.png",
+      "size": 3759010,
+      "hash": {
+        "sha256-flat-1mb": "813555cee86ca92eac65df7fbcbb0d7c62970eea057733124e1f03ab44374c4e",
+        "sha256": "6931fc07551cbc700c69f63870f557e79856b6af278fab00190e8f626d4fc534",
+        "sha256-first1m": "c04cf7776f2811820fa1bbf8172685f2617effeadc42ea7c2a56d3c4981b8d37"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/texture_roughness.compressed.png",
+      "size": 830188,
+      "hash": {
+        "sha256-flat-1mb": "50317ba166607161d964b9e90c19e99da51923010a699e8922774acb644ff025",
+        "sha256": "1d3f6a704a0fcbc8ae27675e0461e30730b823e6fe688f586a41b9467ba46b5a"
+      }
+    }
+  ]
+}

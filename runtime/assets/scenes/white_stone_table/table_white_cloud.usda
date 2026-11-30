@@ -1,0 +1,32 @@
+#usda 1.0
+(
+    defaultPrim = "Table"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Table" (
+    prepend references = @table.usda@
+)
+{
+    over "Looks"
+    {
+        over "WhiteStone"
+        {
+            over "Color"
+            {
+                asset inputs:file = @../../materials/white_cloud_marble/textures/marble_0008_color_2k.jpg@
+                float4 inputs:scale = (1, 1, 1, 1)
+                float4 inputs:bias = (0, 0, 0, 0)
+            }
+            over "Roughness"
+            {
+                asset inputs:file = @../../materials/white_cloud_marble/textures/marble_0008_roughness_2k.jpg@
+            }
+            over "NormalGL"
+            {
+                asset inputs:file = @../../materials/white_cloud_marble/textures/marble_0008_normal_opengl_2k.png@
+            }
+        }
+    }
+}

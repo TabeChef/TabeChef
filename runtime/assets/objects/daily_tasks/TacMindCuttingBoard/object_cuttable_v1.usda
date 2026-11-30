@@ -1,0 +1,150 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Asset"
+{
+    def Xform "Visual" (
+        prepend references = @../../../third_assets_usd/TacMindCutting/chopping_board.usd@</World>
+    )
+    {
+        float3 xformOp:scale = (0.01, 0.01, 0.01)
+        double3 xformOp:translate = (-0.11878661077003926, 0.1300000238418579, -0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+
+        over "Xform"
+        {
+            over "SM_P_Choppingboard_01"
+            {
+                over "SM_P_Choppingboard_01"
+                {
+                    bool physics:collisionEnabled = 0
+                }
+
+                over "Looks"
+                {
+                    over "vray_OrangeLeather"
+                    {
+                        token outputs:surface.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_OrangeLeather/PreviewSurface.outputs:surface>
+
+                        def Shader "PreviewTexture"
+                        {
+                            uniform token info:id = "UsdUVTexture"
+                            asset inputs:file = @../../../third_assets_usd/TacMindCutting/chopping_board_textures/7443619-files-42.jpg@
+                            float2 inputs:st.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_OrangeLeather/PreviewUV.outputs:result>
+                            color3f outputs:rgb
+                        }
+
+                        def Shader "PreviewUV"
+                        {
+                            uniform token info:id = "UsdPrimvarReader_float2"
+                            token inputs:varname = "st"
+                            float2 outputs:result
+                        }
+
+                        def Shader "PreviewSurface"
+                        {
+                            uniform token info:id = "UsdPreviewSurface"
+                            color3f inputs:diffuseColor.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_OrangeLeather/PreviewTexture.outputs:rgb>
+                            float inputs:roughness = 0.65
+                            token outputs:surface
+                        }
+                    }
+
+                    over "vray_OrangeSeude"
+                    {
+                        token outputs:surface.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_OrangeSeude/PreviewSurface.outputs:surface>
+
+                        def Shader "PreviewTexture"
+                        {
+                            uniform token info:id = "UsdUVTexture"
+                            asset inputs:file = @../../../third_assets_usd/TacMindCutting/chopping_board_textures/7443619-files-43.jpg@
+                            float2 inputs:st.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_OrangeSeude/PreviewUV.outputs:result>
+                            color3f outputs:rgb
+                        }
+
+                        def Shader "PreviewUV"
+                        {
+                            uniform token info:id = "UsdPrimvarReader_float2"
+                            token inputs:varname = "st"
+                            float2 outputs:result
+                        }
+
+                        def Shader "PreviewSurface"
+                        {
+                            uniform token info:id = "UsdPreviewSurface"
+                            color3f inputs:diffuseColor.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_OrangeSeude/PreviewTexture.outputs:rgb>
+                            float inputs:roughness = 0.65
+                            token outputs:surface
+                        }
+                    }
+
+                    over "vray_WoodEvaSoloNordicBoardMedium"
+                    {
+                        token outputs:surface.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_WoodEvaSoloNordicBoardMedium/PreviewSurface.outputs:surface>
+
+                        def Shader "PreviewTexture"
+                        {
+                            uniform token info:id = "UsdUVTexture"
+                            asset inputs:file = @../../../third_assets_usd/TacMindCutting/chopping_board_textures/7443619-files-24.jpg@
+                            float2 inputs:st.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_WoodEvaSoloNordicBoardMedium/PreviewUV.outputs:result>
+                            color3f outputs:rgb
+                        }
+
+                        def Shader "PreviewUV"
+                        {
+                            uniform token info:id = "UsdPrimvarReader_float2"
+                            token inputs:varname = "st"
+                            float2 outputs:result
+                        }
+
+                        def Shader "PreviewSurface"
+                        {
+                            uniform token info:id = "UsdPreviewSurface"
+                            color3f inputs:diffuseColor.connect = </Asset/Visual/Xform/SM_P_Choppingboard_01/Looks/vray_WoodEvaSoloNordicBoardMedium/PreviewTexture.outputs:rgb>
+                            float inputs:roughness = 0.65
+                            token outputs:surface
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    def Material "BoardMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        token outputs:surface.connect = </Asset/BoardMaterial/Surface.outputs:surface>
+        float physics:dynamicFriction = 0.64
+        float physics:restitution = 0
+        float physics:staticFriction = 0.8
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.51, 0.3, 0.14)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.7
+            token outputs:surface
+        }
+    }
+
+    def Cube "Collision" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </Asset/BoardMaterial>
+        rel material:binding:physics = </Asset/BoardMaterial>
+        bool physics:collisionEnabled = 1
+        color3f[] primvars:displayColor = [(0.51, 0.3, 0.14)]
+        uniform token purpose = "guide"
+        double size = 1
+        float3 xformOp:scale = (0.60271746, 0.26000002, 0.024138208)
+        double3 xformOp:translate = (0, 0, 0.012069104313850403)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}

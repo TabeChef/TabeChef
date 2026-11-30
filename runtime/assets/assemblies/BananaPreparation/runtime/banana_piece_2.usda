@@ -1,0 +1,31 @@
+#usda 1.0
+(
+    defaultPrim = "Body"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Body" (
+    prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+    prepend references = @../../../objects/daily_tasks/TacMindBanana/object_cuttable_v1.usda@</Asset/Piece_2>
+)
+{
+    uniform token[] xformOpOrder = []
+
+    over "Collision" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding:physics = </Body/RuntimeMaterials/m0_FruitPhysics>
+    }
+
+    def "RuntimeMaterials"
+    {
+        def Material "m0_FruitPhysics" (
+            prepend references = @../../../objects/daily_tasks/TacMindBanana/object_cuttable_v1.usda@</Asset/FruitPhysics>
+        )
+        {
+        }
+    }
+}
+

@@ -1,0 +1,16 @@
+Copyright (c) 2026, XenseRobotics. All rights reserved.
+
+This software and accompanying XenseRobotics materials are provided only to
+authorized customers. Use, modification, and integration are permitted only
+within the scope of the applicable license agreement with XenseRobotics.
+
+Redistribution or disclosure to third parties, including distribution of modified
+copies, is prohibited unless expressly permitted by that agreement. Copyright,
+license, and proprietary notices must be retained in permitted copies.
+
+This file does not grant rights beyond the applicable license agreement. In the
+event of a conflict, that agreement governs the XenseRobotics materials.
+
+Third-party components remain subject to their respective licenses and notices,
+which are included in NOTICES.md and vendor/xense/PACKAGE-LICENSES. This file does
+not restrict rights granted under those third-party licenses.

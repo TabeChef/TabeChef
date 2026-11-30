@@ -1,0 +1,17 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+def Xform "World" (prepend references = @passive.usda@</World>) {
+    over "textured_mesh_6a72d2ae5d45b936d62f0aa6" {
+        over "Joints" {
+        def PhysicsFixedJoint "GroundFixture" {
+            rel physics:body1 = </World/textured_mesh_6a72d2ae5d45b936d62f0aa6/part_0>
+            point3f physics:localPos0 = (0.5, 0, 0.003)
+            point3f physics:localPos1 = (0, 0, 0)
+        }
+        }
+    }
+}

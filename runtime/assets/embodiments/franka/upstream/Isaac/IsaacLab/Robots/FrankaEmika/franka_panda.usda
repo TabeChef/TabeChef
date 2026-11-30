@@ -1,0 +1,92 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "MuJoCo USD Converter v0.2.0"
+    }
+    defaultPrim = "panda"
+    doc = """Generated from Composed Stage of root layer panda.usdc
+
+
+Generated from Composed Stage of root layer panda.usdc
+
+
+Generated from Composed Stage of root layer mjx_panda_renamed.usd
+
+
+Generated from Composed Stage of root layer base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "panda" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+    prepend references = @./payloads/base.usda@
+    variants = {
+        string Colliders = "gripper_only"
+        string Physics = "physx"
+    }
+    append variantSets = ["Colliders", "Physics"]
+)
+{
+    custom bool newton:selfCollisionEnabled = 0
+
+    over "Geometry"
+    {
+        over "panda_link0" (
+            delete apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+        )
+        {
+            bool newton:selfCollisionEnabled = None
+        }
+    }
+
+    def PhysicsFixedJoint "PhysicsFixedJoint"
+    {
+        custom rel physics:body0
+        custom rel physics:body1
+        prepend rel physics:body1 = </panda/Geometry/panda_link0>
+        point3f physics:localPos0 = (0, 0, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+    }
+
+    variantSet "Colliders" = {
+        "convex_hulls" (
+            prepend references = @./payloads/base_flat_hulls.usda@
+        ) {
+
+        }
+        "gripper_only" {
+
+        }
+        "primitives" (
+            prepend references = @./payloads/base_flat_primitives.usda@
+        ) {
+
+        }
+    }
+
+    variantSet "Physics" = {
+        "mujoco" (
+            prepend payload = @./payloads/Physics/mujoco.usda@
+        ) {
+
+        }
+        "none" {
+
+        }
+        "physics" (
+            prepend payload = @./payloads/Physics/physics.usda@
+        ) {
+
+        }
+        "physx" (
+            prepend payload = @./payloads/Physics/physx.usda@
+        ) {
+
+        }
+    }
+}

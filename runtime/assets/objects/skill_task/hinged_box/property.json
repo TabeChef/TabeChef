@@ -1,0 +1,269 @@
+{
+  "source": "object.usd",
+  "asset_id": "container",
+  "articulation_root": "/World/textured_mesh_6a72d2ae5d45b936d62f0aa6",
+  "source_mass_kg": {
+    "base": 0.699999988079071,
+    "lid": 0.30000001192092896
+  },
+  "meters_per_unit": 1.0,
+  "up_axis": "Z",
+  "joint_path": "/World/textured_mesh_6a72d2ae5d45b936d62f0aa6/Joints/joint_part_00__part_01",
+  "joint_axis_asset": [
+    -1.0,
+    1.2246467991473532e-16,
+    0.0
+  ],
+  "hinge_asset_m": [
+    0.1289537101984024,
+    0.09771933406591415,
+    0.1782761514186859
+  ],
+  "closed_joint_deg": -42.0,
+  "upper_joint_deg": 90.0,
+  "lid_contact_vertex": 23057,
+  "lid_contact_local_m": [
+    -7.79999973019585e-05,
+    -0.05789199844002724,
+    0.33750322461128235
+  ],
+  "lid_contact_closed_asset_m": [
+    -7.79999973019585e-05,
+    -0.12446613050562677,
+    0.1924806216616638
+  ],
+  "closed_lid_bounds_m": [
+    [
+      -0.16750499606132507,
+      -0.12816634194389073,
+      0.1691878517905328
+    ],
+    [
+      0.16583199799060822,
+      0.10571599690194092,
+      0.20081303507355747
+    ]
+  ],
+  "parts": {
+    "base": {
+      "path": "/World/textured_mesh_6a72d2ae5d45b936d62f0aa6/part_0",
+      "visual_path": "/World/textured_mesh_6a72d2ae5d45b936d62f0aa6/part_0/part_0"
+    },
+    "lid": {
+      "path": "/World/textured_mesh_6a72d2ae5d45b936d62f0aa6/part_1",
+      "visual_path": "/World/textured_mesh_6a72d2ae5d45b936d62f0aa6/part_1/part_1"
+    }
+  },
+  "note": "Joint zero is authored pre-open; closed is the lower limit. Front-lip marker is not a validated successful contact.",
+  "annotation_source_sha256": "14d716d084e81c16a61733bd9e4f7f1cb3e6e3db5a3ea925c9dde6e0e024e63c",
+  "annotation_asset_aliases": [
+    "D00816"
+  ],
+  "usd_sha256": "f620b41cb66191f7fef7e6ca4d46ef63558a010fa4bfc00eb4fbb79deca88cc5",
+  "initial_state": {
+    "position": [
+      0.5,
+      0,
+      0.003
+    ],
+    "rotation_xyzw": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "physics": {
+    "material": {
+      "force_space": true
+    },
+    "mass_kg": {
+      "part_1": 0.05
+    },
+    "joints": {
+      "joint_part_00__part_01": {
+        "friction": 0.06,
+        "passive": true,
+        "stable_friction": true
+      }
+    }
+  },
+  "annotations": {
+    "version": 2,
+    "asset_id": "container",
+    "source_sha256": "14d716d084e81c16a61733bd9e4f7f1cb3e6e3db5a3ea925c9dde6e0e024e63c",
+    "frame": "link_local",
+    "units": "m",
+    "contacts": [
+      {
+        "name": "contact_3",
+        "contact_side": 0,
+        "gripper_q_m": 0.039,
+        "precontact_distance_m": 0.025,
+        "annotation_open_deg": 3.0,
+        "link_name": "part_1",
+        "gel_pose_link": [
+          [
+            1.0,
+            8.171812436097114e-17,
+            2.588172934150299e-18,
+            -0.10366886113675093
+          ],
+          [
+            -2.7291748497878127e-17,
+            0.36347990017148346,
+            -0.931602040665073,
+            -0.06694973480811824
+          ],
+          [
+            -7.706952025373439e-17,
+            0.9316020406650732,
+            0.3634799001714835,
+            0.33805742712686543
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "link_path": "textured_mesh_6a72d2ae5d45b936d62f0aa6/part_1"
+      },
+      {
+        "name": "contact_4",
+        "contact_side": 0,
+        "gripper_q_m": 0.039,
+        "precontact_distance_m": 0.025,
+        "annotation_open_deg": 6.5,
+        "link_name": "part_1",
+        "gel_pose_link": [
+          [
+            1.0000000000000002,
+            3.45159354754025e-17,
+            -6.621398337255227e-17,
+            -7.799999730193408e-05
+          ],
+          [
+            -2.2764283545609823e-17,
+            -0.703617116158311,
+            -0.7105793086271666,
+            -0.07639700732798531
+          ],
+          [
+            -7.111560159668096e-17,
+            0.7105793086271666,
+            -0.7036171161583112,
+            0.32770659667793395
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "link_path": "textured_mesh_6a72d2ae5d45b936d62f0aa6/part_1"
+      },
+      {
+        "name": "contact_1",
+        "gel_pose_link": [
+          [
+            1.0,
+            8.175485676435042e-17,
+            -8.329967903699196e-19,
+            -7.79999973019585e-05
+          ],
+          [
+            -2.729174849787812e-17,
+            0.32418549760487536,
+            -0.9459935322943174,
+            -0.0669497348081182
+          ],
+          [
+            -7.706952025373447e-17,
+            0.9459935322943174,
+            0.32418549760487536,
+            0.3380574271268654
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "link_name": "part_1",
+        "link_path": "textured_mesh_6a72d2ae5d45b936d62f0aa6/part_1",
+        "contact_side": 0,
+        "gripper_q_m": 0.039,
+        "precontact_distance_m": 0.025,
+        "annotation_open_deg": 3.0
+      },
+      {
+        "name": "contact_2",
+        "gel_pose_link": [
+          [
+            1.0,
+            8.026346030950469e-17,
+            -1.5566869542614684e-17,
+            -7.79999973019585e-05
+          ],
+          [
+            -2.729174849787812e-17,
+            0.14822223372863313,
+            -0.988954078523616,
+            -0.06780691061443636
+          ],
+          [
+            -7.706952025373446e-17,
+            0.988954078523616,
+            0.14822223372863313,
+            0.33555613458044653
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "link_name": "part_1",
+        "link_path": "textured_mesh_6a72d2ae5d45b936d62f0aa6/part_1",
+        "contact_side": 0,
+        "gripper_q_m": 0.039,
+        "precontact_distance_m": 0.025,
+        "annotation_open_deg": 3.0
+      }
+    ],
+    "editor_scene": {
+      "asset_pose_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "opening_deg": 3.0
+    }
+  }
+}

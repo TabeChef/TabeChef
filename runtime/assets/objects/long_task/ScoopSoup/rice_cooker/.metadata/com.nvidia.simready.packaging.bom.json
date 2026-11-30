@@ -1,0 +1,502 @@
+{
+  "format_version": "1.0",
+  "items": [
+    {
+      "relative_path": "simready_usd/.thumbs/256x256/D00189.usd.png",
+      "size": 13774,
+      "hash": {
+        "sha256-flat-1mb": "455319e14eae37e3a61449ecd952c91809725be8a654ebd5e6b39c249098c20d",
+        "sha256": "09d6a0d496e5a1d0bcb87515e8bf0d63145ad1f5a2bffee033c76ce8eadaedc0"
+      }
+    },
+    {
+      "relative_path": "simready_usd/D00189.usd",
+      "size": 2169465,
+      "hash": {
+        "sha256-flat-1mb": "25849de72c3c7138e0b5310fbbf5c6333624f7fda7fa4c2ac37c0b5836c7634a",
+        "sha256": "dd984973536719b2d20d39318f42f7a75f53bc896fcc4fb15369ba83219c55e9",
+        "sha256-first1m": "5f85eedcddddbf54955e62edc968fa8867e43fef5686d3e78e7b1e9cc02dd958"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/base_plinth_basecolor.png",
+      "size": 25079,
+      "hash": {
+        "sha256-flat-1mb": "192e7256ca02e9a7a6b9dd674913cfa18d183921420e7a52c27a31d31e53f621",
+        "sha256": "d5812968d127a424d0d03ddc4cf9964f0bf2f754424ba8ca3c7c3a5bac89ad05"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/base_plinth_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/base_plinth_normal.png",
+      "size": 15960,
+      "hash": {
+        "sha256-flat-1mb": "bf11e4ab02b5e15918ab9f273ed8a6a3684b45935c27cd99eb500bb283cf8d3f",
+        "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/base_plinth_roughness.png",
+      "size": 25116,
+      "hash": {
+        "sha256-flat-1mb": "33787ae772a45ab2fcd96f855e7e4298a68127b6aa43c7a2f426d0d743b2d8bb",
+        "sha256": "7655f9394fa417cf8331b70a41a93d2a752a8a44481e7a1011cde74f038ce254"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/button_surround_basecolor.png",
+      "size": 24124,
+      "hash": {
+        "sha256-flat-1mb": "11197c52ed4f0dbd8834909717467d9a034575a329360db3c27ecc223d01e20b",
+        "sha256": "c363d83f77e2956a93a35239ae1fe38efd8c46a028014c7ee17907c73aa87ef9"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/button_surround_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/button_surround_normal.png",
+      "size": 23857,
+      "hash": {
+        "sha256-flat-1mb": "1a1aa57d74025598d335129dbc1dbf6200188a923c53d01da085fa01ce22ccf1",
+        "sha256": "3c7a826261826585e34d189e87a45ede8b0ddbf2fef1ddf5e1e64d19bbcab720"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/button_surround_roughness.png",
+      "size": 24125,
+      "hash": {
+        "sha256-flat-1mb": "cd27f3057c2cc9a13d4e57020bc4fcc5e44d4fe98bdc6e3eb57136f064b0fbc2",
+        "sha256": "ea72ae6853769b65b60961cc202ebeb2b366d65aa85f0d4217c8e6504213aac1"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/control_panel_basecolor.png",
+      "size": 33038,
+      "hash": {
+        "sha256-flat-1mb": "1a1bcd6d466882eb00192d13eb0800304ecf238c235ebd653e91861a51a697fc",
+        "sha256": "2a7231909eef9d930c410e6f54b74da03f14651f61030fd978024e13f3f7e9d5"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/control_panel_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/control_panel_normal.png",
+      "size": 38579,
+      "hash": {
+        "sha256-flat-1mb": "b206975d4f4e54debcd657cf570dd8dc2aed366423216573c7edab51601e22b6",
+        "sha256": "b097de371294fba296d66f6cff158480fe8f58767c5bb246ae2aa15048b890ae"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/control_panel_roughness.png",
+      "size": 30737,
+      "hash": {
+        "sha256-flat-1mb": "bd58c9cb2a7789f261dc049a74cc934b6ba67733a0f592f2cda4141a98624975",
+        "sha256": "a7e41f4b784cb87da95485b65c50c914a368e3fd8630876f256641a8982c263a"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cook_button_basecolor.png",
+      "size": 28869,
+      "hash": {
+        "sha256-flat-1mb": "de2c580cc70f5174caca035f626b73a04f5e3e7620124297f3fe34c162ea7a8d",
+        "sha256": "7d66e1c831c2d8109e098a92d398a71955579af7d42687ac0c883f0ce70f8b52"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cook_button_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cook_button_normal.png",
+      "size": 15960,
+      "hash": {
+        "sha256-flat-1mb": "bf11e4ab02b5e15918ab9f273ed8a6a3684b45935c27cd99eb500bb283cf8d3f",
+        "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cook_button_roughness.png",
+      "size": 28866,
+      "hash": {
+        "sha256-flat-1mb": "8bfd1f2d0439179a51932fb8db2d91cfb5b6818ee21ab126bbaec85c88b0de12",
+        "sha256": "5c5b37194a0817f46297180357a24019523a5005001592e2c40681466398306e"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_body_shell_basecolor.png",
+      "size": 29716,
+      "hash": {
+        "sha256-flat-1mb": "9c3461e11940a011b1cac8fa0316eff5fa9c56562a1a6ef920418f1b19cb040f",
+        "sha256": "c7bffb22119d41eaf0673c16a732f029a5b44ddc07b60e55de593eae69d9d385"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_body_shell_metallic.png",
+      "size": 29645,
+      "hash": {
+        "sha256-flat-1mb": "799b2b8d9bf760863f4ac382f4c236cdfd304f1b9ef8580292ef0e36ea931524",
+        "sha256": "961f350c75ddd8dd21fe00a44554fc728dddfa237d0e234d0d3146454a7db3f1"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_body_shell_normal.png",
+      "size": 17820,
+      "hash": {
+        "sha256-flat-1mb": "146d25e4de828f3b8ea852ccd9a5081a4fbb48d2f01bf8ae3e0c771ef114a2b5",
+        "sha256": "1facbc7f0551ab0f63d3844d4f0840792037c92373be166cbb50b90343d0dd9e"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_body_shell_roughness.png",
+      "size": 29569,
+      "hash": {
+        "sha256-flat-1mb": "91627dc84a6a96c83fd2ea591fbc94f009f7352515b24ac11d79dcd66809aec7",
+        "sha256": "6e14685508d9496c083d68716840d1783340d72e1de5d6f6cbe793ce1fc95580"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_lid_basecolor.png",
+      "size": 34661,
+      "hash": {
+        "sha256-flat-1mb": "d549479736e94fa9a5675e42730cd79d62589fe974057a814195da8ae555f609",
+        "sha256": "4688cad446202cf830a56be5226d7e9ca5bcfb5dc0b209e45f747733b74d0dff"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_lid_metallic.png",
+      "size": 34677,
+      "hash": {
+        "sha256-flat-1mb": "f3daeff42dd57c6cf4805e03207198e56f262a22b90073df8280885ce50b9219",
+        "sha256": "c2f4091ee597fa794ee95da2546d61f6f7bc617e6fba26a68718b32cca7850f8"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_lid_normal.png",
+      "size": 122888,
+      "hash": {
+        "sha256-flat-1mb": "9840c13aa17b5417631bc6d6cf9966fb929222de6b3ffe98f8233889f7c8fb1e",
+        "sha256": "08e05b30be7d147d829b9a8a981d9d9184ca170faa2dd8095b2e305ca8b251cc"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/cooker_lid_roughness.png",
+      "size": 34945,
+      "hash": {
+        "sha256-flat-1mb": "46ee81540405da7172f62b283b5db38f81bf835a8e9f002aef44f7a3bf9f92ee",
+        "sha256": "400b37b0d5a269334b0994f00acff9cebccb059582eda9ec491f1a8c5198286d"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/inner_pot_basecolor.png",
+      "size": 31892,
+      "hash": {
+        "sha256-flat-1mb": "c849c3c8e1abf93df0caa91ada4c290906d980b47f417759cf4a8f777c96146a",
+        "sha256": "e34b9e46e3386aadd7ab16318a6eefae44ac613e20e9365553797b7e37d77ca0"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/inner_pot_metallic.png",
+      "size": 31834,
+      "hash": {
+        "sha256-flat-1mb": "b9431b1584062c2a53423f200221ba457f570ff75f6e397688bc8126673514b3",
+        "sha256": "cb48d3847a0c3c2eb68577bd35f42bf2ae2ba3ed89e9fcd75e23fc65ed9c9dcb"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/inner_pot_normal.png",
+      "size": 114809,
+      "hash": {
+        "sha256-flat-1mb": "ea649c878b60cc66f720350b41efa3ed2942cec481f0682a2c9b62e8d0a610ef",
+        "sha256": "6bfa99590fa38dc4483971449770501abe874bbe01dea47f5a3cf87d79e02513"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/inner_pot_roughness.png",
+      "size": 31831,
+      "hash": {
+        "sha256-flat-1mb": "56ff0aa0f4fd107d9ab2beda92663314c9eb28aad373e3a9ee68926d084b40d0",
+        "sha256": "38ebe3f86f20aadbb01a8477edfe20201344ae2126de6d0c0df064244a88873f"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/keep_warm_button_basecolor.png",
+      "size": 28559,
+      "hash": {
+        "sha256-flat-1mb": "e809f4984d378e9e1d7a087819acae6300ef609a2ec2c0c1b2c848f03b255be7",
+        "sha256": "cbffe7273197a77bd39c57421e2fbf631f5f689161abeab239c2c702f0cadd8c"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/keep_warm_button_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/keep_warm_button_normal.png",
+      "size": 15960,
+      "hash": {
+        "sha256-flat-1mb": "bf11e4ab02b5e15918ab9f273ed8a6a3684b45935c27cd99eb500bb283cf8d3f",
+        "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/keep_warm_button_roughness.png",
+      "size": 28591,
+      "hash": {
+        "sha256-flat-1mb": "915cef61ad05585453d103a91517a2a451f234b05c8813fda44182ceae457d35",
+        "sha256": "462334f0ed826da4818a409bb1fda183085e58f3e36ca962b3e8c76991004d65"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_gasket_basecolor.png",
+      "size": 33898,
+      "hash": {
+        "sha256-flat-1mb": "f01e4eb16d6cb5b02ca3f1eb2372bf75b700efa3c9534e5103b89ad34f58984d",
+        "sha256": "6ca839f17d00c848f8176a9531fe89a9b376606ea99381d1d83f166a886f9240"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_gasket_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_gasket_normal.png",
+      "size": 172021,
+      "hash": {
+        "sha256-flat-1mb": "277883f943b16ce0ed6a034725d110fae77de570de97fe9a4504be9ffd1f94ae",
+        "sha256": "24bcba9310f65f07a36d3fafd6c041c647f58b9156879f7a85c3bf19bd7b9a10"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_gasket_roughness.png",
+      "size": 33944,
+      "hash": {
+        "sha256-flat-1mb": "7cfc175199dc41a3f94be975b188df84981837d1bdae8e0e305b253e808e9f14",
+        "sha256": "85009ac3e6b63291476cced98bb54d23249a3765b10b2c67f9c3c494cf5b45d1"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_basecolor.png",
+      "size": 27601,
+      "hash": {
+        "sha256-flat-1mb": "a2dddaa1bd41e1fe4a999de3c2af90a8aaea739b2e7223e3c02e3e0421f2834a",
+        "sha256": "71fa4fe716f51d72312d94f710950e756fd878b96bf6c635107bda2fd6431b79"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_mount_basecolor.png",
+      "size": 31577,
+      "hash": {
+        "sha256-flat-1mb": "c91fc05a53dcf5a9ae58e1801593050f2cf5f6e094bf86819f939c31edec3869",
+        "sha256": "fe50a80d74457d9514bf876a9c50acd226196b06180318ae037499cb1b1fc499"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_mount_metallic.png",
+      "size": 26806,
+      "hash": {
+        "sha256-flat-1mb": "6c96279cf31029738019aae9b0a2651c272890e97601cdbedad9bfd2e23a13a7",
+        "sha256": "24d2d7ef54fb1911df4949f15dbfc34e8fb0a18ddb5958ef207a21ad101bcc0d"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_mount_normal.png",
+      "size": 15960,
+      "hash": {
+        "sha256-flat-1mb": "bf11e4ab02b5e15918ab9f273ed8a6a3684b45935c27cd99eb500bb283cf8d3f",
+        "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_mount_roughness.png",
+      "size": 30082,
+      "hash": {
+        "sha256-flat-1mb": "32f4c8291ffa718ebed3eabb3afd6a0f6923b2d183bf2dc4037c93e5000e27dd",
+        "sha256": "b758678a6df9cc9e8ff80d925ff713e684c8e91cefc216f1af72e65afeac2c2f"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_normal.png",
+      "size": 27281,
+      "hash": {
+        "sha256-flat-1mb": "9d2652271cdb1ab60bde3694724b2a4c7b02f6e1b6dfe7349bad48db9b7119c8",
+        "sha256": "aa0a09d6af0fb44706acc901add014f548ebd81f367435d684fac50751424279"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/lid_handle_roughness.png",
+      "size": 27674,
+      "hash": {
+        "sha256-flat-1mb": "ce6203bb9390a1e65fe3bc2ba8f95b8257015bcd05d0533829f6b26121eb56bb",
+        "sha256": "7c93c1721c2379543e6d40e238d518d404326a60ec0b0572afc6700669dbcdaa"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_chamber_basecolor.png",
+      "size": 30220,
+      "hash": {
+        "sha256-flat-1mb": "5ae9101dff1ddb58288c4db352eedce53bea93f4b7e7477873cf005fe4ac3e07",
+        "sha256": "458e85f5aae4e8fd87e7f158bd0d2dff2d4916bd3903d4157b5978b6176ad5e8"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_chamber_metallic.png",
+      "size": 30239,
+      "hash": {
+        "sha256-flat-1mb": "5c2b68e32ad9edc7d68da31476dc80784e8de93bd3b1ed7544959e6146bcd12a",
+        "sha256": "53de8e28dbc1b65723c2079d578792c630d36ad59e7ed98c01307a30e18a5b5b"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_chamber_normal.png",
+      "size": 65178,
+      "hash": {
+        "sha256-flat-1mb": "231366c42f51e258be18f944a7489f1d0a250fe2dbfe142992d9833aa4358645",
+        "sha256": "e4ebf86873c262a0ef76aa05de80bf31a4fe93eb85d1ec9cffa2a29f035bd395"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_chamber_roughness.png",
+      "size": 30303,
+      "hash": {
+        "sha256-flat-1mb": "56a83ec1e892180931701bdb5b5f58e0ef6cf53704c4472202dcc2b5ea737893",
+        "sha256": "e9729088d98a71c4b171803ba7f92ed21e46c24a9c0d1c2d29be47a8f06b5f46"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_handles_basecolor.png",
+      "size": 20960,
+      "hash": {
+        "sha256-flat-1mb": "733d0ab47fbf73bbbb52bdc1e40034b32a5ce4f406c79c871579cb56ec615c6f",
+        "sha256": "aebaca0fe3f49cf8a0824f9d449499300122277b53a068a9e6ef3979c0bf05dd"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_handles_metallic.png",
+      "size": 20953,
+      "hash": {
+        "sha256-flat-1mb": "9c4b294575d2b60b59822f4398e496e61715568f046c55231ce5481e25f99390",
+        "sha256": "57ca08957cd92038247acf504827144d3e039b71b3ce0c544e6bb7afe2559ea6"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_handles_normal.png",
+      "size": 20102,
+      "hash": {
+        "sha256-flat-1mb": "1f705fb98b34bb5fc5555db4c1d433958239e12c76425a158182842be53ea31a",
+        "sha256": "d3cdcd9f6168f9d91621209681fc0caaf4649d2f98833fd8120a1d7f671c086b"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_handles_roughness.png",
+      "size": 20952,
+      "hash": {
+        "sha256-flat-1mb": "e529c5b200629bbdd21d47e4e33442b42b5715859301ed9caea608f93a689916",
+        "sha256": "d3c4471c0de164732772150a0587384b7793e775152a9931409805c8e5a80edc"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_rim_basecolor.png",
+      "size": 31014,
+      "hash": {
+        "sha256-flat-1mb": "b4afcb817c5224df9023b136b52943debda33ccc4057354cbf17f882c5086e51",
+        "sha256": "ded5779b8770856e1670d305c389b1f146de0d6819ce26f21b28ccaf33147939"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_rim_metallic.png",
+      "size": 31007,
+      "hash": {
+        "sha256-flat-1mb": "69ae0d479f5373a2a52b673dd3edd942730f790bc0fec8bd28fd261bc6e66827",
+        "sha256": "eb3934b5a608332d71b8ca2ceda2f5261dedbdb1ae9ca8dcaa2ec05f23a3ce1e"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_rim_normal.png",
+      "size": 89223,
+      "hash": {
+        "sha256-flat-1mb": "790f3864af2f7b46903e6f53040574a93c87b996418f88a5cadf7238120e0d45",
+        "sha256": "352b0953eecf646fa7235644a47c0175dd6969734804aa4538ba569c35145a4c"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/pot_rim_roughness.png",
+      "size": 31005,
+      "hash": {
+        "sha256-flat-1mb": "a7453b1d10da95a842fcd9457c1df4fa1f1867a450d92fae7a8e41830c8d1c2b",
+        "sha256": "49809b5fd395e16820f14713d19ed19b5547b6b7368540aeadf28b242c94e57d"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/steam_vent_basecolor.png",
+      "size": 32599,
+      "hash": {
+        "sha256-flat-1mb": "f44ffed0b6f50d86c125fac95b6d2d065746f3d8b34a224e8fe94ad62887c11d",
+        "sha256": "f91c67bbf9e35bdabd7e6d0ded760914cd2c36a807fc5513727444f0f9960699"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/steam_vent_metallic.png",
+      "size": 13995,
+      "hash": {
+        "sha256-flat-1mb": "c1485d7500616eaaa67b6b33fa76613578518ad5e0e9fd32b42508bfb82abae1",
+        "sha256": "1a5e57350822bcd0cdb03f4dc88a26b4a281ba170756106cf0e2df2b298a2cd2"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/steam_vent_normal.png",
+      "size": 28374,
+      "hash": {
+        "sha256-flat-1mb": "a73c71dd0e81d423de7510c6947ec8e49478ef0d850e60209fb15554afed5276",
+        "sha256": "998ad5a5956119b38b00cdba96af79463813b1eac2961a5c6d5d87419a9cbd51"
+      }
+    },
+    {
+      "relative_path": "simready_usd/textures/steam_vent_roughness.png",
+      "size": 32634,
+      "hash": {
+        "sha256-flat-1mb": "8a030bf988c3f150bb253632d68b8523289c2acd769419617fdcffe914266843",
+        "sha256": "30f470bc88e1fdbba8cb90a401af005318842a6f9fbc1c8c22750d3d72487340"
+      }
+    }
+  ]
+}

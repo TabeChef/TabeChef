@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+def Xform "World" (prepend references = @../hinged_box/object.usd@</World>) {
+    over "textured_mesh_6a72d2ae5d45b936d62f0aa6" {
+        over "Joints" {
+        over "joint_part_00__part_01" (delete apiSchemas = ["PhysicsDriveAPI:angular"]) {
+            float drive:angular:physics:targetPosition = None
+            float drive:angular:physics:targetVelocity = None
+            float drive:angular:physics:stiffness = None
+            float drive:angular:physics:damping = None
+            float drive:angular:physics:maxForce = None
+            custom float mjc:damping = 0
+            custom float mjc:stiffness = 0
+            custom float mjc:frictionloss = 0
+        }
+        }
+    }
+}

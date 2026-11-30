@@ -1,0 +1,28 @@
+{
+  "model": "Independently authored generic table geometry by NewtonBench; reference photo is a style reference only, not a manufacturer USD.",
+  "texture": {
+    "asset": "ambientCG Marble012",
+    "url": "https://ambientcg.com/view?id=Marble012",
+    "license": "CC0-1.0",
+    "download_url": "https://ambientcg.com/get?file=Marble012_2K-JPG.zip",
+    "download_bytes": 14792073,
+    "sha256": "585c73d1e2dc8747074ef4fa4027795e3556fbe0fa43362c90c90b633f6956db",
+    "files": [
+      {
+        "path": "textures/Marble012_2K-JPG_Color.jpg",
+        "bytes": 5139092,
+        "sha256": "1e1ef2d556dcda237181590b4a7543a66ea49223ccf2d455000e05f37e8a8ec5"
+      },
+      {
+        "path": "textures/Marble012_2K-JPG_NormalGL.jpg",
+        "bytes": 1418258,
+        "sha256": "0e295859c9e55ba2dd147aed37a674aba90decaf91d3622d5aa8386441020649"
+      },
+      {
+        "path": "textures/Marble012_2K-JPG_Roughness.jpg",
+        "bytes": 2166701,
+        "sha256": "d4a906a9739f30f386914a8b8393e64100f340851dc50328e5b91e24fa95ce7a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Asset"
+{
+    def Xform "Visual" (
+        prepend references = @../../../third_assets_usd/table_metal_stainless_a03/simready_usd/sm_table_metal_stainless_a03_01.usd@</RootNode>
+    )
+    {
+        double3 xformOp:translate = (0, 0, -0.055237174055242866)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        over "Geometry"
+        {
+            over "sm_table_metal_stainless_a03_obj_00" (
+                delete apiSchemas = ["PhysicsRigidBodyAPI"]
+                instanceable = false
+            )
+            {
+                over "VisualMaterials"
+                {
+                    over "opaque__plastic__black_a" (
+                        instanceable = false
+                    )
+                    {
+                    }
+
+                    over "opaque__metal__steel_a" (
+                        instanceable = false
+                    )
+                    {
+                    }
+                }
+
+                over "sm_table_metal_stainless_a03_mesh_00"
+                {
+                    bool physics:collisionEnabled = 0
+                }
+            }
+        }
+    }
+
+    def Material "TablePhysics" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        token outputs:surface.connect = </Asset/TablePhysics/Surface.outputs:surface>
+        float physics:dynamicFriction = 0.52
+        float physics:restitution = 0
+        float physics:staticFriction = 0.65
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.46, 0.49, 0.52)
+            float inputs:metallic = 0.8
+            float inputs:roughness = 0.42
+            token outputs:surface
+        }
+    }
+
+    def Cube "WorktopCollision" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </Asset/TablePhysics>
+        rel material:binding:physics = </Asset/TablePhysics>
+        bool physics:collisionEnabled = 1
+        color3f[] primvars:displayColor = [(0.46, 0.49, 0.52)]
+        uniform token purpose = "guide"
+        double size = 1
+        float3 xformOp:scale = (1.7999482, 0.6988765, 0.03)
+        double3 xformOp:translate = (-0.0005650225211776272, -0.0009982590563551996, -0.015)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}
+

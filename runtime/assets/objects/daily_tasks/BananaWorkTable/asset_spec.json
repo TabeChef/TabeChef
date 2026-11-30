@@ -1,0 +1,23 @@
+{
+  "id": "BananaWorkTable",
+  "visual_entry": "object.usda",
+  "units": "m_kg_s",
+  "runtime_import_validated": false,
+  "simulation_validated": false,
+  "calibrated": false,
+  "scope": "asset preparation; not a validated skill adapter",
+  "static": true,
+  "source": "assets/third_assets_usd/table_metal_stainless_a03/simready_usd/sm_table_metal_stainless_a03_01.usd",
+  "worktop_xy_bounds_m": [
+    [
+      -0.9005391600658096,
+      -0.35043650912120505
+    ],
+    [
+      0.8994091150234543,
+      0.34843999100849465
+    ]
+  ],
+  "top_z_m": 0.0,
+  "collision_note": "Static flat worktop collider; source visual retained without its dynamic body"
+}

@@ -1,0 +1,257 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Asset" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    custom string newtonbench:cuttingModel = "TacMind source presegmented rigid pieces; seven gated weld releases require runtime adapter"
+    custom bool newtonbench:runtimeValidated = 0
+
+    def Material "FruitPhysics" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        token outputs:surface.connect = </Asset/FruitPhysics/Surface.outputs:surface>
+        float physics:dynamicFriction = 0.48
+        float physics:restitution = 0
+        float physics:staticFriction = 0.6
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.9, 0.7, 0.12)
+            float inputs:metallic = 0
+            float inputs:roughness = 0.7
+            token outputs:surface
+        }
+    }
+
+    def Xform "Piece_0" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_0.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (-0.11313036945364677, -0.026161556626171006, 0.028675381994522173)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def Xform "Piece_1" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_1.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (-0.08176716725859579, 0.018549478143026744, 0.029415116597094285)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def Xform "Piece_2" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_2.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (-0.047986434664616245, 0.03264995775605748, 0.02796714559198533)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def Xform "Piece_3" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_3.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (-0.016305212274541774, 0.03283495436969681, 0.025998640894947578)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def Xform "Piece_4" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_4.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (0.01625866583081121, 0.02390364072464763, 0.025314935190259943)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def Xform "Piece_5" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_5.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (0.04877721541464309, 0.010564788252959971, 0.025409770030972483)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def Xform "Piece_6" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_6.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (0.08023531675035125, -0.007306345055294487, 0.02691687111897053)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def Xform "Piece_7" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+        prepend references = @../../../third_assets_usd/TacMindCutting/banana/piece_7.usd@</Piece>
+    )
+    {
+        float physics:density = 900
+        quatd xformOp:orient = (0.7071067811865476, 0.7071067811865475, 0, 0)
+        double3 xformOp:translate = (0.11507489639417448, -0.03338169141628673, 0.028806338112525143)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Collision" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Asset/FruitPhysics>
+        }
+    }
+
+    def "Seams"
+    {
+        def PhysicsFixedJoint "seam_0"
+        {
+            rel physics:body0 = </Asset/Piece_0>
+            rel physics:body1 = </Asset/Piece_1>
+            bool physics:collisionEnabled = 0
+            point3f physics:localPos0 = (0.017219236, 0.0003698673, -0.022355517)
+            point3f physics:localPos1 = (-0.014143965, -0.0003698673, 0.022355517)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "seam_1"
+        {
+            rel physics:body0 = </Asset/Piece_1>
+            rel physics:body1 = </Asset/Piece_2>
+            bool physics:collisionEnabled = 0
+            point3f physics:localPos0 = (0.017826412, -0.0007239855, -0.00705024)
+            point3f physics:localPos1 = (-0.015954321, 0.0007239855, 0.00705024)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "seam_2"
+        {
+            rel physics:body0 = </Asset/Piece_2>
+            rel physics:body1 = </Asset/Piece_3>
+            bool physics:collisionEnabled = 0
+            point3f physics:localPos0 = (0.016016057, -0.0009842523, -0.0000924983)
+            point3f physics:localPos1 = (-0.015665166, 0.0009842523, 0.0000924983)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "seam_3"
+        {
+            rel physics:body0 = </Asset/Piece_3>
+            rel physics:body1 = </Asset/Piece_4>
+            bool physics:collisionEnabled = 0
+            point3f physics:localPos0 = (0.016305212, -0.00034185286, 0.004465657)
+            point3f physics:localPos1 = (-0.016258666, 0.00034185286, -0.004465657)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "seam_4"
+        {
+            rel physics:body0 = </Asset/Piece_4>
+            rel physics:body1 = </Asset/Piece_5>
+            bool physics:collisionEnabled = 0
+            point3f physics:localPos0 = (0.015711712, 0.00004741742, 0.0066694263)
+            point3f physics:localPos1 = (-0.016806837, -0.00004741742, -0.0066694263)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "seam_5"
+        {
+            rel physics:body0 = </Asset/Piece_5>
+            rel physics:body1 = </Asset/Piece_6>
+            bool physics:collisionEnabled = 0
+            point3f physics:localPos0 = (0.01516354, 0.00075355056, 0.008935567)
+            point3f physics:localPos1 = (-0.016294561, -0.00075355056, -0.008935567)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "seam_6"
+        {
+            rel physics:body0 = </Asset/Piece_6>
+            rel physics:body1 = </Asset/Piece_7>
+            bool physics:collisionEnabled = 0
+            point3f physics:localPos0 = (0.015675817, 0.0009447335, 0.013037673)
+            point3f physics:localPos1 = (-0.019163763, -0.0009447335, -0.013037673)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+    }
+}

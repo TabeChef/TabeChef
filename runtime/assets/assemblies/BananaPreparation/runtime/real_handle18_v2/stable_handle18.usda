@@ -1,0 +1,66 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Asset" (
+    prepend references = @../../../../objects/daily_tasks/TacMindKnifeRack/stable.usda@
+)
+{
+    over "HandleSupport"
+    {
+        over "Front"
+        {
+            double3 xformOp:translate = (-0.065, -0.016000000052154063, 0.0783)
+        }
+
+        over "Back"
+        {
+            double3 xformOp:translate = (-0.065, 0.016000000052154063, 0.0783)
+        }
+
+        over "Floor"
+        {
+            float3 xformOp:scale = (0.02, 0.044, 0.0583)
+        }
+    }
+
+    over "Support_0"
+    {
+        over "Front"
+        {
+            double3 xformOp:translate = (0.06364849066537723, -0.0102, 0.056500000000000036)
+        }
+
+        over "Back"
+        {
+            double3 xformOp:translate = (0.06364849066537723, 0.0102, 0.056500000000000036)
+        }
+
+        over "Floor"
+        {
+            float3 xformOp:scale = (0.03, 0.06, 0.044)
+        }
+    }
+
+    over "Support_1"
+    {
+        over "Front"
+        {
+            double3 xformOp:translate = (0.19677305665894648, -0.0102, 0.06216470448091509)
+        }
+
+        over "Back"
+        {
+            double3 xformOp:translate = (0.19677305665894648, 0.0102, 0.06216470448091509)
+        }
+
+        over "Floor"
+        {
+            float3 xformOp:scale = (0.03, 0.06, 0.049664706)
+        }
+    }
+}
+

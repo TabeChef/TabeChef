@@ -1,0 +1,1826 @@
+#usda 1.0
+(
+    defaultPrim = "Body"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Body" (
+    prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+    prepend references = @../../../objects/daily_tasks/Bowl/object.usda@</Asset/body>
+)
+{
+    uniform token[] xformOpOrder = []
+
+    over "Collision"
+    {
+        over "C000" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C001" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C002" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C003" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C004" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C005" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C006" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C007" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C008" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C009" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C010" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C011" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C012" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C013" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C014" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C015" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C016" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C017" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C018" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C019" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C020" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C021" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C022" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C023" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C024" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C025" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C026" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C027" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C028" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C029" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C030" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C031" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C032" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C033" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C034" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C035" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C036" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C037" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C038" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C039" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C040" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C041" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C042" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C043" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C044" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C045" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C046" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C047" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C048" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C049" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C050" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C051" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C052" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C053" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C054" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C055" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C056" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C057" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C058" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C059" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C060" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C061" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C062" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C063" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C064" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C065" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C066" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C067" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C068" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C069" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C070" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C071" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C072" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C073" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C074" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C075" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C076" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C077" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C078" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C079" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C080" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C081" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C082" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C083" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C084" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C085" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C086" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C087" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C088" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C089" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C090" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C091" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C092" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C093" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C094" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C095" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C096" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C097" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C098" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C099" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C100" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C101" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C102" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C103" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C104" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C105" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C106" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C107" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C108" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C109" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C110" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C111" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C112" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C113" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C114" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C115" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C116" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C117" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C118" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C119" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C120" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C121" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C122" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C123" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C124" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C125" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C126" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C127" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C128" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C129" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C130" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C131" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C132" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C133" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C134" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C135" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C136" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C137" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C138" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C139" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C140" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C141" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C142" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C143" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C144" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C145" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C146" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C147" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C148" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C149" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C150" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C151" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C152" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C153" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C154" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C155" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C156" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C157" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C158" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C159" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C160" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C161" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C162" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C163" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C164" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C165" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C166" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C167" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C168" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C169" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C170" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C171" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C172" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C173" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C174" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C175" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C176" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C177" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C178" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C179" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C180" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C181" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C182" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C183" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C184" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C185" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C186" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C187" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C188" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C189" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C190" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C191" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C192" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C193" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C194" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C195" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C196" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C197" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C198" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C199" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C200" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C201" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C202" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C203" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C204" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C205" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C206" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C207" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C208" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C209" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C210" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C211" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C212" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C213" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C214" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C215" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C216" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C217" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C218" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C219" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C220" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C221" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C222" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C223" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C224" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C225" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C226" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C227" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C228" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C229" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C230" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C231" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C232" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C233" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C234" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C235" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C236" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C237" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C238" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C239" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C240" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C241" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C242" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C243" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C244" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C245" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C246" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C247" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C248" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C249" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C250" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C251" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C252" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C253" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C254" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C255" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+
+        over "C256" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Body/RuntimeMaterials/m0_PhysicsMaterial>
+        }
+    }
+
+    def "RuntimeMaterials"
+    {
+        def Material "m0_PhysicsMaterial" (
+            prepend references = @../../../objects/daily_tasks/Bowl/object.usda@</Asset/PhysicsMaterial>
+        )
+        {
+        }
+    }
+}
+

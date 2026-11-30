@@ -1,0 +1,38 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    custom string newtonbench:environmentPreset = "kitchen_refined"
+
+    def Xform "BananaPreparation" (
+        prepend references = @task_3_cuttable_v1.usda@</World>
+    )
+    {
+        double3 xformOp:translate = (0.555, 0, -0.85)
+        float xformOp:rotateZ = 90
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        over "Ground" (
+            active = false
+        )
+        {
+        }
+
+        over "Table" (
+            active = false
+        )
+        {
+        }
+
+        over "PhysicsScene" (
+            active = false
+        )
+        {
+        }
+    }
+}

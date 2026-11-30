@@ -1,0 +1,16 @@
+{
+  "source": "object.usd",
+  "asset_id": "bowl",
+  "meters_per_unit": 1.0,
+  "up_axis": "Z",
+  "fixed_base": true,
+  "physics": {
+    "material": {
+      "friction": 0.35,
+      "stiffness": 1500.0,
+      "damping": 0.5
+    }
+  },
+  "usd_sha256": "12a9fd95f263e5cb692b72ca3267498a15abbb07deb641c6ee12667f11429551",
+  "annotation_source_sha256": "12a9fd95f263e5cb692b72ca3267498a15abbb07deb641c6ee12667f11429551"
+}

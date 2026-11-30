@@ -1,0 +1,58 @@
+{
+  "id": "G3_paper_cup",
+  "skill": "gentle",
+  "label": "薄壁纸杯",
+  "mode": "deformable_shell_pending",
+  "mass": 0.006,
+  "mu": 0.45,
+  "force": 0.6,
+  "pressure": 6000,
+  "dimensions_m": [
+    0.05999999865889549,
+    0.05999999865889549,
+    0.07999999821186066
+  ],
+  "source_to_asset_translation_m": [
+    -0.0,
+    -0.0,
+    -0.0
+  ],
+  "visual_entry": "G3_paper_cup/visual.usdc",
+  "blender_entry": "G3_paper_cup/asset.blend",
+  "preview": "previews/G3_paper_cup.png",
+  "physical_calibration": "engineering_prior_not_measured",
+  "simulation_validated": false,
+  "source_geometry_modified": null,
+  "removed_zero_area_faces": 0,
+  "appearance": "portable_image_textures_with_original_fictional_brand_artwork",
+  "appearance_revision": "everyday_textures_v2",
+  "surface_maps": "surface_maps/provenance.json",
+  "geometry_origin": "original_or_procedural",
+  "force_convention": "normal force per finger pad; thresholds are not actuator effort",
+  "min_static_normal_force_per_pad_n": 0.0654,
+  "recommended_normal_force_per_pad_n": 0.1031,
+  "rationale_zh": "6 g薄壁纸杯先验；关注屈曲，先设低总力与低局部压力；壳体求解待接入。",
+  "recommended_force_basis": "1.2*m*(g+0.5)/(2*mu_dynamic), mu_dynamic=0.8*mu; symmetric vertical lift",
+  "minimum_contact_area_at_recommended_force_mm2": 17.183333333333334,
+  "limits": {
+    "normal_force_per_pad_n": 0.6,
+    "peak_object_contact_pressure_pa": 6000,
+    "max_grasp_axis_compression_ratio": 0.05,
+    "object_relative_slip_m": 0.003,
+    "tilt_change_from_established_grasp_deg": 5,
+    "check_phases": [
+      "closing",
+      "lifting",
+      "holding"
+    ],
+    "threshold_type": "provisional_benchmark_guard_not_measured_material_failure"
+  },
+  "compression_ratio": 0.05,
+  "material_prior": {
+    "static_friction": 0.45,
+    "dynamic_friction": 0.36000000000000004,
+    "restitution": 0
+  },
+  "runtime_blocker": "Thin shell / contents / fracture model not prepared; geometry and priors only.",
+  "graspability_status": "not_tested"
+}
